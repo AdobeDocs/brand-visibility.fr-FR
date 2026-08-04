@@ -41,7 +41,7 @@ Chaque suggestion Semrush appartient à l’une des cinq catégories, en fonctio
 
 Chaque suggestion Semrush s’affiche sous forme de carte. De haut en bas, une carte comprend :
 
-* Un badge **** et la **catégorie** (l’une des cinq ci-dessus).
+* Un badge **&#x200B;**&#x200B;et la **catégorie** (l’une des cinq ci-dessus).
 * Un **titre** résumant l’opportunité.
 * Une brève **justification** expliquant pourquoi les sujets ont été suggérés et ce qu&#39;ils représentent.
 * Un **tableau de rubriques** que vous pouvez examiner et sélectionner.

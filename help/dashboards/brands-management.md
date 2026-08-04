@@ -126,7 +126,7 @@ Configurez votre réseau CDN pour activer les fonctionnalités d’analyse de si
 
 * Vérifiez que Adobe Brand Visibility peut accéder à vos pages publiques.
 * Configurez le transfert du journal CDN pour activer les informations sur le trafic et le Trafic de recommandation Agentic.
-* Configurez le routage pour prendre en charge les déploiements d’optimisation basés sur le Edge. Voir [ Optimisation sur Edge](/help/dashboards/optimize-at-edge/overview.md) pour plus d’informations.
+* Configurez le routage pour prendre en charge les déploiements d’optimisation basés sur le Edge. Voir [&#x200B; Optimisation sur Edge](/help/dashboards/optimize-at-edge/overview.md) pour plus d’informations.
 
 Le statut de la connexion et la progression de la configuration sont affichés pour chaque fonctionnalité. Pour plus d’informations, voir [Transfert du journal BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md).
 
@@ -134,7 +134,7 @@ Le statut de la connexion et la progression de la configuration sont affichés p
 
 Connectez la console de recherche Google pour enrichir Adobe Brand Visibility avec les données de performances de recherche.
 
-Une fois votre compte connecté, Adobe Brand Visibility peut utiliser les mesures de la console de recherche Google pour fournir un contexte supplémentaire pour les opportunités d’optimisation et les performances de recherche. Pour plus d’informations, consultez la section [Console de recherche ](/help/dashboards/customer-configuration.md#google-console).
+Une fois votre compte connecté, Adobe Brand Visibility peut utiliser les mesures de la console de recherche Google pour fournir un contexte supplémentaire pour les opportunités d’optimisation et les performances de recherche. Pour plus d’informations, consultez la section [Console de recherche &#x200B;](/help/dashboards/customer-configuration.md#google-console).
 
 ### Analytics {#analytics}
 

@@ -57,7 +57,7 @@ Pour refléter le comportement Recherche optimisée par l&#39;IA réel, Adobe Br
 
 Les suggestions de personas synthétiques utilisent vos données de recherche existantes pour identifier les segments d’audience et générer des invites.
 
-Pour générer des suggestions de personnages synthétiques, connectez la console de recherche de **** pour votre marque.
+Pour générer des suggestions de personnages synthétiques, connectez la console de recherche de **&#x200B;**&#x200B;pour votre marque.
 
 ## Consulter les suggestions de personas synthétiques {#review-suggestions}
 

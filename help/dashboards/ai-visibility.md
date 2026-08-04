@@ -236,7 +236,7 @@ Sous la comparaison, une analyse des écarts indique exactement où d’autres m
 | **Partagé** | Votre marque et les autres marques apparaissent. |
 | **Unique** | Seule votre marque apparaît, là où vous êtes seul. |
 
-**Rubriques** répertorie chaque rubrique avec sa recherche **Volume**, la **Visibilité** et **Mentions** de votre marque, la rubrique **Difficulté**, les mentions de la concurrence **et a** Mentions par marque ****, la répartition indiquant le nombre de fois où chaque marque est mentionnée pour cette rubrique (votre marque mise en surbrillance). Développez une rubrique pour afficher les invites individuelles qui le sous-tendent, notamment le moteur d’IA, le nombre de marques mentionnées et les sources citées.
+**Rubriques** répertorie chaque rubrique avec sa recherche **Volume**, la **Visibilité** et **Mentions** de votre marque, la rubrique **Difficulté**, les mentions de la concurrence **et a** Mentions par marque **&#x200B;**, la répartition indiquant le nombre de fois où chaque marque est mentionnée pour cette rubrique (votre marque mise en surbrillance). Développez une rubrique pour afficher les invites individuelles qui le sous-tendent, notamment le moteur d’IA, le nombre de marques mentionnées et les sources citées.
 
 **Domaines** répertorie les sites tiers cités dans les réponses de l&#39;IA, avec le nombre de **Pages** cités, les **Réponses** qui les ont cités, **Vos mentions** quand ce site a été cité, et le **Trafic organique** estimé du site.
 

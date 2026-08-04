@@ -60,7 +60,7 @@ Prompt Strategy s&#39;appuie sur quatre sources de suggestions (cliquez sur chaq
 
 | Source | Ce qu’il suggère |
 |---|---|
-| [****](/help/dashboards/semrush-suggestions.md) | Recommandations basées sur la recherche Semrush et les données des concurrents, organisées en catégories stratégiques. |
+| [**&#128279;**](/help/dashboards/semrush-suggestions.md) | Recommandations basées sur la recherche Semrush et les données des concurrents, organisées en catégories stratégiques. |
 | [**Google Search Console**](/help/dashboards/customer-configuration.md#google-console) | Inviter des suggestions en fonction des données de la console de recherche Google. |
 | [**Personas synthétiques**](/help/dashboards/synthetic-personas.md) | Jeux d’invites représentant différents rôles d’audience. |
 | [**Tentative de citation**](/help/dashboards/citation-attempt.md) | Invites destinées aux pages sur lesquelles vous souhaitez gagner des citations. |
@@ -92,7 +92,7 @@ Pour de meilleurs résultats :
 1. Utilisez **la visibilité de l’IA** pour identifier les sujets et les opportunités pertinents.
 1. Utilisez **Stratégie d’invite** pour découvrir les invites recommandées.
 1. Ajouter les invites sélectionnées à votre **bibliothèque d&#39;invites**.
-1. Utilisez **** pour surveiller la visibilité dans le temps.
+1. Utilisez **&#x200B;**&#x200B;pour surveiller la visibilité dans le temps.
 
 >[!NOTE]
 >
