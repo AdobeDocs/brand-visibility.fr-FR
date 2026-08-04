@@ -1,0 +1,80 @@
+---
+user-guide-title: Adobe Brand Visibility
+breadcrumb-title: Adobe Brand Visibility
+user-guide-description: 'Dynamisez votre marque avec Adobe Brand Visibility. Suivez des mentions, découvrez des informations et imposez-vous dans la recherche optimisée par l’IA. Prenez le contrôle de votre visibilité : commencez à l’optimiser dès maintenant !'
+nudge: prod
+source-git-commit: 298beffb28570abcd06cc760fa624826d8a6809d
+workflow-type: tm+mt
+source-wordcount: '211'
+ht-degree: 64%
+
+---
+
+
+# Adobe Brand Visibility {#using}
+
++ [Adobe Brand Visibility](/help/home.md)
++ Adobe Brand Visibility Essentials{#essentials}
+  + [Nouveautés de Adobe Brand Visibility](/help/overview/whats-new.md)
+  + [Présentation de Adobe Brand Visibility](/help/overview/overview.md)
+  + [Démarrage rapide](/help/overview/quick-start.md)
+  + [Bonnes pratiques](/help/tutorials/best-practices.md)
+  + [Bonnes pratiques pour les catégories, rubriques, prompts et autres marques à suivre](/help/overview/best-practices-topics-prompts.md)
++ Tableaux de bord{#dashboards}
+  + [Vue d’ensemble des tableaux de bord](/help/dashboards/dashboards-overview.md)
+  + [Visibilité IA](/help/dashboards/ai-visibility.md)
+  + [Gestion des prompts](/help/dashboards/prompt-management.md)
+  + Visibilité de la marque{#brand-visibility}
+    + [Présentation de Brand Visibility](/help/dashboards/brand-visibility-overview.md)
+    + [Présence des marques (avec Semrush)](/help/dashboards/brand-presence-semrush.md)
+    + [Présence des marques (version d’essai)](/help/dashboards/brand-presence-trial.md)
+  + [Trafic généré par l’IA agentique](/help/dashboards/agentic-traffic.md)
+  + [Trafic de recommandation](/help/dashboards/referral-traffic.md)
+  + [Inspecteur d’URL](/help/dashboards/url-inspector.md)
+  + Opportunités{#opportunities}
+    + [Vue d’ensemble des opportunités](/help/dashboards/opportunities-overview.md)
+    + [Espace de travail des opportunités](/help/dashboards/opportunities/opportunity-workspace.md)
+    + [Erreurs de trafic généré par l’IA agentique](/help/dashboards/opportunities/agentic-traffic-errors.md)
+    + [Trafic bloqué par robots.txt](/help/dashboards/opportunities/traffic-blocked-by-robots.md)
+    + [Restauration de la visibilité du contenu](/help/dashboards/opportunities/recover-content-visibility.md)
+    + [Ajouter des résumés compatibles avec LLM](/help/dashboards/opportunities/add-llm-friendly-summaries.md)
+    + [Ajouter des FAQ pertinentes](/help/dashboards/opportunities/add-relevant-faqs.md)
+    + [Ajouter des résumés de transcription multimédia](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
+    + [Ajouter une table des matières](/help/dashboards/opportunities/add-table-of-contents.md)
+    + [Simplifier les contenus complexes](/help/dashboards/opportunities/simplify-complex-content.md)
+    + [Analyse Wikipédia](/help/dashboards/opportunities/wikipedia-analysis.md)
+    + [Analyse des sentiments des utilisateurs et utilisatrices sur Youtube](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
+    + [Analyse des sentiments des utilisateurs sur Reddit](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
+    + [Analyse des sentiments des utilisateurs cités](/help/dashboards/opportunities/cited-sentiment-analysis.md)
+    + [Enrichissement du catalogue de produits](/help/dashboards/opportunities/enrich-product-catalog.md)
+    + [Enrichissement des pages de détails du produit](/help/dashboards/opportunities/enrich-product-detail-pages.md)
+  + [Gestion des marques](/help/dashboards/brands-management.md)
+  + [Configuration cliente](/help/dashboards/customer-configuration.md)
+  + [Collaboration](/help/dashboards/collaboration.md)
++ Transfert de journaux BYOCDN{#log-forwarding}
+  + [Présentation](/help/overview/log-forwarding/log-forwarding-overview.md)
+  + [Akamai](/help/overview/log-forwarding/akamai.md)
+  + [Cloudflare](/help/overview/log-forwarding/cloudflare.md)
+  + [CloudFront](/help/overview/log-forwarding/cloudfront.md)
+  + [CloudFront (AWS CLI)](/help/overview/log-forwarding/cloudfront-cli.md)
+  + [Fastly](/help/overview/log-forwarding/fastly.md)
+  + [Imperva](/help/overview/log-forwarding/imperva.md)
+  + [Autre (chargement manuel)](/help/overview/log-forwarding/other.md)
++ Ressources supplémentaires{#resources}
+  + Optimize at Edge{#optimize-at-edge}
+    + [Vue d’ensemble d’Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md)
+    + [Récupérez vos clés API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md)
+    + [Réseau CDN géré par AEM Cloud Service (Fastly)](/help/dashboards/optimize-at-edge/aemcs-managed-cdn.md)
+    + [Fastly (BYOCDN)](/help/dashboards/optimize-at-edge/fastly-byocdn.md)
+    + [Akamai (BYOCDN)](/help/dashboards/optimize-at-edge/akamai-byocdn.md)
+    + [Cloudflare (BYOCDN)](/help/dashboards/optimize-at-edge/cloudflare-byocdn.md)
+    + [CloudFront (BYOCDN)](/help/dashboards/optimize-at-edge/cloudfront-byocdn.md)
+    + [Portail d’Azure (BYOCDN)](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md)
+    + [Serveur HTTP Apache](/help/dashboards/optimize-at-edge/apache-http-server.md)
+  + [Moteur De Mesure D&#39;Impact](/help/dashboards/opportunities/impact-measurement-engine.md)
+  + [Contrôle d’accès](/help/dashboards/access-control.md)
+  + [Intégration d’Adobe Analytics](/help/dashboards/adobe-analytics-integration.md)
+  + [Intégration de Google Analytics](/help/dashboards/google-analytics-integration.md)
+  + [Suggestions Semrush](/help/dashboards/semrush-suggestions.md)
+  + [Tentative de citation](/help/dashboards/citation-attempt.md)
+  + [Personas synthétiques](/help/dashboards/synthetic-personas.md)
