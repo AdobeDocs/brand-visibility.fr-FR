@@ -18,10 +18,10 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 797
-ht-degree: 67%
+source-wordcount: 1170
+ht-degree: 46%
 
 ---
 
@@ -38,11 +38,57 @@ Avant de configurer les règles du gestionnaire de propriétés Akamai, vérifie
 * Clé d’API Edge Optimize récupérée à partir de l’interface utilisateur de Adobe Brand Visibility. Pour connaître les étapes, voir [Récupération de vos clés API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Facultatif) Pour tester le routage de préproduction, consultez [Clé API de préproduction](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
+## Options de configuration
+
+Il existe deux façons de configurer Akamai pour l’optimisation dans Edge :
+
+* [**Option 1 : configuration guidée dans Adobe Brand Visibility (recommandée)**](#option-1-guided-setup-in-adobe-brand-visibility) — Utilisez Adobe Brand Visibility pour déployer la configuration de routage.
+* [**Option 2 : configuration manuelle**](#option-2-manual-setup) — Configurez le routage dans Akamai Property Manager.
+
+## Option 1 : configuration guidée dans Adobe Brand Visibility
+
+La configuration guidée nécessite un client d’API Akamai EdgeGrid sur votre propre compte Akamai, avec un accès **Gestionnaire de propriétés (PAPI) — LECTURE-ÉCRITURE** au groupe et au contrat de la propriété cible et l’autorisation d’activer les versions de propriété sur les environnements d’évaluation et de production Akamai. Adobe Brand Visibility utilise ces informations d’identification uniquement pour la configuration et ne les stocke pas.
+
+### Préparer le client API Akamai EdgeGrid
+
+Si vous ne disposez pas déjà d’un client d’API approprié, créez-en un dans le Centre de contrôle Akamai :
+
+1. Ouvrez **Administration > Identité et accès**.
+2. Sur **Utilisateurs et clients d’API**, sélectionnez **Créer un client d’API**.
+3. Sélectionnez **Moi-même**, puis **Avancé**. Limitez le client à **Gestionnaire de propriétés (PAPI) — LECTURE-ÉCRITURE**, conservez uniquement le groupe cible et le contrat, et confirmez les autorisations d’activation sur Évaluation et Production.
+4. Créez le client, puis téléchargez ou copiez immédiatement le fichier d’informations d’identification. Vous avez besoin du secret client, de l’hôte API, du jeton d’accès et du jeton client. Le secret client est affiché une seule fois.
+
+![Créer un client API dans la gestion des identités et des accès Akamai](/help/assets/optimize-at-edge/akamai-iam-create-api-client.png)
+
+![Restreindre le client API à la lecture-écriture du gestionnaire de propriétés (PAPI)](/help/assets/optimize-at-edge/akamai-iam-advanced-papi.png)
+
+>[!NOTE]
+>
+>Stockez le fichier d’informations d’identification dans le gestionnaire de secrets approuvé par votre organisation. Adobe Brand Visibility ne stocke pas ces informations d’identification. Elles restent dans la session de votre navigateur et sont effacées lorsque vous fermez le tableau de bord de déploiement.
+
+### Déployer la configuration de routage
+
+1. Ouvrez **Configuration du réseau CDN** pour l’URL que vous souhaitez configurer.
+2. Dans **Déployer les optimisations sur des agents d’IA**, sélectionnez **Activer** si nécessaire.
+3. Sélectionnez **Déployer le routage dans Akamai (Beta)**.
+4. Collez le fichier d’informations d’identification EdgeGrid ou saisissez individuellement le secret client, l’hôte API, le jeton d’accès et le jeton client, puis connectez-vous.
+5. Sélectionnez la propriété Akamai , passez en revue les modifications proposées et suivez les étapes guidées de déploiement. Obtenez une approbation avant d’activer la nouvelle version de la propriété.
+
+![Déployer le routage dans Akamai à partir de Adobe Brand Visibility](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)
+
+>[!NOTE]
+>
+>La configuration guidée est disponible en tant que fonctionnalité d’accès anticipé pour les comptes éligibles. Pour obtenir de l’aide sur l’intégration, contactez votre équipe de compte Adobe ou envoyez un e-mail à [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+
+## Option 2 : Configuration manuelle
+
+Suivez les étapes ci-après pour configurer manuellement les règles du Gestionnaire de propriétés Akamai.
+
 **Configuration**
 
 La règle Akamai Property Manager suivante redirige le trafic des pages HTML agentiques vers Edge Optimize. La configuration contient les étapes suivantes :
 
-## &#x200B;1. Définir des critères de routage (correspondance de trafic Agent-utilisateur et HTML)
+### &#x200B;1. Définir des critères de routage (correspondance de trafic Agent-utilisateur et HTML)
 
 Définir le routage pour les agents utilisateurs suivants :
 
@@ -64,7 +110,7 @@ Définir le routage pour les agents utilisateurs suivants :
 
 ![Définir les critères de routage](/help/assets/optimize-at-edge/akamai-step1-routing.png)
 
-## &#x200B;2. Définir l’origine et le comportement SSL
+### &#x200B;2. Définir l’origine et le comportement SSL
 
 Définir l’origine comme `live.edgeoptimize.net` et faire correspondre le SAN à `*.edgeoptimize.net`
 
@@ -74,17 +120,17 @@ Définir l’origine comme `live.edgeoptimize.net` et faire correspondre le SAN 
 
 ![Définir l’origine et le comportement SSL](/help/assets/optimize-at-edge/akamai-step2-origin.png)
 
-## &#x200B;3. Définir la variable de clé de cache
+### &#x200B;3. Définir la variable de clé de cache
 
 Définir la variable de clé de cache `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` sur `LLMCLIENT=TRUE;X_FORWARDED_HOST={{builtin.AK_HOST}}`
 
 ![Définir la variable de clé de cache](/help/assets/optimize-at-edge/akamai-step3-cachekey.png)
 
-## &#x200B;4. Règles de mise en cache
+### &#x200B;4. Règles de mise en cache
 
 ![Règles de mise en cache](/help/assets/optimize-at-edge/akamai-step4-rules.png)
 
-## &#x200B;5. Modifier les en-têtes des demandes entrantes
+### &#x200B;5. Modifier les en-têtes des demandes entrantes
 
 Définissez les en-têtes de requête entrante suivants :
 `x-edgeoptimize-api-key` à la clé API récupérée depuis LLMO
@@ -93,7 +139,7 @@ Définissez les en-têtes de requête entrante suivants :
 
 ![Modifier les en-têtes des requêtes entrantes](/help/assets/optimize-at-edge/akamai-step5-request.png)
 
-## Autoriser l’optimisation sur Edge via des règles de pare-feu (facultatif)
+### Autoriser l’optimisation sur Edge via des règles de pare-feu (facultatif)
 
 {{waf-allowlist-setup}}
 
@@ -103,25 +149,25 @@ Définissez les en-têtes de requête entrante suivants :
 >
 >Placez également sur la liste autorisée l’agent utilisateur `*AdobeEdgeOptimize/1.0*` et l’en-tête `x-edgeoptimize-fetcher-key` dans Akamai Bot Manager.
 
-## &#x200B;6. Modifier les en-têtes de réponse entrante
+### &#x200B;6. Modifier les en-têtes de réponse entrante
 
 ![Modifier les en-têtes de réponse entrante](/help/assets/optimize-at-edge/akamai-step6-response.png)
 
-## &#x200B;7. Modification de l’ID de cache
+### &#x200B;7. Modification de l’ID de cache
 
 ![Modification de l’ID de cache](/help/assets/optimize-at-edge/akamai-step7-cacheid.png)
 
-## &#x200B;8. Modifier Les En-Têtes De Requête Sortante
+### &#x200B;8. Modifier Les En-Têtes De Requête Sortante
 
 Définir l’en-tête `x-forwarded-host` sur `{{builtin.AK_HOST}}`
 
 ![Modifier les en-têtes des requêtes entrantes](/help/assets/optimize-at-edge/akamai-step8-outgoing-request.png)
 
-## &#x200B;9. Basculement de site
+### &#x200B;9. Basculement de site
 
 La configuration de basculement de site comporte deux parties : un comportement de basculement dans la règle de routage principale Optimiser pour Edge et une règle sœur qui ajoute un en-tête de réponse lorsque le basculement se produit.
 
-### 9 bis. Configuration du comportement de basculement de site
+#### 9 bis. Configuration du comportement de basculement de site
 
 Dans la règle de routage principale Optimiser sur Edge , créez une règle enfant nommée **Comportement de basculement de site**. Définissez-la sur **Ne correspond à aucun** et ajoutez les critères suivants :
 
@@ -132,7 +178,7 @@ Dans la règle de routage principale Optimiser sur Edge , créez une règle enfa
 
 ![Configuration du comportement de basculement de site](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
 
-### 9 ter. Configuration de la règle d’en-tête de réponse de basculement
+#### 9 ter. Configuration de la règle d’en-tête de réponse de basculement
 
 >[!IMPORTANT]
 >
