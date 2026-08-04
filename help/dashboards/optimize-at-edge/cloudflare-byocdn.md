@@ -4,26 +4,15 @@ description: Découvrez comment configurer le BYOCDN de Cloudflare pour l’opti
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:02.378Z'
 TQID: 'https://experienceleague.adobe.com/ZgOX0yC8qyb13Y7YNCg3Y1A6Q3TSk9-mUQ8gthzQvLM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: d095671a-1355-40aa-8b5f-06c33c68080b
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: d095671a-1355-40aa-8b5f-06c33c68080bid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 1921
-ht-degree: 91%
+source-wordcount: 1706
+ht-degree: 75%
 
 ---
 
@@ -70,46 +59,27 @@ Les en-têtes suivants doivent être définis sur les requêtes du serveur princ
 
 ## Options de configuration
 
-Il existe deux façons de configurer le Cloudflare Worker pour Edge Optimize :
+Il existe deux manières de configurer Cloudflare pour Optimize dans Edge :
 
-* [**Option 1 : Déployer sur Cloudflare (recommandé)**](#option-1-deploy-to-cloudflare) — Crée automatiquement un nouveau worker et vous invite à saisir les variables d’environnement et les secrets requis. Utilisez cette option si vous ne disposez pas d’un Cloudflare Worker existant pour ce domaine.
-* [**Option 2 : Configuration manuelle**](#option-2-manual-setup) — Instructions étape par étape pour créer et configurer vous-même le worker. Utilisez cette option si vous avez déjà un Cloudflare Worker configuré sur votre domaine — vous devrez fusionner le code Edge Optimize dans votre worker existant (voir [Étape 2 : Ajouter le code Worker](#option-2-manual-setup)), ou si vous préférez un contrôle total sur le déploiement.
+* [**Option 1 : configuration guidée dans Adobe Brand Visibility (recommandée)**](#option-1-guided-setup-in-adobe-brand-visibility) — Utilise Adobe Brand Visibility pour déployer le programme de travail, ajouter l&#39;itinéraire et vérifier la configuration.
+* [**Option 2 : installation manuelle**](#option-2-manual-setup) — Fournit des instructions détaillées pour la création et la configuration du programme de travail vous-même. Utilisez cette option si vous disposez déjà d’un programme de travail Cloudflare pour le domaine et que vous devez y fusionner le code Edge Optimize, ou si vous préférez un contrôle total sur le déploiement.
 
-Peu importe l’option que vous choisissez, vous devez lier manuellement le worker à votre domaine — voir [Étape : Ajouter un itinéraire à votre domaine](#add-a-route-to-your-domain).
+Pour la configuration manuelle, vous devez lier manuellement le programme de travail à votre domaine. Voir [Ajouter un itinéraire à votre domaine](#add-a-route-to-your-domain).
 
-## Option 1 : Déployer sur Cloudflare
+## Option 1 : configuration guidée dans Adobe Brand Visibility
 
-Cette option utilise le bouton **Déployer sur Cloudflare** pour créer automatiquement le worker et configurer les variables d’environnement et les secrets requis dans votre compte Cloudflare. C’est la méthode la plus rapide pour démarrer si vous configurez un nouveau worker.
+1. Ouvrez **Configuration du réseau CDN** pour l’URL que vous souhaitez configurer.
+2. Dans **Déployer les optimisations sur des agents d’IA**, sélectionnez **Activer** si nécessaire.
+3. Sélectionnez **Déployer le routage dans Cloudflare**.
+4. Sélectionnez **Se connecter avec Cloudflare OAuth**. Connectez-vous avec un utilisateur de Cloudflare qui peut gérer les itinéraires de salariés et de salariés, puis approuver l’accès au compte et à la zone appropriés. Il n’est pas nécessaire de saisir un jeton API dans Adobe Brand Visibility.
+5. Sélectionnez la zone Cloudflare pour le site. Assurez-vous que le nom d’hôte cible possède un enregistrement DNS proxy et n’est pas géré par un itinéraire de programme de travail personnalisé existant ou un itinéraire de programme de travail qui se chevauche.
+6. Suivez les étapes guidées pour déployer le programme de travail dédié, ajouter l’itinéraire et vérifier la configuration.
 
->[!IMPORTANT]
+![Déployer le routage dans Cloudflare à partir de Adobe Brand Visibility](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
+
+>[!NOTE]
 >
->Utilisez cette option uniquement si vous **n’avez pas** de Cloudflare Worker existant sur votre domaine. Si vous avez déjà un worker, utilisez [Option 2 : Configuration manuelle](#option-2-manual-setup) pour ajouter la logique de routage Edge Optimize à votre worker existant.
-
-### Étape 1 : déployer le programme de travail
-
-Cliquez sur le bouton ci-dessous pour déployer le worker Edge Optimize sur votre compte Cloudflare :
-
-[![Déployer sur Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/adobe/llmo-code-samples/tree/main/optimize-at-edge/cloudflare/automation)
-
-### Étape 2 : remplir le formulaire de déploiement
-
-Cliquez sur le bouton pour ouvrir la page de configuration des workers. Renseignez le formulaire comme suit :
-
-![Page de configuration de Cloudflare Workers](/help/assets/optimize-at-edge/cloudflare-deploy-form.png)
-
-1. **Compte Git** — Sélectionnez votre compte GitHub ou GitLab dans la liste déroulante. Cloudflare duplique le code du worker dans un référentiel de votre compte. Si aucun compte n’est répertorié, vous pouvez ajouter une nouvelle connexion directement à partir de la liste déroulante en sélectionnant **+ Nouvelle connexion GitHub** ou **+ Nouvelle connexion GitLab**. Pour plus d’informations, voir le [guide d’intégration Cloudflare Git](https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/github-integration/).
-
-   ![Menu déroulant Compte Git affichant les options Nouvelle connexion GitHub et Nouvelle connexion GitLab](/help/assets/optimize-at-edge/cloudflare-git-connection.png)
-2. **Créer un dépôt Git privé** — Laissez cette case cochée (par défaut).
-3. **Nom du projet** — Laissez tel quel `edge-optimize-router` ou entrez un nom de votre choix.
-4. **EDGE_OPTIMIZE_API_KEY** — Collez votre clé API Edge Optimize fournie par Adobe. Cette valeur est stockée sous forme de secret chiffré.
-5. **EDGE_OPTIMIZE_TARGET_HOST** — Entrez le domaine de votre site sans le protocole (par exemple, `www.example.com`).
-6. **Commande de construction** — Laissez vide.
-7. **Commande de déploiement** — Laissez tel quel`npm run deploy` (pré-rempli).
-8. **Builds pour les branches hors production** — Laissez décoché. Il s’agit d’une fonctionnalité du flux de travail de développement. Elle n’est pas nécessaire pour ce déploiement.
-9. Cliquez sur **Créer et déployer**.
-
-Une fois le worker déployé, passez à l’étape [Ajouter un itinéraire à votre domaine](#add-a-route-to-your-domain) pour lier le worker à votre domaine. Le routage n’est pas configuré automatiquement et doit être effectué manuellement.
+>La configuration guidée est disponible en tant que fonctionnalité d’accès anticipé pour les comptes éligibles. Pour obtenir de l’aide sur l’intégration, contactez votre équipe de compte Adobe ou envoyez un e-mail à [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
 
 ## Option 2 : Configuration manuelle
 
@@ -151,7 +121,7 @@ Les variables d’environnement stockent en toute sécurité une configuration s
 
 ## Ajouter un itinéraire à votre domaine {#add-a-route-to-your-domain}
 
-Quelle que soit l’option de configuration utilisée, vous devez lier manuellement le worker à votre domaine. Cette étape active le worker sur votre trafic.
+Si vous avez utilisé la configuration manuelle, liez manuellement le programme de travail à votre domaine. Cette étape active le programme de travail sur votre trafic.
 
 1. Accédez au **Paramètres** > **Triggers** de votre worker.
 2. Sous **Itinéraires**, cliquez sur **Ajouter un itinéraire**.
