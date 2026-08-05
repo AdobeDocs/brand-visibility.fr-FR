@@ -4,31 +4,20 @@ description: Découvrez comment Adobe Brand Visibility identifie les pages à tr
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:42.882Z'
 TQID: 'https://experienceleague.adobe.com/x-7FiZKCLMmEfm1x2lQNtfOd4su1MyGLrcAtLnjpaqw'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: 9b80e909c713f8103988743ed3e0bb2181e44d6b
 workflow-type: tm+mt
-source-wordcount: 659
+source-wordcount: 626
 ht-degree: 9%
 
 ---
 
 
 # Ajouter une table des matières
-
->[!NOTE]
->
-> **Accès anticipé** — Cette fonctionnalité est disponible en accès anticipé. La disponibilité, l’éligibilité et certaines parties du workflow peuvent changer au fur et à mesure que la fonctionnalité se développe. Pour toute question sur l’accès, contactez l’équipe chargée de votre compte Adobe.
 
 L’opportunité Ajouter une table des matières identifie les pages à trafic élevé qui ne disposent pas d’un guide clair **Table des matières** et structurel, ce qui rend plus difficile, pour les agents d’IA, d’analyser la page et de mapper les requêtes des utilisateurs aux sections appropriées. Il présente une table des matières structurée avec des en-têtes **liés à une ancre** qui reflètent les sections principales de la page. Cette structure permet aux agents d’extraire, de mapper et de citer les passages pertinents de manière plus fiable.
 
