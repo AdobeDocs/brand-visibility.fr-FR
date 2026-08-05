@@ -16,19 +16,15 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: 9b80e909c713f8103988743ed3e0bb2181e44d6b
 workflow-type: tm+mt
-source-wordcount: 659
+source-wordcount: 626
 ht-degree: 9%
 
 ---
 
 
 # Ajouter une table des matières
-
->[!NOTE]
->
-> **Accès anticipé** — Cette fonctionnalité est disponible en accès anticipé. La disponibilité, l’éligibilité et certaines parties du workflow peuvent changer au fur et à mesure que la fonctionnalité se développe. Pour toute question sur l’accès, contactez l’équipe chargée de votre compte Adobe.
 
 L’opportunité Ajouter une table des matières identifie les pages à trafic élevé qui ne disposent pas d’un guide clair **Table des matières** et structurel, ce qui rend plus difficile, pour les agents d’IA, d’analyser la page et de mapper les requêtes des utilisateurs aux sections appropriées. Il présente une table des matières structurée avec des en-têtes **liés à une ancre** qui reflètent les sections principales de la page. Cette structure permet aux agents d’extraire, de mapper et de citer les passages pertinents de manière plus fiable.
 

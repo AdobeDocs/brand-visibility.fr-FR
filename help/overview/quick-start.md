@@ -18,10 +18,10 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: ecc41f157b55964e9983288085c17098b17507e4
+source-git-commit: 21ddb260da7eaf4374a3a8b39e0cf591e573e5dd
 workflow-type: tm+mt
 source-wordcount: 1234
-ht-degree: 52%
+ht-degree: 49%
 
 ---
 
@@ -87,7 +87,7 @@ Une fois l’essai actif, continuez en intégrant votre nom de marque et votre d
 >[!NOTE]
 >
 > * **Version d’essai gratuite :** les clients AEM Cloud et Adobe Analytics/Customer Journey Analytics peuvent utiliser la version d’essai gratuite de Adobe Brand Visibility.
-> * **Les personnes qui activent l’essai le ou après le 1er avril 2026** peuvent utiliser jusqu’à 100 prompts et un domaine. Elles peuvent également déployer des optimisations sur jusqu’à 10 URL pour un seul type d’opportunité.
+> * **Les clients qui activent l’évaluation le ou après le 1er avril 2026** peuvent utiliser jusqu’à 100 invites, un domaine, et peuvent déployer des optimisations sur jusqu’à 50 URL pour un seul type d’opportunité.
 > * **Les clients qui ont activé l’essai avant le 1er avril 2026** continuent d’avoir accès à jusqu’à 200 prompts en vertu de leurs conditions actuelles.
 >
 >L’utilisation au-delà des limites incluses nécessite un contrat de licence distinct. L’accès est fourni en l’état et selon la disponibilité. Il peut être modifié, limité ou supprimé à tout moment. Contactez votre représentant commercial ou représentante commerciale pour plus d’informations.
