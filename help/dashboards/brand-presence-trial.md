@@ -4,11 +4,18 @@ description: Découvrez comment utiliser l’expérience d’évaluation du tabl
 feature: Brand Presence
 autotag-review: '2026-07-15T17:44:10.254Z'
 TQID: 'https://experienceleague.adobe.com/XBRLNcs-1flf9qdYI93NAwqusTP8i8-1ulTfz-iLD-4'
-product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2: id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
-subfeature_v2: id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
-role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2:
+  - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+subfeature_v2:
+  - id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2:
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
 source-wordcount: 1364
@@ -25,7 +32,7 @@ Présentation de ![Présence des marques (version d’essai) avec des filtres, d
 
 Si vous passez de cette expérience d’évaluation à une expérience améliorée optimisée par Semrush, consultez la section [Transition d’une expérience d’évaluation vers une expérience améliorée](/help/dashboards/brand-visibility-overview.md#transitioning-trial-to-enhanced).
 
-Accédez à la Présence des marques ****. Dans la liste déroulante des marques, sélectionnez la marque à analyser ou choisissez **Toutes les marques** pour bénéficier d’une visibilité sur l’ensemble de vos marques.
+Accédez à la Présence des marques **&#x200B;**. Dans la liste déroulante des marques, sélectionnez la marque à analyser ou choisissez **Toutes les marques** pour bénéficier d’une visibilité sur l’ensemble de vos marques.
 
 <!-- ![Brand Presence overview](/help/dashboards/assets/brand-main.png)-->
 

@@ -4,11 +4,20 @@ description: Découvrez comment intégrer votre marque et votre domaine, activer
 feature: Quickstart, Onboarding
 autotag-review: '2026-07-15T18:07:16.514Z'
 TQID: 'https://experienceleague.adobe.com/Hp5j1st4fkfiBVKTTL-eHQX6Ovmw61-2hX2g1T8Ui8Y'
-product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9aid: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: d00e9f03-e50b-4162-b143-0c0817c937c2id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2:
+  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+  - id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2:
+  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2:
+  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
 source-wordcount: 1234
@@ -57,10 +66,10 @@ Le flux d’activation diffère en fonction de votre produit Adobe.
 
 Pour activer votre version d’essai, en tant que membre de la clientèle AEM Cloud, vous pouvez effectuer l’une des opérations suivantes :
 
-* Accédez à [](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/experience-hub/experience-hub) et utilisez la carte Annonce de produit pour activer Adobe Brand Visibility. Après avoir sélectionné **Essayer Adobe Brand Visibility**, vous êtes redirigé vers [https://abv.adobe.com](https://abv.adobe.com). Connectez-vous via IMS, puis saisissez un domaine et un nom de marque pour démarrer le processus d’intégration.
-* Ou accédez directement à [](https://abv.adobe.com) et connectez-vous.
+* Accédez à [&#128279;](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/experience-hub/experience-hub) et utilisez la carte Annonce de produit pour activer Adobe Brand Visibility. Après avoir sélectionné **Essayer Adobe Brand Visibility**, vous êtes redirigé vers [https://abv.adobe.com](https://abv.adobe.com). Connectez-vous via IMS, puis saisissez un domaine et un nom de marque pour démarrer le processus d’intégration.
+* Ou accédez directement à [&#128279;](https://abv.adobe.com) et connectez-vous.
 
-![Version d&#39;évaluation de ](/help/overview/assets/llm-trial.png)
+![Version d&#39;évaluation de &#x200B;](/help/overview/assets/llm-trial.png)
 
 #### Adobe Analytics et Adobe Customer Journey Analytics
 
@@ -71,7 +80,7 @@ Pour les clients Adobe Analytics et Adobe Customer Journey Analytics, une banni�
 Vous pouvez activer votre version d’essai de l’une des façons suivantes :
 
 * Sélectionnez **Démarrer la version d’évaluation de Adobe Brand Visibility** dans la bannière.
-* Accédez directement à [](https://abv.adobe.com) et connectez-vous.
+* Accédez directement à [&#128279;](https://abv.adobe.com) et connectez-vous.
 
 Une fois l’essai actif, continuez en intégrant votre nom de marque et votre domaine.
 
@@ -96,7 +105,7 @@ Intégrez votre nom de marque et votre domaine pour commencer à utiliser Adobe 
    * Une fois envoyé, Adobe Brand Visibility commence à analyser votre domaine et à générer des informations.
 
 >[!NOTE]
->Les invites nouvellement ajoutées n&#39;apparaîtront pas dans la vue de Visibilité des marques [](/help/dashboards/brand-visibility-overview.md) tant que le traitement n&#39;est pas terminé.
+>Les invites nouvellement ajoutées n&#39;apparaîtront pas dans la vue de Visibilité des marques [&#128279;](/help/dashboards/brand-visibility-overview.md) tant que le traitement n&#39;est pas terminé.
 
 >[!NOTE]
 >Le domaine fourni sera utilisé par toutes les personnes membres de votre organisation et ne peut pas être modifié.
@@ -109,7 +118,7 @@ Configurez ensuite le [transfert du journal CDN](#step-4) pour l’analyse du tr
 
 ### Clientèle non AEM Cloud
 
-Une fois que votre organisation a finalisé l’accord commercial, vous êtes intégré à Adobe Brand Visibility avec le domaine sélectionné par votre organisation. Une fois l’intégration terminée, connectez-vous à [](https://abv.adobe.com).
+Une fois que votre organisation a finalisé l’accord commercial, vous êtes intégré à Adobe Brand Visibility avec le domaine sélectionné par votre organisation. Une fois l’intégration terminée, connectez-vous à [&#128279;](https://abv.adobe.com).
 
 ## Étape 2 : personnalisation des catégories, des rubriques et des prompts {#step-2-customize-categories-topics-and-prompts}
 
@@ -156,7 +165,7 @@ Vous pouvez ajouter des informations de transfert de journal CDN depuis **Brands
 
 Après avoir fourni des informations pour le transfert du journal de réseau CDN, vous pouvez accéder au tableau de bord de votre choix à partir de la section de navigation à gauche.
 
-* Affichez la vue de la Visibilité des marques [](/help/dashboards/brand-visibility-overview.md) affichez votre score de visibilité et suivez vos performances par rapport aux autres marques.
+* Affichez la vue de la Visibilité des marques [&#128279;](/help/dashboards/brand-visibility-overview.md) affichez votre score de visibilité et suivez vos performances par rapport aux autres marques.
 * explorer les tableaux de bord du trafic généré par l’IA [agentique](/help/dashboards/agentic-traffic.md) et du [trafic de recommandation](/help/dashboards/referral-traffic.md), si le transfert des journaux CDN a été configuré ;
 * Utiliser les [opportunités](/help/dashboards/opportunities-overview.md) pour identifier les améliorations de contenu et techniques ;
 * exporter des données et collaborer avec votre équipe ou inviter vos collègues à utiliser le produit.

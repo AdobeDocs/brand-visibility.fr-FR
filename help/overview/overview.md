@@ -4,9 +4,16 @@ description: Découvrez comment Adobe Brand Visibility (anciennement LLM Optimiz
 feature: Onboarding
 autotag-review: '2026-07-15T18:10:25.350Z'
 TQID: 'https://experienceleague.adobe.com/C-54mDBaDgmIWPOrLhkeUHlK1cXMbX0kRNrJZTC--4c'
-product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2:
+  - id: c898dfb2-0885-42fb-b2af-b2d756752646
+  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+topic_v2:
+  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+  - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
 source-wordcount: 671
@@ -69,8 +76,8 @@ La GEO (optimisation des moteurs génératifs) est par nature transversale. Adob
 
 Avec Adobe Brand Visibility, vous pouvez :
 
-**Mesurer la visibilité de la marque** : suivez quand, où et à quelle fréquence votre marque est mentionnée dans les résultats de recherche optimisée par l’IA. Allez au-delà des conjonctures grâce à un score de visibilité clair que vous pouvez utiliser comme base d’évaluation sur la durée. Voir la vue de la Visibilité des marques [](/help/dashboards/brand-visibility-overview.md).
-**Évaluer les autres marques** - Observez les performances de votre marque par rapport aux autres dans les moteurs génératifs. Identifiez les lacunes en matière de part de voix et découvrez les avantages concurrentiels. Voir la vue de la Visibilité des marques [](/help/dashboards/brand-visibility-overview.md).
+**Mesurer la visibilité de la marque** : suivez quand, où et à quelle fréquence votre marque est mentionnée dans les résultats de recherche optimisée par l’IA. Allez au-delà des conjonctures grâce à un score de visibilité clair que vous pouvez utiliser comme base d’évaluation sur la durée. Voir la vue de la Visibilité des marques [&#128279;](/help/dashboards/brand-visibility-overview.md).
+**Évaluer les autres marques** - Observez les performances de votre marque par rapport aux autres dans les moteurs génératifs. Identifiez les lacunes en matière de part de voix et découvrez les avantages concurrentiels. Voir la vue de la Visibilité des marques [&#128279;](/help/dashboards/brand-visibility-overview.md).
 **Découvrir les opportunités exploitables** : identifiez les opportunités de contenu (par exemple, les FAQ, les résumés, les schémas) et les opportunités techniques (explorabilité, problèmes d’indexation) qui augmentent directement les mentions et les références. Référez-vous au [tableau de bord des opportunités](/help/dashboards/opportunities-overview.md).
 **Suivre l’impact du trafic provenant de l’IA** : surveillez le trafic généré par l’IA agentique (provenant des assistants IA) et le trafic de recommandation (clics des utilisateurs et des utilisatrices à partir des références) vers vos propriétés. Reliez la visibilité GEO à un engagement réel. Référez-vous au [tableau de bord du trafic généré par l’IA agentique](/help/dashboards/agentic-traffic.md) et au [tableau de bord du trafic de recommandation](/help/dashboards/referral-traffic.md).
 **Favoriser la collaboration entre équipes** : partager les tableaux de bord, attribuer des responsables pour les prompts ou catégories, et garantir le suivi des objectifs de visibilité entre les fonctions marketing, SEO et communication. Référez-vous au [tableau de bord de collaboration](/help/dashboards/collaboration.md).
