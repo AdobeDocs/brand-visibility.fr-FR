@@ -1,19 +1,19 @@
 ---
-user-guide-title: Adobe Brand Visibility
-breadcrumb-title: Adobe Brand Visibility
+user-guide-title: Adobe Brand Visibility
+breadcrumb-title: Adobe Brand Visibility
 user-guide-description: 'Dynamisez votre marque avec Adobe Brand Visibility. Suivez des mentions, découvrez des informations et imposez-vous dans la recherche optimisée par l’IA. Prenez le contrôle de votre visibilité : commencez à l’optimiser dès maintenant !'
-nudge: all
-source-git-commit: be14d1f0be4f41f508899a5a91d0ccdf88ddef8b
+nudge: purple
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
 source-wordcount: '211'
-ht-degree: 64%
+ht-degree: 70%
 
 ---
 
 
-# Adobe Brand Visibility {#using}
+# Adobe Brand Visibility {#using}
 
-+ [Adobe Brand Visibility](/help/home.md)
++ [Adobe Brand Visibility](/help/home.md)
 + Adobe Brand Visibility Essentials{#essentials}
   + [Nouveautés de Adobe Brand Visibility](/help/overview/whats-new.md)
   + [Présentation de Adobe Brand Visibility](/help/overview/overview.md)

@@ -4,20 +4,12 @@ description: Découvrez comment Adobe Brand Visibility identifie les pages où l
 feature: Opportunities
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 55d7496358dc4a51cd65480ba22b893fdfd99635
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
 source-wordcount: 933
 ht-degree: 87%
@@ -39,7 +31,7 @@ Elle présente trois mesures clés en un coup d’œil :
 
 ![Tableau de bord Récupérer la visibilité du contenu](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-Pour une présentation vidéo de cette opportunité, vous pouvez regarder [Récupérer la Visibilité du contenu &#x200B;](https://www.youtube.com/watch?v=BigPyJssFCw).
+Pour une présentation vidéo de cette opportunité, vous pouvez regarder [Récupérer la Visibilité du contenu ](https://www.youtube.com/watch?v=BigPyJssFCw).
 
 Cette opportunité peut être optimisée à l’aide d’[Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md). Les optimisations sont destinées exclusivement aux agents d’IA et n’ont pas d’impact sur les visiteurs humains (diffusion uniquement aux robots). Les optimisations sont ensuite appliquées à la couche CDN sans modification du CMS et peuvent être effectives en quelques minutes sans intervention des équipes de développement, ce qui en fait un déploiement rapide et à faible risque.
 
