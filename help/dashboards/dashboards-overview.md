@@ -15,10 +15,10 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 85daef31175075abbc8f3f63c09912730e01c8d3
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 328
-ht-degree: 48%
+source-wordcount: 715
+ht-degree: 76%
 
 ---
 
@@ -107,8 +107,8 @@ CARDS
                     <p class="is-size-6">La visibilité de l'IA, optimisée par Semrush, vous donne une base instantanée et vous permet de voir la demande réelle autour de votre marque.</p>
                 </div>
                 <a href="./ai-visibility.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-<span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
-</a>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
+                </a>
             </div>
         </div>
     </div>
@@ -130,8 +130,8 @@ CARDS
                     <p class="is-size-6">Le tableau de bord Stratégie d'invite vous recommande des invites et le tableau de bord Bibliothèque d'invites vous permet de gérer vos invites.</p>
                 </div>
                 <a href="./prompt-management.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-<span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
-</a>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
+                </a>
             </div>
         </div>
     </div>
@@ -153,8 +153,8 @@ CARDS
                     <p class="is-size-6">Effectue le suivi de l’apparence de votre marque sur les plateformes de recherche LLM, y compris l’analyse des sentiments et l’évaluation des autres marques.</p>
                 </div>
                 <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-<span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
-</a>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
+                </a>
             </div>
         </div>
     </div>
@@ -176,8 +176,8 @@ CARDS
                     <p class="is-size-6">Met en évidence le trafic provenant des LLM qui échappent aux analyses traditionnelles, ce qui vous permet de connecter la découverte assistée par IA à l’engagement et au chiffre d’affaires.</p>
                 </div>
                 <a href="./agentic-traffic.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-<span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
-</a>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
+                </a>
             </div>
         </div>
     </div>
@@ -199,8 +199,8 @@ CARDS
                     <p class="is-size-6">Mesure les visites humaines provenant de références générées par l’IA qui vous permettent de découvrir l’interaction réelle des utilisateurs et des utilisatrices avec l’IA.</p>
                 </div>
                 <a href="./referral-traffic.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-<span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
-</a>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
+                </a>
             </div>
         </div>
     </div>
@@ -222,8 +222,8 @@ CARDS
                     <p class="is-size-6">Vous donne de la visibilité sur les performances de vos URL dans les environnements de recherche optimisés par l’IA.</p>
                 </div>
                 <a href="./url-inspector.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-<span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
-</a>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
+                </a>
             </div>
         </div>
     </div>
@@ -245,8 +245,8 @@ CARDS
                     <p class="is-size-6">Met en évidence et détermine la priorité des informations exploitables qui améliorent les performances de visibilité de la marque et des citations, sur les plateformes de recherche optimisées par l’IA.</p>
                 </div>
                 <a href="./opportunities-overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-<span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
-</a>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
+                </a>
             </div>
         </div>
     </div>
@@ -268,8 +268,8 @@ CARDS
                     <p class="is-size-6">Vous permet d’activer le travail d’équipe interfonctionnel en vous permettant d’inviter des collègues dans un espace de travail partagé.</p>
                 </div>
                 <a href="./collaboration.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-<span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
-</a>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
+                </a>
             </div>
         </div>
     </div>
@@ -291,8 +291,8 @@ CARDS
                     <p class="is-size-6">Permet aux entreprises de gérer les marques dans Adobe Brand Visibility et de configurer le réseau CDN et les intégrations.</p>
                 </div>
                 <a href="./customer-configuration.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-<span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
-</a>
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
+                </a>
             </div>
         </div>
     </div>

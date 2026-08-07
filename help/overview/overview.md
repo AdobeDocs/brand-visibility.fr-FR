@@ -14,10 +14,10 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
-source-git-commit: 9baeae67c68ee6b5d0d9374ad70f59f5b823ad55
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 540
-ht-degree: 47%
+source-wordcount: 671
+ht-degree: 59%
 
 ---
 
@@ -76,11 +76,11 @@ La GEO (optimisation des moteurs génératifs) est par nature transversale. Adob
 
 Avec Adobe Brand Visibility, vous pouvez :
 
-**Mesurer la Visibilité des marques** - Suivez quand, où et à quelle fréquence votre marque est mentionnée dans les résultats de recherche optimisés par l’IA. Allez au-delà des conjectures avec un score de visibilité clair que vous pouvez comparer au fil du temps. Voir la vue de la Visibilité des marques [&#128279;](/help/dashboards/brand-visibility-overview.md).
-**Comparer les autres** - Voyez comment votre marque se compare aux autres, y compris aux concurrents dans les moteurs génératifs. Identifiez les lacunes en matière de parts de voix et découvrez les avantages concurrentiels. Voir la vue de la Visibilité des marques [&#128279;](/help/dashboards/brand-visibility-overview.md).
-**Découvrir des opportunités exploitables** - Identifiez les opportunités de contenu (par exemple, FAQ, résumés, schémas) et les opportunités techniques (explorabilité, problèmes d’indexation) qui augmentent directement les mentions et les citations. Voir [Tableau de bord des opportunités](/help/dashboards/opportunities-overview.md).
-**Suivi de l’impact du trafic depuis l’IA** - Surveillez le trafic des agences (provenant des assistants d’IA) et des trafics de recommandation (clics des utilisateurs dans les citations) vers vos propriétés. Liez la visibilité géographique à un engagement réel. Voir [Tableau de bord du trafic dynamique](/help/dashboards/agentic-traffic.md) et [Tableau de bord du Trafic de recommandation &#x200B;](/help/dashboards/referral-traffic.md).
-**Activer Team Collaboration** - Partagez des tableaux de bord, attribuez des propriétaires pour les invites ou les catégories, et assurez-vous que les objectifs de visibilité sont suivis dans les fonctions de marketing, d&#39;optimisation du moteur de recherche (SEO) et de communication. Voir [Tableau de bord &#x200B;](/help/dashboards/collaboration.md).
+**Mesurer la visibilité de la marque** : suivez quand, où et à quelle fréquence votre marque est mentionnée dans les résultats de recherche optimisée par l’IA. Allez au-delà des conjonctures grâce à un score de visibilité clair que vous pouvez utiliser comme base d’évaluation sur la durée. Voir la vue de la Visibilité des marques [&#128279;](/help/dashboards/brand-visibility-overview.md).
+**Évaluer les autres marques** - Observez les performances de votre marque par rapport aux autres dans les moteurs génératifs. Identifiez les lacunes en matière de part de voix et découvrez les avantages concurrentiels. Voir la vue de la Visibilité des marques [&#128279;](/help/dashboards/brand-visibility-overview.md).
+**Découvrir les opportunités exploitables** : identifiez les opportunités de contenu (par exemple, les FAQ, les résumés, les schémas) et les opportunités techniques (explorabilité, problèmes d’indexation) qui augmentent directement les mentions et les références. Référez-vous au [tableau de bord des opportunités](/help/dashboards/opportunities-overview.md).
+**Suivre l’impact du trafic provenant de l’IA** : surveillez le trafic généré par l’IA agentique (provenant des assistants IA) et le trafic de recommandation (clics des utilisateurs et des utilisatrices à partir des références) vers vos propriétés. Reliez la visibilité GEO à un engagement réel. Référez-vous au [tableau de bord du trafic généré par l’IA agentique](/help/dashboards/agentic-traffic.md) et au [tableau de bord du trafic de recommandation](/help/dashboards/referral-traffic.md).
+**Favoriser la collaboration entre équipes** : partager les tableaux de bord, attribuer des responsables pour les prompts ou catégories, et garantir le suivi des objectifs de visibilité entre les fonctions marketing, SEO et communication. Référez-vous au [tableau de bord de collaboration](/help/dashboards/collaboration.md).
 
 ## En savoir plus
 
