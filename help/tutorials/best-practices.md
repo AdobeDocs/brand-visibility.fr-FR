@@ -4,11 +4,22 @@ description: Découvrez les bonnes pratiques relatives à l’optimisation des L
 feature: Best Practices, Agentic Traffic, Brand Presence
 autotag-review: '2026-07-15T17:43:32.482Z'
 TQID: 'https://experienceleague.adobe.com/-6jlC0LzPlLvJwhl07pgeT3BDbzeP-K7LrfyhepJ5UA'
-product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2: id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cc72dcf1-72e1-48cc-b434-e7c27d62d67cid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2:
+  - id: c898dfb2-0885-42fb-b2af-b2d756752646
+  - id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2:
+  - id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2:
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+  - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
+  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
 workflow-type: tm+mt
 source-wordcount: 1725
@@ -139,7 +150,7 @@ Principaux canaux hors site :
 Bonnes pratiques :
 
 * Diversifiez votre empreinte hors site.
-* Surveillez les citations à l’aide de Adobe Brand Visibility. Voir la vue de la Visibilité des marques [](/help/dashboards/brand-visibility-overview.md).
+* Surveillez les citations à l’aide de Adobe Brand Visibility. Voir la vue de la Visibilité des marques [&#128279;](/help/dashboards/brand-visibility-overview.md).
 * Mettez à jour le contenu obsolète et recherchez de nouvelles opportunités d’inclusion.
 * Coordonnez-vous avec les équipes de relations publiques et en charge des réseaux sociaux.
 * Veillez à ce que les contributions soient impartiales et informatives.
@@ -157,14 +168,14 @@ Suivez ces mesures clés :
 * **Sentiment :** si la mention de votre marque est positive, neutre ou négative.
 * **Position :** l’endroit où votre marque est mentionnée dans la réponse (par exemple, début, milieu ou fin).
 
-Ces mesures se combinent en un score de **visibilité** qui vous indique la force de la présence de votre marque dans les réponses LLM. Afficher la vue de la Visibilité des marques [](/help/dashboards/brand-visibility-overview.md).
+Ces mesures se combinent en un score de **visibilité** qui vous indique la force de la présence de votre marque dans les réponses LLM. Afficher la vue de la Visibilité des marques [&#128279;](/help/dashboards/brand-visibility-overview.md).
 
 ### Stratégie de suivi
 
 Pour suivre la progression, procédez comme suit :
 
 1. Évaluez votre visibilité actuelle.
-   * Identifiez la fréquence et le lieu de référence de votre marque, ainsi que le sentiment dans Adobe Brand Visibility. Afficher la vue de la Visibilité des marques [](/help/dashboards/brand-visibility-overview.md).
+   * Identifiez la fréquence et le lieu de référence de votre marque, ainsi que le sentiment dans Adobe Brand Visibility. Afficher la vue de la Visibilité des marques [&#128279;](/help/dashboards/brand-visibility-overview.md).
    * Analysez les prompts où votre marque apparaît et ceux où elle n’apparaît pas.
    * Comparez la visibilité par rapport à d’autres marques, y compris par rapport à vos concurrents (dans **Suivi des autres** dans le [Tableau de bord de configuration cliente](/help/dashboards/customer-configuration.md)).
    * Vérifiez la visibilité sur les plateformes générées par les utilisateurs et les utilisatrices comme Reddit, Quora et Wikipedia. Segmentez par plateforme (ChatGPT, Google AI mode, etc.).
@@ -177,7 +188,7 @@ Pour suivre la progression, procédez comme suit :
    * Utilisez les fonctionnalités d’attribution pour associer les améliorations de visibilité au trafic, à l’engagement et aux conversions. Les fonctionnalités d’attribution de Adobe Brand Visibility vous permettent de connecter les améliorations des mesures de visibilité (mentions, citations, sentiment) à des résultats commerciaux réels tels que le trafic sur le site, l’interaction client et les conversions. Cela prouve le retour sur investissement de vos efforts d’optimisation.
    * Suivez les modifications apportées au trafic généré par l&#39;IA agentique et au trafic de recommandation pour valider le retour sur investissement de l’optimisation.
 1. Améliorer votre contenu
-   * Utilisez le [tableau de bord des opportunités](/help/dashboards/opportunities-overview.md) de Adobe Brand Visibility pour identifier et apporter immédiatement des modifications spécifiquement recommandées à votre site. Référez-vous aux [Opportunités ](/help/dashboards/opportunities-overview.md) (puis mesurez les résultats). Passez régulièrement en revue la section sur les opportunités et donnez suite aux recommandations.
+   * Utilisez le [tableau de bord des opportunités](/help/dashboards/opportunities-overview.md) de Adobe Brand Visibility pour identifier et apporter immédiatement des modifications spécifiquement recommandées à votre site. Référez-vous aux [Opportunités &#x200B;](/help/dashboards/opportunities-overview.md) (puis mesurez les résultats). Passez régulièrement en revue la section sur les opportunités et donnez suite aux recommandations.
    * Donnez la priorité aux pages dont la visibilité diminue.
    * Mettez à jour votre site web et d’autres contenus pour le rendre plus pertinent par rapport aux prompts que vous souhaitez cibler.
    * Ajoutez des FAQ à vos pages pour répondre aux questions des utilisateurs et des utilisatrices.
