@@ -20,7 +20,7 @@ topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
 workflow-type: tm+mt
 source-wordcount: 1725
 ht-degree: 87%
@@ -179,7 +179,7 @@ Pour suivre la progression, procédez comme suit :
    * Analysez les prompts où votre marque apparaît et ceux où elle n’apparaît pas.
    * Comparez la visibilité par rapport à d’autres marques, y compris par rapport à vos concurrents (dans **Suivi des autres** dans le [Tableau de bord de configuration cliente](/help/dashboards/customer-configuration.md)).
    * Vérifiez la visibilité sur les plateformes générées par les utilisateurs et les utilisatrices comme Reddit, Quora et Wikipedia. Segmentez par plateforme (ChatGPT, Google AI mode, etc.).
-   * Surveillez le trafic généré par l’IA agentique pour savoir quelles pages sont visitées par les LLM. Souvent, le trafic généré par l’IA agentique n’atteint **pas** la page d’accueil, mais d’autres pages situées plus bas dans la hiérarchie. Référez-vous au tableau de bord [Trafic généré par l’IA agentique](/help/assets/overview/agentic-traffic-card.png).
+   * Surveillez le trafic généré par l’IA agentique pour savoir quelles pages sont visitées par les LLM. Souvent, le trafic généré par l’IA agentique n’atteint **pas** la page d’accueil, mais d’autres pages situées plus bas dans la hiérarchie. Référez-vous au tableau de bord [Trafic généré par l’IA agentique](/help/assets/overview/agentic-traffic-card0.png).
 1. Surveillez les modifications au fil du temps.
    * Utilisez des filtres temporels pour effectuer le suivi des modifications hebdomadaires et mensuelles.
    * Surveillez les pics ou les baisses de score de visibilité.
