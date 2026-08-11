@@ -4,22 +4,15 @@ description: Découvrez comment utiliser le tableau de bord du trafic de recomma
 feature: Referral Traffic
 autotag-review: '2026-07-15T18:05:26.973Z'
 TQID: 'https://experienceleague.adobe.com/L1Aqqdbs-aPaX0Qj0ekHaQHjx0713gZfY740wIwAtRY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: e1e0219c-f879-479f-8427-888ed2a6e9c2id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
+source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
 workflow-type: tm+mt
-source-wordcount: 711
-ht-degree: 83%
+source-wordcount: 741
+ht-degree: 92%
 
 ---
 
@@ -28,12 +21,17 @@ ht-degree: 83%
 
 Le trafic de recommandation montre comment les visiteurs et visiteuses accèdent à votre site à partir de plateformes externes, de citations d’IA et de liens de recommandation. Il suit et analyse les sources de trafic, les tendances de recommandation et les mesures de conversion des sites web et plateformes externes. Cela vous aidera à comprendre quelles sources, régions et pages génèrent le trafic le plus engagé. <!--Data is sourced from the CDN logs, a privacy-preserving source that does not capture personal user data.--> Il existe également des filtres personnalisables pour vous aider à affiner les données affichées.
 
-Accédez à **Trafic de recommandation** et sélectionnez le site pour lequel vous souhaitez afficher les informations sur le Trafic de recommandation LLM.
+Accédez à **Trafic de recommandation** et sélectionnez le site pour lequel vous souhaitez afficher les informations sur le trafic de recommandation LLM.
 
-![Trafic de recommandation – Sélecteur de site (expérience orientée marque)](/help/assets/brand-centric-experience/referral-traffic-dashboard.png)
+![Trafic de recommandation — Sélecteur de site (expérience orientée marque)](/help/assets/brand-centric-experience/referral-traffic-dashboard.png)
 
 >[!NOTE]
->Par défaut, ce tableau de bord génère des informations sur le trafic à partir des **journaux CDN**. Si votre entreprise fait partie d’une offre payante, vous pouvez connecter **&#x200B;**&#x200B;ou **Google Analytics 4**(GA4) afin d’ajouter des données qui mesurent l’engagement sur le site et la découverte pilotée par l’IA. Ces données sont disponibles dans l’onglet **Impact commercial**. Notez que sans intégration à Adobe Analytics ou GA4, l’onglet n’est pas renseigné. Pour plus d’informations[&#128279;](/help/dashboards/adobe-analytics-integration.md) consultez Intégration d’Adobe Analytics ou [Intégration de Google Analytics](/help/dashboards/google-analytics-integration.md).
+>Par défaut, ce tableau de bord génère des informations sur le trafic à partir des **journaux CDN**. Si votre entreprise fait partie d’une offre payante, vous pouvez connecter **Adobe Analytics** ou **Google Analytics 4** (GA4) afin d’ajouter des données qui mesurent la découverte pilotée par l’IA et l’engagement sur le site. Ces données sont disponibles dans l’onglet **Impact commercial**. Notez que sans intégration à Adobe Analytics ou GA4, l’onglet reste vide. Voir ainsi [Intégration à Adobe Analytics](/help/dashboards/adobe-analytics-integration.md) ou [Intégration à Google Analytics](/help/dashboards/google-analytics-integration.md) pour plus d’informations.
+
+<!-- -->
+
+>[!NOTE]
+>Vous pouvez également connecter **** (CJA) pour remplir l’onglet **Impact commercial**, une fois CJA activé pour votre organisation. Voir [Intégration de ](/help/dashboards/customer-journey-analytics-integration.md) pour plus d’informations.
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
@@ -49,7 +47,7 @@ Cette page contient les éléments suivants :
 
 Lors de la première connexion, le tableau de bord du trafic de recommandation peut apparaître vide. Pour afficher vos données, vous devez configurer le transfert des journaux CDN.
 
-Vous pouvez ajouter des informations de transfert de journal CDN en accédant à **Brands Management** et en cliquant sur le libellé **CDN**.
+Vous pouvez ajouter des informations sur le transfert de journaux CDN en accédant à **Gestion des marques** et en cliquant sur le libellé **CDN**.
 
 <!-- **Customer Configuration (classic experience):** Configure [CDN log forwarding](/help/dashboards/customer-configuration.md#cdn-configuration) by selecting **Go To Configuration**.-->
 
