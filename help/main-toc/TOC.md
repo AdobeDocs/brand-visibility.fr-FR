@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: 'Dynamisez votre marque avec Adobe Brand Visibility. Suivez des mentions, découvrez des informations et imposez-vous dans la recherche optimisée par l’IA. Prenez le contrôle de votre visibilité : commencez à l’optimiser dès maintenant !'
 nudge: purple
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
 workflow-type: tm+mt
-source-wordcount: '211'
-ht-degree: 70%
+source-wordcount: '215'
+ht-degree: 80%
 
 ---
 
@@ -69,12 +69,13 @@ ht-degree: 70%
     + [Akamai (BYOCDN)](/help/dashboards/optimize-at-edge/akamai-byocdn.md)
     + [Cloudflare (BYOCDN)](/help/dashboards/optimize-at-edge/cloudflare-byocdn.md)
     + [CloudFront (BYOCDN)](/help/dashboards/optimize-at-edge/cloudfront-byocdn.md)
-    + [Portail d’Azure (BYOCDN)](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md)
+    + [Azure Front Door (BYOCDN)](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md)
     + [Serveur HTTP Apache](/help/dashboards/optimize-at-edge/apache-http-server.md)
   + [Moteur De Mesure D&#39;Impact](/help/dashboards/opportunities/impact-measurement-engine.md)
   + [Contrôle d’accès](/help/dashboards/access-control.md)
   + [Intégration d’Adobe Analytics](/help/dashboards/adobe-analytics-integration.md)
-  + [Intégration de Google Analytics](/help/dashboards/google-analytics-integration.md)
+  + [Intégration de Google Analytics](/help/dashboards/google-analytics-integration.md)
+  + [Intégration de Customer Journey Analytics](/help/dashboards/customer-journey-analytics-integration.md)
   + [Suggestions Semrush](/help/dashboards/semrush-suggestions.md)
   + [Tentative de citation](/help/dashboards/citation-attempt.md)
   + [Personas synthétiques](/help/dashboards/synthetic-personas.md)
