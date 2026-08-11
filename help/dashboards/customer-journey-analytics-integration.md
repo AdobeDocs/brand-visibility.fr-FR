@@ -2,9 +2,9 @@
 title: Intégration de Customer Journey Analytics
 description: Découvrez comment connecter Customer Journey Analytics (CJA) à Adobe Brand Visibility pour mesurer les résultats commerciaux, l’engagement sur le site et les découvertes pilotées par l’IA dans le tableau de bord du Trafic de recommandation.
 feature: Referral Traffic
-source-git-commit: 5ea9619702cb802a84c74e990990fa03b545e9d9
+source-git-commit: 5fbf99d1003739eb239cd7ad725c858ba5d7c853
 workflow-type: tm+mt
-source-wordcount: '1525'
+source-wordcount: '1534'
 ht-degree: 9%
 
 ---
@@ -23,7 +23,7 @@ En connectant CJA, vous pouvez comprendre :
 
 ## Disponibilité {#availability}
 
-L’intégration de CJA est disponible une fois qu’elle a été activée pour votre organisation. Lorsqu’il est disponible, **&#x200B;**&#x200B;apparaît avec Adobe Analytics et GA4 dans le sélecteur de fournisseur d’analyses sous **Gestion des marques > Analytics**.
+L’intégration de CJA est disponible une fois qu’elle a été activée pour votre organisation. Lorsqu’il est disponible, **** apparaît avec Adobe Analytics et GA4 dans le sélecteur de fournisseur d’analyses sous **Gestion des marques > Analytics**.
 
 L’accès à CJA est distinct de l’accès à Adobe Brand Visibility. L’utilisateur Adobe connecté doit disposer d’un droit CJA actif et d’un accès à la vue de données requise dans la même organisation IMS que le site Adobe Brand Visibility sélectionné.
 
@@ -42,7 +42,7 @@ Vous n’avez **pas** besoin de créer un projet Adobe Developer Console, de con
 
 Le flux de connexion commence à partir du tableau de bord du [Trafic de recommandation](/help/dashboards/referral-traffic.md) comme suit :
 
-1. Ouvrez le Trafic de recommandation **&#x200B;**&#x200B;dans Adobe Brand Visibility. La vue par défaut est **Informations sur le trafic**.
+1. Ouvrez le Trafic de recommandation **** dans Adobe Brand Visibility. La vue par défaut est **Informations sur le trafic**.
 
 1. Sélectionnez l’onglet **Impact commercial**. Si aucun fournisseur Analytics n’est connecté, une bannière s’affiche : **Se connecter pour voir l’impact commercial**, avec **Se connecter à Analytics**.
 
@@ -53,6 +53,8 @@ Le flux de connexion commence à partir du tableau de bord du [Trafic de recomma
    ![Sélecteur de fournisseur Analytics dans la gestion des marques, avec Adobe Analytics, Google Analytics 4 et Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
 1. Si vous y êtes invité, sélectionnez **Se connecter** et authentifiez-vous auprès de l’Adobe ID ayant accès à CJA dans l’organisation IMS du site, puis sélectionnez **Se connecter**. Adobe Brand Visibility détecte les vues de données CJA disponibles par le biais de votre accès Adobe existant et les regroupe par connexion CJA lorsque ces informations sont disponibles.
+
+   ![Étape de connexion Customer Journey Analytics avec le bouton Connexion](/help/dashboards/assets/brands-management-cja-connect.png)
 
 1. Examinez la **Vue de données** suggérée. Adobe Brand Visibility présélectionne une vue de données recommandée lorsque cela est possible ; vous pouvez en sélectionner une autre.
 
