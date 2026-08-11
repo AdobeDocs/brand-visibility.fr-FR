@@ -23,7 +23,7 @@ En connectant CJA, vous pouvez comprendre :
 
 ## Disponibilité {#availability}
 
-L’intégration de CJA est disponible une fois qu’elle a été activée pour votre organisation. Lorsqu’il est disponible, **** apparaît avec Adobe Analytics et GA4 dans le sélecteur de fournisseur d’analyses sous **Gestion des marques > Analytics**.
+L’intégration de CJA est disponible une fois qu’elle a été activée pour votre organisation. Lorsqu’il est disponible, **&#x200B;**&#x200B;apparaît avec Adobe Analytics et GA4 dans le sélecteur de fournisseur d’analyses sous **Gestion des marques > Analytics**.
 
 L’accès à CJA est distinct de l’accès à Adobe Brand Visibility. L’utilisateur Adobe connecté doit disposer d’un droit CJA actif et d’un accès à la vue de données requise dans la même organisation IMS que le site Adobe Brand Visibility sélectionné.
 
@@ -42,7 +42,7 @@ Vous n’avez **pas** besoin de créer un projet Adobe Developer Console, de con
 
 Le flux de connexion commence à partir du tableau de bord du [Trafic de recommandation](/help/dashboards/referral-traffic.md) comme suit :
 
-1. Ouvrez le Trafic de recommandation **** dans Adobe Brand Visibility. La vue par défaut est **Informations sur le trafic**.
+1. Ouvrez le Trafic de recommandation **&#x200B;**&#x200B;dans Adobe Brand Visibility. La vue par défaut est **Informations sur le trafic**.
 
 1. Sélectionnez l’onglet **Impact commercial**. Si aucun fournisseur Analytics n’est connecté, une bannière s’affiche : **Se connecter pour voir l’impact commercial**, avec **Se connecter à Analytics**.
 
