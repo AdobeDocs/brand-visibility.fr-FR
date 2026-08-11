@@ -4,11 +4,18 @@ description: Découvrez comment utiliser le tableau de bord du trafic de recomma
 feature: Referral Traffic
 autotag-review: '2026-07-15T18:05:26.973Z'
 TQID: 'https://experienceleague.adobe.com/L1Aqqdbs-aPaX0Qj0ekHaQHjx0713gZfY740wIwAtRY'
-product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2: id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2: id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
-role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: e1e0219c-f879-479f-8427-888ed2a6e9c2id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2:
+  - id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2:
+  - id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2:
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+  - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
 source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
 workflow-type: tm+mt
 source-wordcount: 741
@@ -31,7 +38,7 @@ Accédez à **Trafic de recommandation** et sélectionnez le site pour lequel vo
 <!-- -->
 
 >[!NOTE]
->Vous pouvez également connecter **** (CJA) pour remplir l’onglet **Impact commercial**, une fois CJA activé pour votre organisation. Voir [Intégration de ](/help/dashboards/customer-journey-analytics-integration.md) pour plus d’informations.
+>Vous pouvez également connecter **&#x200B;**&#x200B;(CJA) pour remplir l’onglet **Impact commercial**, une fois CJA activé pour votre organisation. Voir [Intégration de &#x200B;](/help/dashboards/customer-journey-analytics-integration.md) pour plus d’informations.
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
