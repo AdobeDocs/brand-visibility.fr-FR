@@ -1,5 +1,5 @@
 ---
-source-git-commit: 66f8e4ab4959905042692ca9a89a2e223e52f6b8
+source-git-commit: 8f1c777d176e7d30de2dbcb81773c45842e29bed
 workflow-type: tm+mt
 source-wordcount: '521'
 ht-degree: 0%
@@ -62,4 +62,3 @@ Dans le référentiel public, des libellés automatisés sont affectés aux dema
 
 * **Modification envoyée à l’auteur** : l’auteur a été informé de la demande d’extraction en attente.
 * **ready-to-merge** : prêt à être examiné par notre équipe d’examen des demandes d’extraction.
-
