@@ -1,9 +1,9 @@
 ---
 title: Présentation de Brand Visibility
 description: Découvrez comment Brand Visibility mesure la visibilité de l’IA de votre organisation par rapport à la stratégie d’invite que vous avez configurée.
-source-git-commit: 5fb5d2d783b8cab0ba25846f10f35d42c8c312e7
+source-git-commit: 996d3f49558b5955667946722be051805039634f
 workflow-type: tm+mt
-source-wordcount: '801'
+source-wordcount: '771'
 ht-degree: 1%
 
 ---
@@ -56,7 +56,7 @@ Pour de meilleurs résultats :
 1. Utilisez **la visibilité de l’IA** pour comprendre le paysage Recherche optimisée par l&#39;IA et identifier les opportunités.
 1. Utilisez **Invite de stratégie** pour découvrir les conversations les plus pertinentes pour votre entreprise.
 1. Ajoutez ces invites à votre **bibliothèque d&#39;invites**.
-1. Utilisez **&#x200B;**&#x200B;pour surveiller en permanence la visibilité et comparer les performances.
+1. Utilisez **** pour surveiller en permanence la visibilité et comparer les performances.
 
 ### Expériences Présence des marques {#brand-presence-experiences}
 
@@ -75,10 +75,8 @@ Le tableau suivant résume les modifications apportées aux mesures Présence de
 | Essai | Amélioré | Remarques |
 |---|---|---|
 | **Score de visibilité** | **Visibilité des marques** | Renommé. La visibilité des marques mesure le pourcentage d’invites dans lesquelles votre marque est mentionnée. |
-| **Mentions de marque** | **Réponses avec mentions** | Renommé. Calculée selon la même méthodologie que l&#39;expérience de l&#39;essai - chaque réponse est comptabilisée une fois si votre marque est mentionnée. |
-| **Citations** | **Réponses avec citations** | Renommé. Calculée selon la même méthodologie que l&#39;expérience de l&#39;essai - chaque réponse est comptée une fois si votre site Web est cité. |
-| - | **Mentions** | **Nouveau.** Comptabilise chaque occurrence de votre marque dans les réponses générées par l’IA. |
-| - | **Citations** | **Nouveau.** Comptabilise chaque occurrence de citation dans les réponses générées par l’IA. |
+| **Mentions de marque** | **Mentions** | Renommé. Calculée selon la même méthodologie que l&#39;expérience de l&#39;essai - chaque réponse est comptabilisée une fois si votre marque est mentionnée. |
+| **Citations** | **Citations** | Renommé. Calculée selon la même méthodologie que l&#39;expérience de l&#39;essai - chaque réponse est comptée une fois si votre site Web est cité. |
 | - | **Visibilité** | **Nouveau.** Mesure la fréquence d’utilisation de votre site web en tant que source dans les réponses générées par l’IA. |
 | **Popularité** | **Volume de rubrique** | Remplacé par le volume de recherche réel d’une rubrique au lieu d’une classification Élevée, Medium ou Faible. |
 | **Part de voix** | **Part de voix** | Mise à jour de la méthodologie qui intègre la demande de recherche et la position de classement afin de fournir une mesure plus représentative de la visibilité de votre marque. |
@@ -95,4 +93,4 @@ L’organisation de l’invite a également été mise à jour dans l’expérie
 
 >[!NOTE]
 >
->Certaines mesures de l’expérience améliorée utilisent des méthodologies mises à jour et des sources de données supplémentaires. Par conséquent, les valeurs peuvent être différentes de celles affichées au cours de l’expérience d’essai. Lorsque vous comparez les performances historiques, utilisez **Réponses avec mentions** et **Réponses avec citations** pour la comparaison la plus proche des mesures de l’essai, et concentrez-vous sur les tendances globales plutôt que sur des comparaisons de mesures individuelles directes.
+>Certaines mesures de l’expérience améliorée utilisent des méthodologies mises à jour et des sources de données supplémentaires. Par conséquent, les valeurs peuvent être différentes de celles affichées au cours de l’expérience d’essai. Lorsque vous comparez les performances historiques, utilisez **Mentions** et **Citations** pour effectuer la comparaison la plus proche des mesures de l’essai et concentrez-vous sur les tendances globales plutôt que sur les comparaisons directes de mesures individuelles.
