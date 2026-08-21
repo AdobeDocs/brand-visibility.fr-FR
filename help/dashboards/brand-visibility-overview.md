@@ -56,7 +56,7 @@ Pour de meilleurs résultats :
 1. Utilisez **la visibilité de l’IA** pour comprendre le paysage Recherche optimisée par l&#39;IA et identifier les opportunités.
 1. Utilisez **Invite de stratégie** pour découvrir les conversations les plus pertinentes pour votre entreprise.
 1. Ajoutez ces invites à votre **bibliothèque d&#39;invites**.
-1. Utilisez **** pour surveiller en permanence la visibilité et comparer les performances.
+1. Utilisez **&#x200B;**&#x200B;pour surveiller en permanence la visibilité et comparer les performances.
 
 ### Expériences Présence des marques {#brand-presence-experiences}
 
