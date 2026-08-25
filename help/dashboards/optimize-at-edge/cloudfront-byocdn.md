@@ -19,10 +19,10 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 2557
-ht-degree: 78%
+ht-degree: 87%
 
 ---
 
@@ -61,7 +61,7 @@ Il existe deux façons de configurer CloudFront pour optimiser dans Edge :
 
 >[!NOTE]
 >
->La configuration guidée est disponible en tant que fonctionnalité d’accès anticipé pour les comptes éligibles. Pour obtenir de l’aide sur l’intégration, contactez votre équipe de compte Adobe ou envoyez un e-mail à [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+>La configuration guidée est disponible en tant que fonctionnalité d’accès anticipé pour les comptes éligibles. Pour obtenir de l’aide sur l’intégration, contactez votre équipe de compte Adobe ou envoyez un e-mail à [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Option 2 : Configuration manuelle
 
@@ -85,7 +85,7 @@ Procédez comme suit pour configurer CloudFront manuellement.
    |--------|-------|
    | `x-edgeoptimize-api-key` | Votre clé API |
    | `x-forwarded-host` | `www.example.com` |
-   | `x-edgeoptimize-fetcher-key` | Votre clé de récupération (requise uniquement en cas de WAF) |
+   | `x-edgeoptimize-fetcher-key` | Votre clé de récupérateur (requise uniquement en cas de liste autorisée WAF) |
 
    Remplacez `www.example.com` par le nom de domaine de votre site Web et `Your API key` par la clé API Edge Optimize fournie par votre représentant ou représentante Adobe.
 
@@ -271,9 +271,9 @@ Le rôle créé automatiquement est fourni avec une politique `AWSLambdaBasicExe
 
 #### Correction du lien des journaux CloudWatch
 
-Par défaut, le raccourci **Afficher les journaux CloudWatch** de la console Lambda renvoie vers `/aws/lambda/FUNCTION_NAME` dans `us-east-1` — le mauvais groupe de journaux pour Lambda@Edge. Configurez un groupe de journaux personnalisé afin que le lien pointe vers le chemin d’accès correct.
+Par défaut, le raccourci **Afficher les journaux CloudWatch** de la console Lambda renvoie vers `/aws/lambda/FUNCTION_NAME` dans `us-east-1` ; le mauvais groupe de journaux pour Lambda@Edge. Configurez un groupe de journaux personnalisé afin que le lien pointe vers le chemin d’accès correct.
 
-**Navigation :** Console AWS > Lambda > [votre fonction] > Configuration > Outils de surveillance et d’opérations
+**Navigation :** Console AWS > Lambda > [votre fonction] > Configuration > Outils de surveillance et d’opérations
 
 1. Cliquez sur **Modifier**.
 
@@ -288,7 +288,7 @@ Par défaut, le raccourci **Afficher les journaux CloudWatch** de la console Lam
 5. Cliquez sur **Enregistrer**.
 
 >[!NOTE]
->Même après ce correctif, le lien **Afficher les journaux CloudWatch** ouvre le nom correct du groupe de journaux, mais peut n’afficher aucune donnée si vous vous trouvez dans la mauvaise région. Les journaux Lambda@Edge sont écrits dans la région Edge qui a traité la requête (par exemple, `eu-west-1`, `ap-south-1`), et non `us-east-1`. Vous devez toujours passer à la bonne région dans CloudWatch pour afficher les journaux.
+>Même après ce correctif, le lien **Afficher les journaux CloudWatch** ouvre le nom du groupe de journaux correct, mais peut n’afficher aucune donnée si vous vous trouvez dans la mauvaise région. Les journaux Lambda@Edge sont écrits dans la région de l’emplacement Edge qui a servi la demande (par exemple, `eu-west-1`, `ap-south-1`), et non pas dans `us-east-1`. Vous devez toujours passer à la bonne région dans CloudWatch pour afficher les journaux.
 
 #### Publication d’une version
 
@@ -321,7 +321,7 @@ Par défaut, le raccourci **Afficher les journaux CloudWatch** de la console Lam
 
 4. Cliquez sur **Enregistrer les modifications**.
 
-### Autoriser l’optimisation sur Edge via des règles de pare-feu (facultatif)
+### Autoriser Optimize at Edge via des règles de pare-feu (facultatif)
 
 {{waf-allowlist-setup}}
 

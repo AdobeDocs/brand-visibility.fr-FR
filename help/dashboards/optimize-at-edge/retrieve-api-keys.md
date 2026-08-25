@@ -17,7 +17,7 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 334
 ht-degree: 85%
@@ -33,7 +33,7 @@ Avant de configurer votre réseau CDN, récupérez vos clés d’API Edge Optimi
 
 1. Accédez à **Brands Management** et cliquez sur le libellé **CDN**.
 
-   ![Gestion des marques – Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestion des marques — Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 2. Repérez la section **Déployer les optimisations vers les agents IA**. Cochez la case **Activer le moteur d’optimisation**.
 
@@ -50,7 +50,7 @@ Avant de configurer votre réseau CDN, récupérez vos clés d’API Edge Optimi
    >[!NOTE]
    >La boîte de dialogue peut indiquer que l’installation n’est pas terminée. Ceci est normal tant que le routage n’a pas été vérifié ; vous pouvez toujours copier la clé API afin que votre équipe informatique ou CDN puisse terminer la configuration.
 
-De plus, si vous avez besoin d’aide pour les étapes ci-dessus, contactez votre équipe de équipe Adobe en charge des comptes ou `llmo-at-edge@adobe.com`.
+De plus, si vous avez besoin d’aide pour les étapes ci-dessus, contactez votre équipe de équipe Adobe en charge des comptes ou `abv-at-edge@adobe.com`.
 
 ## Clé API d’évaluation (facultative)
 
@@ -72,7 +72,7 @@ Pour valider le routage dans un environnement inférieur avant d’activer le ro
 
 Déployez les mêmes règles de routage sur votre environnement de préproduction à l’aide de la clé API de préproduction.
 
-Si vous avez besoin d’aide, contactez `llmo-at-edge@adobe.com`.
+Si vous avez besoin d’aide, contactez `abv-at-edge@adobe.com`.
 
 ## Étapes suivantes
 

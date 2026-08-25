@@ -18,10 +18,10 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
-source-wordcount: 1170
-ht-degree: 46%
+source-wordcount: 1218
+ht-degree: 61%
 
 ---
 
@@ -32,7 +32,7 @@ Cette configuration achemine le trafic généré par l’IA agentique (demandes 
 
 **Conditions préalables**
 
-Avant de configurer les règles du gestionnaire de propriétés Akamai, vérifiez que vous disposez des éléments suivants :
+Avant de configurer les règles du gestionnaire de propriétés Akamai, vérifiez que vous disposez des éléments suivants :
 
 * Accès au gestionnaire de propriétés Akamai pour votre domaine.
 * Clé d’API Edge Optimize récupérée à partir de l’interface utilisateur de Adobe Brand Visibility. Pour connaître les étapes, voir [Récupération de vos clés API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
@@ -78,7 +78,7 @@ Si vous ne disposez pas déjà d’un client d’API approprié, créez-en un da
 
 >[!NOTE]
 >
->La configuration guidée est disponible en tant que fonctionnalité d’accès anticipé pour les comptes éligibles. Pour obtenir de l’aide sur l’intégration, contactez votre équipe de compte Adobe ou envoyez un e-mail à [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+>La configuration guidée est disponible en tant que fonctionnalité d’accès anticipé pour les comptes éligibles. Pour obtenir de l’aide sur l’intégration, contactez votre équipe de compte Adobe ou envoyez un e-mail à [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Option 2 : Configuration manuelle
 
@@ -139,7 +139,7 @@ Définissez les en-têtes de requête entrante suivants :
 
 ![Modifier les en-têtes des requêtes entrantes](/help/assets/optimize-at-edge/akamai-step5-request.png)
 
-### Autoriser l’optimisation sur Edge via des règles de pare-feu (facultatif)
+### Autoriser Optimize at Edge via des règles de pare-feu (facultatif)
 
 {{waf-allowlist-setup}}
 
@@ -165,44 +165,64 @@ Définir l’en-tête `x-forwarded-host` sur `{{builtin.AK_HOST}}`
 
 ### &#x200B;9. Basculement de site
 
-La configuration de basculement de site comporte deux parties : un comportement de basculement dans la règle de routage principale Optimiser pour Edge et une règle sœur qui ajoute un en-tête de réponse lorsque le basculement se produit.
+La configuration de basculement de site comporte deux parties : le comportement de basculement (configuré dans la règle principale de routage Optimisation à la périphérie) et une règle d’en-tête de test de basculement distincte.
 
-#### 9 bis. Configuration du comportement de basculement de site
+#### 9 bis. Comportement de basculement de site (dans la règle principale de routage d’optimisation à la périphérie)
 
-Dans la règle de routage principale Optimiser sur Edge , créez une règle enfant nommée **Comportement de basculement de site**. Définissez-la sur **Ne correspond à aucun** et ajoutez les critères suivants :
+Dans la règle de routage Optimize at Edge principale, créez une règle enfant nommée **Comportement de basculement de site**. Définissez-la sur **Ne correspond à aucun** et ajoutez les critères suivants :
 
 * Le **code d’état de réponse** est compris entre `400` et `599`.
 * Le **délai d’expiration d’origine** est `Yes`.
 
+Ajoutez le comportement Basculement de site et le fragment de code XML avancé à cette règle enfant.
+
+>[!IMPORTANT]
+>
+>Le fragment de code XML de cette étape nécessite le comportement **Avancé**. Dans certains environnements Akamai, ce comportement n’est pas disponible pour la modification en libre-service. Si vous ne voyez pas l’option **Avancé**, contactez votre équipe de compte Akamai ou l’assistance Akamai pour activer la configuration requise.
+
 ![Basculement du site](/help/assets/optimize-at-edge/akamai-step9-failover.png)
 
-![Configuration du comportement de basculement de site](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
+Ajoutez l’en-tête de requête `x-edgeoptimize-request` avec la valeur `fo` via le code XML avancé :
 
-#### 9 ter. Configuration de la règle d’en-tête de réponse de basculement
+```
+<forward:availability.fail-action2>
+<add-header>
+<status>on</status>
+<name>x-edgeoptimize-request</name>
+<value>fo</value>
+</add-header>
+</forward:availability.fail-action2>
+```
+
+![Comportements de basculement](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
+
+#### 9 ter. Règle d’en-tête du test de basculement (règle sœur)
 
 >[!IMPORTANT]
 >
 >Créez la règle **Basculement EdgeOptimize - En-tête de test** en tant que règle **sœur** (au même niveau) des règles de routage — **non** imbriquée dans celles-ci. Dans l’arborescence des règles du Gestionnaire de propriétés Akamai, la hiérarchie doit se présenter comme suit :
 >
 >```
->▼ Optimize at Edge                         ← parent rule group
->   ▼ Optimize at Edge Routing               ← routing child
->       Site Failover Behavior                 ← nested child
->   EdgeOptimize Failover - Test Header      ← sibling of routing child
+>▼ Optimize at Edge                          ← parent rule
+>   ▼ Optimize at Edge Routing                ← routing rule
+>           Site Failover Behavior                ← child of the routing rule
+>   EdgeOptimize Failover - Test Header       ← sibling of the routing rule
 >```
 >
->La règle sœur est évaluée lorsqu’Akamai recrée la requête ayant échoué pour le nom d’hôte d’origine. Le critère de clé API sur la règle de routage empêche cette requête d’être envoyée à nouveau à Edge Optimize.
+>Cela permet de s’assurer que la règle d’en-tête du test de basculement évalue **toutes** les règles de routage, et pas seulement une.
 >
 >Assurez-vous également que la règle de **routage Optimize at Edge** n’est pas remplacée par une règle de correspondance ultérieure qui modifie l’origine, le comportement de mise en cache ou l’identifiant de cache pour les mêmes requêtes. Si une autre règle correspondante réinitialise ces comportements, le routage ou la mise en cache de l’option Optimiser à Edge risque de ne pas fonctionner comme prévu.
 
-![Configurer la règle d’en-tête de réponse de basculement](/help/assets/optimize-at-edge/akamai-step9-failover-header.png)
+Si la valeur `x-edgeoptimize-request` d’en-tête de requête est `fo`, définissez l’en-tête de réponse sortante `x-edgeoptimize-fo` sur `true`.
 
-Le basculement de site garantit que si Edge Optimize renvoie une erreur ou expire, Akamai recrée la demande pour votre nom d’hôte d’origine afin que le visiteur reçoive toujours la réponse habituelle du site.
+![Règles de basculement](/help/assets/optimize-at-edge/akamai-step9-failover-rules.png)
+
+Le basculement de site garantit que si Edge Optimize renvoie une erreur `4XX` ou `5XX`, la requête est automatiquement renvoyée à votre origine par défaut, de sorte que l’utilisateur final reçoive toujours une réponse.
 
 | Scénario | Comportement |
 | --- | --- |
-| Edge Optimize renvoie `2XX` ou `3XX` | La réponse optimisée est diffusée. `x-edgeoptimize-request-id` est présent. |
-| Edge Optimize renvoie `4XX`-`5XX`, ou l’origine expire | La requête est recréée pour le nom d’hôte d’origine. La réponse inclut `x-edgeoptimize-fo: true`. |
+| Edge Optimize renvoie `2XX` | La réponse optimisée est transmise à la clientèle. |
+| Edge Optimize renvoie `4XX` ou `5XX` | La demande est routée vers l’origine par défaut. |
 
 ## Vérifier la configuration
 

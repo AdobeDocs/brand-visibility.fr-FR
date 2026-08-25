@@ -20,10 +20,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 1706
-ht-degree: 75%
+ht-degree: 79%
 
 ---
 
@@ -34,7 +34,7 @@ Cette configuration achemine le trafic généré par l’IA agentique (demandes 
 
 **Conditions préalables**
 
-Avant de configurer les règles de routage de CloudFlare Worker, vérifiez que vous disposez des éléments suivants :
+Avant de configurer les règles de routage de CloudFlare Worker, vérifiez que vous disposez des éléments suivants :
 
 * Compte Cloudflare avec Workers activé sur votre domaine.
 * Accès aux paramètres DNS de votre domaine dans Cloudflare.
@@ -90,7 +90,7 @@ Pour la configuration manuelle, vous devez lier manuellement le programme de tra
 
 >[!NOTE]
 >
->La configuration guidée est disponible en tant que fonctionnalité d’accès anticipé pour les comptes éligibles. Pour obtenir de l’aide sur l’intégration, contactez votre équipe de compte Adobe ou envoyez un e-mail à [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+>La configuration guidée est disponible en tant que fonctionnalité d’accès anticipé pour les comptes éligibles. Pour obtenir de l’aide sur l’intégration, contactez votre équipe de compte Adobe ou envoyez un e-mail à [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Option 2 : Configuration manuelle
 
@@ -108,7 +108,7 @@ Suivez ces étapes pour créer et configurer manuellement le worker.
 
 ### Étape 2 : ajouter le code de programme de travail
 
-Après avoir créé le programme de travail, cliquez sur **Modifier le code** et remplacez le code par défaut par le code de [worker.js](https://github.com/adobe/llmo-code-samples/blob/main/optimize-at-edge/cloudflare/automation/src/worker.js). Si vous disposez déjà d’un programme de travail de Cloudflare, fusionnez le code avec votre code de programme de travail existant au lieu de le remplacer entièrement.
+Après avoir créé le worker, cliquez sur **Modifier le code** et remplacez le code par défaut par le code de [worker.js](https://github.com/adobe/llmo-code-samples/blob/main/optimize-at-edge/cloudflare/automation/src/worker.js). Si vous avez déjà un Cloudflare Worker existant, fusionnez le code avec votre code de worker existant au lieu de le remplacer entièrement.
 
 Cliquez sur **Enregistrer et déployer** pour publier le worker.
 
@@ -261,7 +261,7 @@ const FAILOVER_ON_5XX = false;
 | Échec des requêtes avec un hôte non valide | `EDGE_OPTIMIZE_TARGET_HOST` inclut le protocole (par exemple, `https://`). | Utilisez uniquement le nom de domaine sans protocole (par exemple, `example.com`, et non `https://example.com`). |
 | Erreur 530 lors du basculement | Cloudflare ne peut pas se connecter à l’origine ou la demande de basculement comporte des en-têtes non valides. | Assurez-vous que la fonction de basculement supprime les en-têtes Edge Optimize. Vérifiez que votre origine est accessible et que le DNS est correctement configuré. |
 
-## Autoriser l’optimisation sur Edge via des règles de pare-feu (facultatif)
+## Autoriser Optimize at Edge via des règles de pare-feu (facultatif)
 
 {{waf-allowlist-setup}}
 

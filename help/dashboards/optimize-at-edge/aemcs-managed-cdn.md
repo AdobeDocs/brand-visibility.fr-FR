@@ -21,7 +21,7 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 843
 ht-degree: 84%
@@ -51,7 +51,7 @@ Pour commencer à acheminer le trafic généré par l’IA agentique vers Edge 
 
 1. Accédez à **Brands Management** et cliquez sur le libellé **CDN**.
 
-   ![Gestion des marques – Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestion des marques — Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 2. Repérez la section **Déployer les optimisations vers les agents IA**. Cliquez sur le bouton **Ajouter**.
 
@@ -71,7 +71,7 @@ Pour commencer à acheminer le trafic généré par l’IA agentique vers Edge 
 
    Pour désactiver le routage à tout moment, revenez à la section **Déployer des optimisations vers les agents IA** de l’onglet **Configuration du réseau CDN** et cliquez sur **Désactiver**.
 
-De plus, si vous avez besoin d’aide pour les étapes ci-dessus, contactez votre équipe Adobe en charge des comptes ou `llmo-at-edge@adobe.com`.
+De plus, si vous avez besoin d’aide pour les étapes ci-dessus, contactez votre équipe Adobe en charge des comptes ou `abv-at-edge@adobe.com`.
 
 ## Dépannage
 
@@ -117,7 +117,7 @@ Utilisez la liste ci-dessous pour identifier l’erreur et suivre les instructio
 
    **Recommandation :** déconnectez-vous de Adobe Brand Visibility, reconnectez-vous, puis réessayez d’activer le routage.
 
-Si le problème persiste, contactez l’équipe Adobe en charge des comptes ou `llmo-at-edge@adobe.com`.
+Si le problème persiste, contactez l’équipe Adobe en charge des comptes ou `abv-at-edge@adobe.com`.
 
 ## (Facultatif) Vérifier la configuration
 
