@@ -4,27 +4,12 @@ description: Découvrez comment diffuser des optimisations dans Adobe Brand Visi
 feature: Opportunities
 autotag-review: '2026-07-15T18:10:00.249Z'
 TQID: 'https://experienceleague.adobe.com/nRq5punuSnNb4XXIJzkO1NGF66tsyN1rdt-O9dd8tmU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: e9001ce2-5245-4a8e-8601-dd958009072f
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 90799fe9dc000b598a3949822cb4fe7581950bfc
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021id: a6256a78-8814-462c-9627-86699b39cee1id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64fid: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: e9001ce2-5245-4a8e-8601-dd958009072fid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
 source-wordcount: 3288
 ht-degree: 86%
@@ -70,7 +55,7 @@ Démarrez le processus d’intégration dans votre compte Adobe Brand Visibility
 1. Pour les clients Fastly gérés par AEM Cloud Service, la configuration du routage est en libre-service et peut être effectuée directement dans l’interface utilisateur de Adobe Brand Visibility. Pour la clientèle qui utilise d’autres fournisseurs de réseau CDN, votre équipe informatique/réseau CDN doit effectuer la configuration requise et remplir les conditions préalables. Vous pouvez également vous reporter aux exemples de guides CDN fournis ci-dessous pour obtenir des conseils supplémentaires.
 
 >[!NOTE]
->Reportez-vous aux guides détaillés ci-dessous qui couvrent l’ensemble du flux d’intégration. Pour les problèmes non résolus par les guides, vous pouvez contacter `llmo-at-edge@adobe.com`.
+>Reportez-vous aux guides détaillés ci-dessous qui couvrent l’ensemble du flux d’intégration. Pour les problèmes non résolus par les guides, vous pouvez contacter `abv-at-edge@adobe.com`.
 
 Conditions requises pour votre équipe informatique/réseau CDN :
 
@@ -103,7 +88,7 @@ Pour guider le processus de configuration, sélectionnez votre fournisseur de r�
 
 >[!NOTE]
 >
->Si votre fournisseur de réseau CDN n’est pas répertorié ci-dessus ou si vous ne trouvez pas votre domaine ou votre adresse e-mail dans l’interface utilisateur de Adobe Brand Visibility, contactez `llmo-at-edge@adobe.com` pour obtenir de l’aide sur l’intégration. Une fois les configurations de configuration terminées, vous pouvez déployer des suggestions d’optimisation sur les opportunités Edge dans Adobe Brand Visibility.
+>Si votre fournisseur de réseau CDN n’est pas répertorié ci-dessus ou si vous ne trouvez pas votre domaine ou votre adresse e-mail dans l’interface utilisateur de Adobe Brand Visibility, contactez `abv-at-edge@adobe.com` pour obtenir de l’aide sur l’intégration. Une fois les configurations de configuration terminées, vous pouvez déployer des suggestions d’optimisation sur les opportunités Edge dans Adobe Brand Visibility.
 
 Chaque guide de configuration du réseau CDN ci-dessus comprend des étapes de vérification détaillées à la fin pour confirmer que le trafic généré par l’IA agentique est correctement acheminé et que le trafic humain n’est pas affecté.
 
@@ -125,7 +110,7 @@ Le tableau suivant présente les opportunités qui peuvent améliorer l’expér
 
 L’extension de navigateur [AI Content Visibility Checker](https://chromewebstore.google.com/detail/ai-content-visibility-che/jbjngahjjdgonbeinjlepfamjdmdcbcc) indique quelle part du contenu de votre page web est accessible aux LLM et ce qui reste masqué. Conçue comme un outil de diagnostic autonome et gratuit, elle ne nécessite aucune licence de produit ni configuration.
 
-En un seul clic, vous pouvez évaluer la lisibilité de n’importe quel site. Vous pouvez comparer côte à côte ce que voient les agents d’IA et ce que voient les utilisateurs et utilisatrices, et estimer la quantité de contenu pouvant être récupérée à l’aide de Adobe Brand Visibility. Consultez la page [L’IA peut-elle lire votre site web ?](https://business.adobe.com/fr/blog/introducing-the-llm-optimizer-chrome-extension) pour avoir plus d’informations.
+En un seul clic, vous pouvez évaluer la lisibilité de n’importe quel site. Vous pouvez comparer côte à côte ce que voient les agents d’IA et ce que voient les utilisateurs et utilisatrices, et estimer la quantité de contenu pouvant être récupérée à l’aide de Adobe Brand Visibility. Consultez la page [L’IA peut-elle lire votre site web ?](https://business.adobe.com/blog/introducing-the-llm-optimizer-chrome-extension) pour avoir plus d’informations.
 
 ## Opportunités détaillées
 
@@ -181,7 +166,7 @@ Consultez la section [Ajouter des résumés de transcription multimédia](/help/
 
 Pour chaque opportunité, vous pouvez prévisualiser, modifier, déployer, afficher en direct et restaurer les optimisations en périphérie.
 
->[!VIDEO](https://video.tv.adobe.com/v/3477986/?captions=fre_fr&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3477983/?learn=on&enablevpops)
 
 ### Prévisualiser
 
@@ -239,7 +224,7 @@ The CDN is where the optimized version of the page is assembled and delivered to
 
 Q : Que se passe-t-il si je ne suis pas encore intégré à Optimize at Edge ?
 
-Si vous cliquez sur **Déployer les optimisations** avant d’avoir terminé la configuration requise, rien ne sera appliqué à votre site. Au lieu de cela, une boîte de dialogue contextuelle vous invite à contacter notre équipe à l’adresse `llmo-at-edge@adobe.com` pour obtenir de l’aide sur l’intégration. Pendant l’exécution de l’intégration, vous pouvez toujours explorer les opportunités et les suggestions détectées, mais le workflow de déploiement en un clic restera inactif.
+Si vous cliquez sur **Déployer les optimisations** avant d’avoir terminé la configuration requise, rien ne sera appliqué à votre site. Au lieu de cela, une boîte de dialogue contextuelle vous invite à contacter notre équipe à l’adresse `abv-at-edge@adobe.com` pour obtenir de l’aide sur l’intégration. Pendant l’exécution de l’intégration, vous pouvez toujours explorer les opportunités et les suggestions détectées, mais le workflow de déploiement en un clic restera inactif.
 
 Q : Que se passe-t-il lorsque le contenu est mis à jour à la source ?
 
