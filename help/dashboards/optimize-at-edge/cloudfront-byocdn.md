@@ -19,10 +19,10 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 45119f7d209b692de80a24c7865654658acfe7f3
+source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
-source-wordcount: 2557
-ht-degree: 87%
+source-wordcount: 2589
+ht-degree: 86%
 
 ---
 
@@ -49,7 +49,7 @@ Il existe deux façons de configurer CloudFront pour optimiser dans Edge :
 
 ## Option 1 : configuration guidée dans Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3502224/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3502235/?captions=fre_fr&quality=12&learn=on){transcript=true}
 
 1. Ouvrez **Configuration du réseau CDN** pour l’URL que vous souhaitez configurer.
 2. Dans **Déployer les optimisations sur des agents d’IA**, sélectionnez **Activer** si nécessaire.
@@ -365,7 +365,9 @@ La réponse ne doit **pas** contenir l’en-tête `x-edgeoptimize-request-id`. L
 | `x-edgeoptimize-request-id` | Présent : contient un ID de requête unique | Absent |
 | `x-edgeoptimize-fo` | Présent uniquement en cas de basculement (valeur : `1`) | Absent |
 
-{{verify-routing-status-in-ui}}
+Le statut du routage du trafic peut également être vérifié dans l’interface utilisateur de Adobe Brand Visibility. Accédez à **Configuration du client** et sélectionnez l’onglet **Configuration du réseau CDN**.
+
+![Déployer des optimisations vers les agents IA - Terminé](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudfront.png)
 
 **4. Vérifier que les journaux sont correctement transmis**
 

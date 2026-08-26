@@ -17,9 +17,9 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
+source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
-source-wordcount: 334
+source-wordcount: 332
 ht-degree: 85%
 
 ---
@@ -35,9 +35,9 @@ Avant de configurer votre réseau CDN, récupérez vos clés d’API Edge Optimi
 
    ![Gestion des marques — Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
-2. Repérez la section **Déployer les optimisations vers les agents IA**. Cochez la case **Activer le moteur d’optimisation**.
+2. Repérez la section **Déployer les optimisations vers les agents IA**. Cliquez sur le bouton **Ajouter**.
 
-   ![Déployer des optimisations vers les agents IA — en attente](/help/assets/optimize-at-edge/byocdn-deploy-optimizations-pending.png)
+   ![Déployer des optimisations vers les agents IA — en attente](/help/assets/optimize-at-edge/cs-fastly-enable-button.png)
 
 3. Sélectionner **Activer** dans la boîte de dialogue de confirmation.
 
