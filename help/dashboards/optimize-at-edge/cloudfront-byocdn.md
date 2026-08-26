@@ -19,7 +19,7 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
+source-git-commit: 45119f7d209b692de80a24c7865654658acfe7f3
 workflow-type: tm+mt
 source-wordcount: 2557
 ht-degree: 87%
@@ -44,10 +44,12 @@ Avant de configurer CloudFront, assurez-vous d’avoir les éléments suivants 
 
 Il existe deux façons de configurer CloudFront pour optimiser dans Edge :
 
-* [**Option 1 : configuration guidée dans Adobe Brand Visibility (recommandée)**](#option-1-guided-setup-in-adobe-brand-visibility) — Utilisez Adobe Brand Visibility pour déployer la configuration de routage.
-* [**Option 2 : configuration manuelle**](#option-2-manual-setup) — Configurez le routage dans la console AWS.
+* [**Option 1 : configuration guidée dans Adobe Brand Visibility (recommandée)**](#option-1-guided-setup-in-adobe-brand-visibility) - Utilisez Adobe Brand Visibility pour déployer la configuration de routage.
+* [**Option 2 : configuration manuelle**](#option-2-manual-setup) - Configurez le routage dans la console AWS.
 
 ## Option 1 : configuration guidée dans Adobe Brand Visibility
+
+>[!VIDEO](https://video.tv.adobe.com/v/3502224/?quality=12&learn=on){transcript=true}
 
 1. Ouvrez **Configuration du réseau CDN** pour l’URL que vous souhaitez configurer.
 2. Dans **Déployer les optimisations sur des agents d’IA**, sélectionnez **Activer** si nécessaire.
