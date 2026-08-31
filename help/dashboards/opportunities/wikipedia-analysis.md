@@ -1,24 +1,18 @@
 ---
 title: Analyse Wikipédia
-description: Découvrez comment Adobe Brand Visibility analyse la présence de votre société sur Wikipédia et fournit des recommandations pour améliorer la visibilité des marques dans les résultats Recherche optimisée par l'IA.
+description: Découvrez comment Adobe Brand Visibility analyse la présence de votre entreprise sur Wikipédia et offre des recommandations pour améliorer la visibilité de la marque dans les résultats de la recherche optimisée par l’IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:40.599Z'
 TQID: 'https://experienceleague.adobe.com/6hIopMgj9ZrnFAV3XqzS1XIotYtBZc4GTKlcLbl8uiU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 984
-ht-degree: 88%
+ht-degree: 100%
 
 ---
 
@@ -41,7 +35,7 @@ Elle analyse votre page à partir de cinq critères :
 
 ## Fonctionnement
 
-Adobe Brand Visibility gratte la page Wikipédia de votre société et la compare à un ensemble de concurrents du secteur identifiés automatiquement en fonction de votre catégorie d’entreprise. Pour chaque critère, il calcule votre position par rapport à la moyenne du secteur et génère des recommandations spécifiques et hiérarchisées avec des sources de données associées.
+Adobe Brand Visibility analyse la page Wikipédia de votre entreprise et la compare à des concurrents identifiés automatiquement selon votre secteur.Pour chaque critère, il calcule votre position par rapport à la moyenne du secteur et génère des recommandations spécifiques et hiérarchisées avec des sources de données associées.
 
 Les résultats s’affichent dans trois onglets : **Suggestions et conseils**, **Comparaison avec les concurrents** et **Votre article**.
 
@@ -81,7 +75,7 @@ Chaque recommandation comprend :
 - **Importance** — L’impact sur la citabilité par les LLM et la note de qualité de Wikipédia.
 - **Résultat attendu** — Résultat spécifique et mesurable. Par exemple, « Ajouter plus de 65 références pour atteindre la moyenne du secteur et augmenter le nombre de références de 191 % ».
 
-## Comparaison des marchés
+## Comparaison sur le marché
 
 L’onglet **Comparaison avec les concurrents** affiche un tableau de comparaison concurrentielle et des graphiques comparant votre page Wikipédia à celles des entreprises du secteur.
 
@@ -125,11 +119,11 @@ Les concurrents sont identifiés automatiquement en fonction de la classificatio
 
 **Comment puis-je modifier ma page Wikipédia ?**
 
-Les modifications de pages Wikipédia doivent être effectuées directement sur Wikipédia en suivant leurs [directives éditoriales](https://en.wikipedia.org/wiki/Wikipedia:Editing_policy). Adobe Brand Visibility fournit les recommandations spécifiques et les sources de données dont vous avez besoin — les modifications elles-mêmes sont effectuées sur Wikipédia. Si votre article a été signalé pour des problèmes de ton, consultez la [politique de neutralité de point de vue](https://en.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view) de Wikipédia avant d’apporter des modifications.
+Les modifications de pages Wikipédia doivent être effectuées directement sur Wikipédia en suivant leurs [directives éditoriales](https://en.wikipedia.org/wiki/Wikipedia:Editing_policy). Adobe Brand Visibility fournit les recommandations et les sources de données dont vous avez besoin, mais les modifications doivent être effectuées sur Wikipédia.Si votre article a été signalé pour des problèmes de ton, consultez la [politique de neutralité de point de vue](https://en.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view) de Wikipédia avant d’apporter des modifications.
 
-**Puis-je appliquer des recommandations directement depuis Adobe Brand Visibility ?**
+**Puis-je appliquer des recommandations directement depuis Adobe Brand Visibility ?**
 
-Pas directement. Les modifications Wikipédia doivent être effectuées directement sur Wikipédia. Adobe Brand Visibility vous indique exactement ce qu’il faut corriger, pourquoi cela est important et où trouver les sources de support pour sauvegarder vos modifications.
+Pas directement. Les modifications Wikipédia doivent être effectuées directement sur Wikipédia. Adobe Brand Visibility vous indique exactement ce qu’il faut corriger, pourquoi c’est important et où trouver les sources pour étayer vos modifications.
 
 **À quelle fréquence l’analyse est-elle mise à jour ?**
 

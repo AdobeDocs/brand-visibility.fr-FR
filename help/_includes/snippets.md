@@ -1,28 +1,28 @@
 ---
 source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '159'
-ht-degree: 4%
+ht-degree: 100%
 
 ---
 # Fragments de code
 
-## Vérification du statut du routage dans Adobe Brand Visibility {#verify-routing-status-in-ui}
+## Vérifier le statut du routage dans Adobe Brand Visibility {#verify-routing-status-in-ui}
 
-Le statut du routage du trafic peut également être vérifié dans l’interface utilisateur de Adobe Brand Visibility. Accédez à **Configuration du client** et sélectionnez l’onglet **Configuration du réseau CDN**.
+Le statut du routage du trafic peut également être vérifié dans l’interface d’utilisation d’Adobe Brand Visibility.Accédez à **Configuration cliente** et sélectionnez l’onglet **Configuration du CDN**.
 
-![Déployer des optimisations vers les agents IA - Terminé](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick.png)
+![Déployer des optimisations vers les agents IA — Terminé](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick.png)
 
-## Autorisation de l’optimisation sur Edge via des règles de pare-feu (facultatif) {#waf-allowlist-setup}
+## Autorisation d’Optimize at Edge via des règles de pare-feu (facultatif) {#waf-allowlist-setup}
 
-Si votre réseau CDN utilise un WAF ou un gestionnaire de robots :
+Si votre CDN utilise un WAF ou un Bot Manager :
 
-* Placez sur la liste autorisée l’agent utilisateur `*AdobeEdgeOptimize/1.0*` dans votre WAF ou Gestionnaire de robots afin que le service Optimize at Edge puisse récupérer votre contenu d’origine.
-* Si votre pare-feu nécessite une vérification supplémentaire au-delà de l’agent utilisateur, générez un secret (par exemple, `openssl rand -hex 32`) et :
-  * Ajoutez des `x-edgeoptimize-fetcher-key` avec le secret dans vos règles de routage à côté des autres en-têtes `x-edgeoptimize-*`.
-  * Ajoutez une règle WAF ou Gestionnaire de robots pour autoriser les requêtes où `x-edgeoptimize-fetcher-key` correspond au même secret.
-* Optimiser dans Edge transmet cet en-tête en l’état : vous êtes propriétaire du cycle de vie complet des clés.
+* Placez sur la liste autorisée l’agent utilisateur ou utilisatrice `*AdobeEdgeOptimize/1.0*` dans votre WAF ou Bot Manager afin que le service Optimize at Edge puisse récupérer votre contenu d’origine.
+* Si votre pare-feu nécessite une vérification supplémentaire au-delà de l’agent utilisateur, générez un secret (par exemple, `openssl rand -hex 32`) et :
+  * Ajoutez `x-edgeoptimize-fetcher-key` avec le secret dans vos règles de routage à côté des autres en-têtes `x-edgeoptimize-*`.
+  * Ajoutez une règle WAF ou Bot Manager pour autoriser les demandes où `x-edgeoptimize-fetcher-key` correspond au même secret.
+* Optimize at Edge transmet cet en-tête en l’état : vous êtes propriétaire de l’ensemble du cycle de la clé.
 
-## Revenir à l’aperçu {#return-to-overview}
+## Revenir à la vue d’ensemble {#return-to-overview}
 
-Pour en savoir plus sur l’optimisation sur Edge, y compris sur les opportunités disponibles, les workflows d’optimisation automatique et les questions fréquentes, revenez à la [&#x200B; Présentation de l’optimisation sur Edge &#x200B;](/help/dashboards/optimize-at-edge/overview.md).
+Pour en savoir plus sur Optimize at Edge, y compris sur les opportunités disponibles, les workflows d’optimisation automatique et les questions fréquentes, revenez à la [Vue d’ensemble d’Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md).

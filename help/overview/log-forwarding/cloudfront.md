@@ -1,45 +1,35 @@
 ---
 title: Transfert de journaux – CloudFront
-description: Découvrez comment transférer les journaux CDN de CloudFront vers le compartiment S3 Adobe pour la collecte de données de trafic agentic dans Adobe Brand Visibility.
+description: Découvrez comment transférer les journaux CDN de CloudFront vers le compartiment S3 d’Adobe pour la collecte de données du trafic généré par l’IA agentique dans Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:47:22.372Z'
 TQID: 'https://experienceleague.adobe.com/0aPeInYmcNRZLHUdABG2cEpT-dXb6GhEMoNUqMLMusY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e69d5a42-0217-4ca5-9396-a9a826a170da
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e69d5a42-0217-4ca5-9396-a9a826a170daid: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 473
-ht-degree: 67%
+ht-degree: 100%
 
 ---
 
 
 # Transfert de journaux : CloudFront {#log-forwarding-cloudfront}
 
-Cette page explique comment transférer les journaux CDN de CloudFront vers le compartiment S3 d’Adobe pour la collecte de données du trafic généré par l’IA agentique. Vous utiliserez la page de configuration du réseau CDN de Adobe Brand Visibility pour vous intégrer à Adobe Brand Visibility. Une fois le processus d’intégration terminé, suivez les étapes indiquées sur cette page pour configurer le transfert des journaux dans la console du tableau de bord CloudFront.
+Cette page explique comment transférer les journaux CDN de CloudFront vers le compartiment S3 d’Adobe pour la collecte de données du trafic généré par l’IA agentique. Vous utiliserez la page de configuration du réseau CDN d’Adobe Brand Visibility pour l’intégration à Adobe Brand Visibility.Une fois le processus d’intégration terminé, suivez les étapes indiquées sur cette page pour configurer le transfert des journaux dans la console du tableau de bord CloudFront.
 
 ## Étape 1 : intégration dans Adobe Brand Visibility {#step-1}
 
 Sur la page Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/) :
 
-1. Accédez à **Gestion des marques**.
+1. Accédez à la **Gestion des marques**.
 
 1. Cliquez sur le libellé **CDN**.
 
-   ![Gestion des marques – Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestion des marques — Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Cliquez sur **Prise en main**.
 
@@ -71,17 +61,17 @@ Pour activer la journalisation standard, à partir de la [console de gestion AW
 
 1. Choisissez **Ajouter**, puis sélectionnez le service qui recevra les journaux, ici **Amazon S3**.
 
-1. Pour **Destination**, sélectionnez ou créez la ressource. Saisissez le **nom du compartiment**, vous pouvez copier la valeur de la page de configuration du réseau CDN Adobe Brand Visibility.
+1. Pour **Destination**, sélectionnez ou créez la ressource. Saisissez le **nom du compartiment**, vous pouvez copier la valeur de la page de configuration du réseau CDN d’Adobe Brand Visibility.
 
    ![Nom du compartiment CloudFront](/help/overview/assets/log-forwarding/cloudfront/cloudfront-bucket-name.png)
 
 1. Configurez les **paramètres supplémentaires** :
 
-   - **Sélection du champ** : choisissez les champs du fichier journal. Voir les champs obligatoires sur la page Configuration du réseau CDN Adobe Brand Visibility .
+   - **Sélection du champ** : choisissez les champs du fichier journal. Consultez les champs obligatoires sur la page Configuration du réseau CDN d’Adobe Brand Visibility.
 
      ![Sélection de champs CloudFront](/help/overview/assets/log-forwarding/cloudfront/cloudfront-field-selection.png)
 
-   - **Partitionnement** — copiez le **suffixe de chemin** de la page de configuration de Adobe Brand Visibility.
+   - **Partitionnement** : copiez le **suffixe de chemin** depuis la page de configuration d’Adobe Brand Visibility.
 
      ![Partitionnement CloudFront](/help/overview/assets/log-forwarding/cloudfront/cloudfront-partitioning.png)
 
@@ -95,13 +85,13 @@ Pour activer la journalisation standard, à partir de la [console de gestion AW
 
 ## Activer la journalisation standard pour la diffusion entre comptes {#cross-account}
 
-Le **compte source** (avec la distribution CloudFront) envoie les journaux d’accès au **compte de destination** (le compartiment S3 affiché dans la page de configuration du réseau CDN de Adobe Brand Visibility). Les deux comptes doivent disposer des autorisations appropriées.
+Le **compte source** (avec la distribution CloudFront) envoie les journaux d’accès au **compte de destination** (le compartiment S3 affiché dans la page de configuration du réseau CDN d’Adobe Brand Visibility). Les deux comptes doivent disposer des autorisations appropriées.
 
 Par exemple : le compte source `111111111111` envoie  les journaux à un compartiment S3 dans le compte de destination `222222222222`. Vous pouvez utiliser l’[interface de ligne de commande AWS](https://aws.amazon.com/cli/).
 
 >[!NOTE]
 >
->Dans les commandes ci-dessous, remplacez la valeur de l’ARN de destination de la diffusion (`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`) par la valeur de l’**ARN de destination de la diffusion** à partir de la page de configuration de Adobe Brand Visibility.
+>Dans les commandes ci-dessous, remplacez la valeur de l’ARN de destination de la diffusion (`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`) par la valeur de l’**ARN de destination de la diffusion** à partir de la page de configuration d’Adobe Brand Visibility.
 
 ![ARN de destination de la diffusion](/help/overview/assets/log-forwarding/cloudfront/cloudfront-delivery-destination-arn.png)
 

@@ -1,44 +1,35 @@
 ---
 title: Transfert de journaux - Akamai
-description: Découvrez comment transférer les journaux CDN d’Akamai vers le compartiment S3 Adobe pour la collecte de données de trafic agentic dans Adobe Brand Visibility.
+description: Découvrez comment transférer les journaux CDN d’Akamai vers le compartiment S3 d’Adobe pour la collecte de données du trafic généré par l’IA agentique dans Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:40:31.728Z'
 TQID: 'https://experienceleague.adobe.com/I-FHVzjiUvTwncGnfR2aAV2lOgtyltvac8aRN5LEQoE'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 624
-ht-degree: 65%
+ht-degree: 100%
 
 ---
 
 
 # Transfert de journaux : Akamai {#log-forwarding-akamai}
 
-Cette page explique comment transférer des journaux de CDN d’Akamai vers le compartiment S3 d’Adobe pour la collecte de données du trafic généré par l’IA agentique. Vous utiliserez la page de configuration du réseau CDN de Adobe Brand Visibility pour vous intégrer à Adobe Brand Visibility. Une fois le processus d’intégration terminé, suivez les étapes détaillées sur cette page pour configurer le transfert des journaux dans le panneau de configuration d’Akamai.
+Cette page explique comment transférer des journaux de CDN d’Akamai vers le compartiment S3 d’Adobe pour la collecte de données du trafic généré par l’IA agentique. Vous utiliserez la page de configuration du réseau CDN d’Adobe Brand Visibility pour l’intégration à Adobe Brand Visibility.Une fois le processus d’intégration terminé, suivez les étapes détaillées sur cette page pour configurer le transfert des journaux dans le panneau de configuration d’Akamai.
 
 ## Étape 1 : intégration dans Adobe Brand Visibility {#step-1}
 
 Sur la page Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/) :
 
-1. Accédez à **Gestion des marques**.
+1. Accédez à la **Gestion des marques**.
 
 1. Cliquez sur le libellé **CDN**.
 
-   ![Gestion des marques – Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestion des marques — Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Cliquez sur **Prise en main**.
 
@@ -62,9 +53,9 @@ Dans le panneau de configuration d’Akamai [https://control.akamai.com/](https:
 
 ## Étape 3 : sélectionner les paramètres des données {#step-3}
 
-Après avoir créé le flux, dans le panneau de contrôle Akamai, cliquez sur **Suivant** pour passer à l’onglet **Jeux de données**. Suivez les étapes de la documentation officielle d’Akamai pour sélectionner les [paramètres des données](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters). Les champs suivants de la configuration Adobe Brand Visibility seront nécessaires :
+Après avoir créé le flux, dans le panneau de configuration d’Akamai, cliquez sur **Suivant** pour poursuivre vers l’onglet **Jeux de données**. Suivez les étapes de la documentation officielle d’Akamai pour sélectionner les [paramètres des données](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters). Les champs suivants issus de la configuration d’Adobe Brand Visibility seront nécessaires :
 
-![Champs de configuration &#x200B;](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
+![Champs de configuration d’Adobe Brand Visibility](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
 
 Le mapping doit être effectué comme suit :
 
@@ -87,7 +78,7 @@ timeToFirstByte -> Time To First Byte
 
 >[!NOTE]
 >
->Le paramètre `queryStr` est facultatif. Vous pouvez l’omettre si la chaîne de requête contient des informations PII.
+>Le paramètre `queryStr`est facultatif. Vous pouvez l’omettre si la chaîne de requête contient des informations des informations personnelles identifiables (PII).
 
 Les champs de jeux de données Akamai (y compris les identifiants) sont les suivants :
 
@@ -109,19 +100,19 @@ Après avoir créé les flux de données et choisi les paramètres, vous devez c
 
 1. Dans **Destination**, sélectionnez **S3**.
 2. Dans **Nom**, entrez une description lisible et compréhensible pour la destination.
-3. Dans **Compartiment**, copiez le **Nom du compartiment** à partir de la page de configuration de Adobe Brand Visibility.
+3. Dans **Compartiment**, copiez le **Nom du compartiment** à partir de la page de configuration d’Adobe Brand Visibility.
 
    ![Nom du compartiment](/help/overview/assets/log-forwarding/common/bucket-name.png)
 
-4. Dans **Chemin du dossier**, copiez le **Chemin** de la page de configuration de Adobe Brand Visibility.
+4. Dans **Chemin du dossier**, copiez le **Chemin** à partir de la page de configuration d’Adobe Brand Visibility.
 
    ![Configuration du chemin](/help/overview/assets/log-forwarding/akamai/akamai-path-config.png)
 
-5. Dans **Region**, copiez le **Region** à partir de la page de configuration Adobe Brand Visibility.
+5. Dans **Région**, copiez la **Région** à partir de la page de configuration d’Adobe Brand Visibility.
 
    <!--![Region](/help/overview/assets/log-forwarding/common/region.png)-->
 
-6. Dans **ID de clé d’accès** et **Clé d’accès secrète**, copiez les deux valeurs à partir de la page de configuration de Adobe Brand Visibility.
+6. Dans **Identifiant de clé d’accès** et **Clé d’accès secrète**, copiez les deux valeurs à partir de la page de configuration d’Adobe Brand Visibility.
 
    ![Clés d’accès](/help/overview/assets/log-forwarding/common/access-keys.png)
 
@@ -129,15 +120,15 @@ Après avoir créé les flux de données et choisi les paramètres, vous devez c
 
 8. Dans le menu **Options de diffusion**, modifiez le champ **Nom de fichier** comme suit :
 
-   a. Modifiez le **préfixe**. Copiez la valeur de la page de configuration de Adobe Brand Visibility sous **Préfixe du fichier journal** :
+   a. Modifiez le **préfixe**. Copiez la valeur à partir de la page de configuration d’Adobe Brand Visibility, dans **Préfixe du fichier journal** :
 
    ```
    {%Y}-{%m}-{%d}T{%H}:{%M}:{%S}.000
    ```
 
-   b. Modifiez le **suffixe**. Copiez la valeur de la page de configuration de Adobe Brand Visibility sous **Suffixe du fichier journal**.
+   b. Modifiez le **suffixe**. Copiez la valeur à partir de la page de configuration d’Adobe Brand Visibility, dans **Suffixe du fichier journal**.
 
-9. Modifiez la **Fréquence d’envoi**. Copiez la valeur de la page de configuration de Adobe Brand Visibility sous **Intervalle de journal**.
+9. Modifiez la **Fréquence d’envoi**. Copiez la valeur à partir de la page de configuration d’Adobe Brand Visibility, dans **Intervalle de journalisation**.
 
    ![Intervalle de journalisation](/help/overview/assets/log-forwarding/akamai/akamai-log-interval.png)
 

@@ -1,26 +1,18 @@
 ---
 title: Restauration de la visibilité du contenu
-description: Découvrez comment Adobe Brand Visibility identifie les pages où le contenu critique est masqué aux agents d’IA et comment récupérer cette visibilité à l’aide de l’optimisation basée sur les périphériques.
+description: Découvrez comment Adobe Brand Visibility identifie les pages où le contenu critique est masqué pour les agents IA et comment récupérer cette visibilité à l’aide de l’optimisation basée sur Edge.
 feature: Opportunities
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 933
-ht-degree: 87%
+ht-degree: 100%
 
 ---
 
@@ -39,15 +31,15 @@ Elle présente trois mesures clés en un coup d’œil :
 
 ![Tableau de bord Récupérer la visibilité du contenu](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-Pour une présentation vidéo de cette opportunité, vous pouvez regarder [Récupérer la Visibilité du contenu &#x200B;](https://www.youtube.com/watch?v=BigPyJssFCw).
+Pour une présentation vidéo de cette opportunité, vous pouvez regarder [Récupérer la Visibilité du contenu ](https://www.youtube.com/watch?v=BigPyJssFCw).
 
 Cette opportunité peut être optimisée à l’aide d’[Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md). Les optimisations sont destinées exclusivement aux agents d’IA et n’ont pas d’impact sur les visiteurs humains (diffusion uniquement aux robots). Les optimisations sont ensuite appliquées à la couche CDN sans modification du CMS et peuvent être effectives en quelques minutes sans intervention des équipes de développement, ce qui en fait un déploiement rapide et à faible risque.
 
 ## Fonctionnement
 
-Adobe Brand Visibility analyse vos pages en comparant ce à quoi les agents d’IA peuvent accéder à ce qui est réellement présent sur la page. Les pages qui reçoivent un fort trafic généré par l’IA agentique, mais qui ont une faible visibilité du contenu sont affichées dans le tableau **URL avec des suggestions**, classées par volume de trafic agentique.
+Adobe Brand Visibility analyse vos pages en comparant ce à quoi les agents IA peuvent accéder à ce qui est réellement présent sur la page.Les pages qui reçoivent un fort trafic généré par l’IA agentique mais qui ont une faible visibilité du contenu sont affichées dans le tableau **URL avec des suggestions**, classées par volume de trafic agentique.
 
-Pour chaque URL affectée, Adobe Brand Visibility fournit :
+Pour chaque URL concernée, Adobe Brand Visibility fournit les informations suivantes :
 
 - **Analyse de l’IA** — Description du contenu manquant et des raisons pour lesquelles il est important qu’il soit citable par le LLM, ainsi qu’une liste des références de contenu pouvant être récupérées.
 - **Visibilité du contenu** — Pourcentage du contenu actuellement visible par les agents d’IA sur cette page.
@@ -99,11 +91,11 @@ Non. Optimize at Edge cible uniquement les agents utilisateurs d’IA. Les visit
 
 **Dois-je modifier mon CMS ou faire appel à l’équipe de développement ?**
 
-Non. L’optimisation est appliquée à la périphérie du réseau CDN et ne nécessite aucune modification du contenu, aucun déploiement de code ni aucune intervention de l’équipe de développement. Une fois l’intégration à Optimize dans Edge effectuée, vous pouvez déployer et annuler les modifications en quelques minutes directement à partir de l’interface de Adobe Brand Visibility.
+Non. L’optimisation est appliquée à la périphérie du réseau CDN et ne nécessite aucune modification du catalogue Adobe Commerce, aucun déploiement de code ni aucune intervention de l’équipe de développement. Une fois l’intégration à Optimize at Edge effectuée, vous pouvez déployer et restaurer les modifications en quelques minutes directement à partir de l’interface d’Adobe Brand Visibility.
 
 **Que se passe-t-il si le contenu de ma page change après le déploiement ?**
 
-Pour la Visibilité du contenu de récupération, Adobe Brand Visibility utilise des paramètres de durée de vie de cache réduits afin que toute mise à jour de contenu sur votre site déclenche une actualisation en quelques minutes. Les agents d’IA recevront toujours la version la plus récente de votre contenu.
+Pour l’opportunité Récupérer la visibilité du contenu, Adobe Brand Visibility définit une courte durée de vie du cache afin que toute mise à jour de contenu sur votre site déclenche une actualisation en quelques minutes.Les agents d’IA recevront toujours la version la plus récente de votre contenu.
 
 **Comment démarrer avec Optimize at Edge ?**
 

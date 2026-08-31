@@ -1,36 +1,25 @@
 ---
 title: 'Transfert de journal : autre (chargement manuel)'
-description: Découvrez comment charger manuellement les journaux CDN dans le compartiment S3 Adobe pour la collecte de données de trafic agentic dans Adobe Brand Visibility lors de l’utilisation d’un fournisseur de réseau CDN non pris en charge.
+description: Découvrez comment charger manuellement les journaux CDN dans le compartiment S3 d’Adobe pour la collecte de données du trafic généré par l’IA agentique dans Adobe Brand Visibility lors de l’utilisation d’un fournisseur de CDN non pris en charge.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T18:08:55.588Z'
 TQID: 'https://experienceleague.adobe.com/tuB95AJnFbB4O0o2BYHiRP-W0RTxzMeMLNg-5OjF-8s'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: dd952468-5202-43af-a365-6e0d2e67a703
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: dd952468-5202-43af-a365-6e0d2e67a703id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 674
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
 
 # Transfert de journal : autre (chargement manuel) {#log-forwarding-other}
 
-La méthode d’approvisionnement **Autre BYOCDN** est une option fourre-tout pour les clients qui souhaitent fournir des journaux CDN à Adobe Brand Visibility lorsque :
+La méthode d’approvisionnement **Autre BYOCDN** est une option générique pour les clientes et clients qui souhaitent transmettre des journaux CDN à Adobe Brand Visibility dans les cas suivants :
 
 - Les **chargements manuels** sont recommandés : par exemple, les équipes opérationnelles exportent les journaux et les chargent régulièrement.
 - Les **processus automatisés ad hoc** sont utilisés : scripts ponctuels, exportations planifiées, tâches sans serveur.
@@ -40,13 +29,13 @@ Cette méthode imite le modèle de « transfert continu » : les journaux son
 
 ## Étape 1 : intégration dans Adobe Brand Visibility {#step-1}
 
-Sous [&#128279;](https://abv.adobe.com/) :
+Dans [Adobe Brand Visibility](https://abv.adobe.com/) :
 
 1. Accédez à **Gestion des marques**.
 
 1. Cliquez sur le libellé **CDN**.
 
-   ![Gestion des marques – Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestion des marques — Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Cliquez sur **Prise en main**.
 

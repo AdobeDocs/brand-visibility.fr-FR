@@ -1,28 +1,18 @@
 ---
 title: Erreurs de trafic généré par l’IA agentique
-description: Découvrez comment Adobe Brand Visibility détecte les erreurs HTTP rencontrées par les agents d’IA qui explorent à votre site et comment les corriger pour améliorer l’accessibilité du contenu et la visibilité de l’IA.
+description: Découvrez comment Adobe Brand Visibility détecte les erreurs HTTP rencontrées par les assistants IA qui explorent votre site et comment les corriger pour améliorer l’accessibilité du contenu et sa visibilité pour l’IA.
 feature: Opportunities
 autotag-review: '2026-07-15T17:28:13.287Z'
 TQID: 'https://experienceleague.adobe.com/PWMllnv-p7VBlmv6bZ8jUQtLPSGW3jMH3RuikgyRKKw'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-subfeature_v2:
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
-  - id: d095671a-1355-40aa-8b5f-06c33c68080b
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+subfeature_v2: id: e06fae5f-830b-4222-a469-b5e148d36465id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: c1579802-ddd4-4214-8a91-97b2066abe11id: cc72dcf1-72e1-48cc-b434-e7c27d62d67cid: d095671a-1355-40aa-8b5f-06c33c68080b
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1052
-ht-degree: 81%
+ht-degree: 100%
 
 ---
 
@@ -48,11 +38,11 @@ L’opportunité met également en évidence deux mesures clés pour chaque type
 
 ## Fonctionnement
 
-Adobe Brand Visibility interroge vos journaux CDN via Athena pour identifier les URL qui renvoient des codes d’état 404, 403 ou 5xx aux agents utilisateurs de l’agent d’IA. Les agents utilisateurs incluent ChatGPT, Claude, Perplexity et Gemini. Jusqu’à 500 URL par audit sont analysées et classées par volume de trafic. Par défaut, l’audit s’exécute toutes les semaines.
+Adobe Brand Visibility interroge vos journaux CDN via Athena pour identifier les URL qui renvoient des codes d’état 404, 403 ou 5xx aux agents utilisateurs de l’assistant IA.Les agents utilisateurs incluent ChatGPT, Claude, Perplexity et Gemini. Jusqu’à 500 URL par audit sont analysées et classées par volume de trafic. Par défaut, l’audit s’exécute toutes les semaines.
 
-Les URL sont validées avant d’être affichées pour éliminer les faux positifs et les données obsolètes. Adobe Brand Visibility teste à nouveau chaque URL pour confirmer son statut actuel et compare les réponses de l’agent AI aux réponses du navigateur humain afin d’identifier les problèmes spécifiques au robot d&#39;exploration.
+Les URL sont validées avant d’être affichées pour éliminer les faux positifs et les données obsolètes. Adobe Brand Visibility teste à nouveau chaque URL pour confirmer son statut actuel et compare les réponses de l’assistant IA aux réponses du navigateur classique afin d’identifier les problèmes spécifiques aux robots d’exploration.
 
-Pour les **erreurs 404**, les suggestions sont optimisées par l’IA. Par conséquent, Adobe Brand Visibility analyse la structure et le contenu de l’URL rompue pour recommander d’autres URL qui préservent l’intention de l’utilisateur, ainsi qu’un score de confiance et une justification expliquant la recommandation.
+Pour les **erreurs 404**, les suggestions sont optimisées par l’IA. Par conséquent, Adobe Brand Visibility analyse la structure et le contenu de l’URL défaillante pour recommander d’autres URL qui préservent l’intention de l’utilisateur ou de l’utilisatrice, ainsi qu’un score de confiance et une justification expliquant la recommandation.
 
 Pour les **erreurs 403 et 5xx**, les suggestions sont basées sur des modèles, fournissant des conseils ciblés pour chaque type d’erreur.
 
@@ -114,11 +104,11 @@ Une erreur 404 signifie que la page n’existe pas à l’URL demandée. Elle a
 
 **Pourquoi une erreur 403 peut-elle uniquement affecter les agents IA et non les visiteurs et visiteuses humains ?**
 
-Certaines configurations de sécurité ou certains paramètres de contrôle d’accès peuvent empêcher les agents utilisateurs de l’agent IA d’accéder au contenu auquel les visiteurs et visiteuses humains peuvent accéder normalement. Adobe Brand Visibility signale spécifiquement ces cas en comparant les réponses de l’agent AI aux réponses du navigateur humain.
+Certaines configurations de sécurité ou certains paramètres de contrôle d’accès peuvent empêcher les agents utilisateurs de l’agent IA d’accéder au contenu auquel les visiteurs et visiteuses humains peuvent accéder normalement. Adobe Brand Visibility signale spécifiquement ces cas en comparant les réponses de l’agent IA aux réponses du navigateur humain.
 
 **Comment les faux positifs sont-ils éliminés ?**
 
-Adobe Brand Visibility teste à nouveau les URL pour confirmer leur statut actuel avant de les afficher sous forme de suggestions et compare les réponses de l’agent AI aux réponses du navigateur humain afin d’identifier les problèmes spécifiques au robot d&#39;exploration. Les URL qui ne renvoient plus d’erreurs ne s’affichent pas.
+Adobe Brand Visibility teste à nouveau les URL pour confirmer leur statut actuel avant de les afficher sous forme de suggestions et compare les réponses de l’agent IA aux réponses du navigateur humain afin d’identifier les problèmes spécifiques aux robots d’exploration. Les URL qui ne renvoient plus d’erreurs ne s’affichent pas.
 
 **À quelle fréquence l’analyse est-elle mise à jour ?**
 
@@ -126,4 +116,4 @@ L’audit s’exécute toutes les semaines par défaut, extrayant les données d
 
 **Quels agents IA sont surveillés ?**
 
-Adobe Brand Visibility surveille les réponses d’erreur de tous les modèles d’agent utilisateur de l’agent AI détectés, y compris les robots d&#39;exploration ChatGPT, Claude, Perplexité et Gemini.
+Adobe Brand Visibility surveille les réponses d’erreur de tous les modèles d’agent utilisateur de l’agent IA détectés, y compris les robots d’exploration ChatGPT, Claude, Perplexité et Gemini.

@@ -4,22 +4,15 @@ description: Découvrez comment utiliser le tableau de bord du trafic de recomma
 feature: Referral Traffic
 autotag-review: '2026-07-15T18:05:26.973Z'
 TQID: 'https://experienceleague.adobe.com/L1Aqqdbs-aPaX0Qj0ekHaQHjx0713gZfY740wIwAtRY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: e1e0219c-f879-479f-8427-888ed2a6e9c2id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
 source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 741
-ht-degree: 92%
+ht-degree: 100%
 
 ---
 
@@ -38,7 +31,7 @@ Accédez à **Trafic de recommandation** et sélectionnez le site pour lequel vo
 <!-- -->
 
 >[!NOTE]
->Vous pouvez également connecter **&#x200B;**&#x200B;(CJA) pour remplir l’onglet **Impact commercial**, une fois CJA activé pour votre organisation. Voir [Intégration de &#x200B;](/help/dashboards/customer-journey-analytics-integration.md) pour plus d’informations.
+>Vous pouvez également connecter **Customer Journey Analytics** (CJA) pour remplir l’onglet **Impact commercial**, une fois CJA activé pour votre organisation.Pour en savoir plus, consultez [Intégration de Customer Journey Analytics](/help/dashboards/customer-journey-analytics-integration.md).
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
@@ -85,7 +78,7 @@ Après avoir sélectionné le filtre souhaité, cliquez sur **Appliquer les filt
 
 Le tableau de bord met en évidence les performances globales de recommandation en affichant des mesures clés, notamment :
 
-* **Trafic de recommandation des LLM** - Trafic total provenant d’utilisateurs humains qui ont cliqué sur des liens de citation dans des réponses générées par l’IA.
+* **Trafic de recommandation provenant des LLM** : trafic total provenant de personnes qui ont cliqué sur des liens de citation dans des réponses générées par l’IA.
 * **Taux de consentement** : pourcentage de visiteurs et visiteuses qui acceptent un prompt de consentement.
 * **Taux de rebond** : pourcentage de sessions provenant de sources de recommandation qui n’ont eu aucun événement d’engagement.
 
@@ -101,7 +94,7 @@ The Top Referral URLs list surfaces your site's most visited pages from referral
 
 ## Détails sur les sources de recommandation et analyse des performances des URL {#traffic-details}
 
-Les tableaux Détails des sources de recommandation et Analyse des performances des URL vous permettent d’évaluer à la fois le volume et la qualité du trafic. Cliquez sur chaque onglet pour plus de détails :
+Les tableaux Détails des sources de recommandation et Analyse des performances des URL vous permettent d’évaluer à la fois le volume et la qualité du trafic. Cliquez sur chaque onglet ci-dessous pour plus de détails :
 
 ![Détails du trafic de recommandation](/help/dashboards/assets/traffic-details.png)
 

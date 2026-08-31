@@ -1,61 +1,58 @@
 ---
-title: Optimiser sur Edge - Serveur HTTP Apache
-description: Découvrez comment configurer Apache HTTP Server (proxy inverse auto-hébergé) BYOCDN pour une optimisation sur Edge dans Adobe Brand Visibility.
+title: Optimize at Edge - Apache HTTP Server
+description: Découvrez comment configurer Apache HTTP Server (proxy inverse auto-hébergé) BYOCDN pour Optimize at Edge dans Adobe Brand Visibility.
 feature: Opportunities
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 588
-ht-degree: 30%
+ht-degree: 100%
 
 ---
 
 
 # Serveur HTTP Apache
 
-Cette configuration s’applique lorsque le serveur HTTP Apache agit comme proxy inverse devant votre instance d’origine (une configuration auto-hébergée, **sans** AEM Dispatcher). Il achemine le trafic dynamique (requêtes provenant de robots d’IA et d’agents utilisateurs LLM) vers le service principal Edge Optimize (`live.edgeoptimize.net`). Les personnes humaines et les robots d’optimisation du moteur de recherche continuent d’être servis depuis votre origine comme d’habitude. Pour tester la configuration, une fois celle-ci terminée, recherchez l’en-tête `x-edgeoptimize-request-id` dans la réponse.
+Cette configuration s’applique lorsqu’Apache HTTP Server agit comme proxy inverse devant votre origine (une configuration auto-hébergée, **sans** AEM Dispatcher).Cette configuration achemine le trafic généré par l’IA agentique (demandes provenant de robots d’IA et d’agents utilisateurs de LLM) vers le service principal Edge Optimize (`live.edgeoptimize.net`).Les personnes humaines et les robots d’optimisation du moteur de recherche continuent d’être servis depuis votre origine comme d’habitude. Pour tester la configuration, une fois celle-ci terminée, recherchez l’en-tête `x-edgeoptimize-request-id` dans la réponse.
 
-L’intégration consiste en un ensemble de fichiers Apache `Include` natifs (aucun code ni programme de travail à déployer). Vous téléchargez trois fichiers, définissez votre clé API et ajoutez deux lignes `Include` à votre hôte virtuel.
+L’intégration consiste en un ensemble de fichiers Apache `Include` natifs (aucun code ni worker à déployer).Vous téléchargez trois fichiers, définissez votre clé API et ajoutez deux lignes `Include` à votre hôte virtuel.
 
 **Conditions préalables**
 
-Avant de configurer les règles de routage Apache, vérifiez que vous disposez des éléments suivants :
+Avant de configurer les règles de routage Apache, vérifiez que vous disposez des éléments suivants :
 
-* Apache HTTP Server 2.4 ou version ultérieure avec ces modules activés : `proxy`, `proxy_http`, `ssl`, `rewrite`, `headers`, `env` et `setenvif`.
-* l’accès à la configuration Apache (la `<VirtualHost>` de votre site) et la possibilité de recharger Apache ;
-* Clé d’API Edge Optimize récupérée à partir de l’interface utilisateur de Adobe Brand Visibility. Pour connaître les étapes, voir [Récupération de vos clés API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* Apache HTTP Server 2.4 ou version ultérieure avec ces modules activés : `proxy`, `proxy_http`, `ssl`, `rewrite`, `headers`, `env` et `setenvif`.
+* Accès à la configuration Apache (le `<VirtualHost>` de votre site) et la possibilité de recharger Apache.
+* La clé API Edge Optimize récupérée à partir de l’interface d’utilisation d’Adobe Brand Visibility.Pour connaître les étapes, voir [Récupération de vos clés API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Facultatif) Pour tester le routage de préproduction, consultez [Clé API de préproduction](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 ## Configuration
 
-**1. Téléchargez les fichiers de configuration**
+**1. Télécharger les fichiers de configuration**
 
-Téléchargez les trois fichiers d’inclusion Edge Optimize à partir du [Référentiel d’exemples de code Optimize at Edge](https://github.com/adobe/llmo-code-samples/tree/main/optimize-at-edge/apache) et placez-les dans un répertoire de votre serveur Apache (par exemple, `conf/oae/`) :
+Téléchargez les trois fichiers d’inclusion Edge Optimize à partir du [référentiel d’exemples de code Optimize at Edge](https://github.com/adobe/llmo-code-samples/tree/main/optimize-at-edge/apache) et placez-les dans un répertoire de votre serveur Apache (par exemple, `conf/oae/`) :
 
 | Fichier | Objectif |
 |------|---------|
 | `oae-routing.conf` | Détecte les robots d’IA, injecte les en-têtes Edge Optimize, achemine les requêtes de page HTML vers le serveur principal et configure l’isolation du cache et le basculement. |
-| `oae-failover.conf` | Relit la requête d’origine par rapport à votre origine si Edge Optimize renvoie une erreur. |
-| `domains.conf` | Active l’optimisation sur Edge par domaine et contient votre clé API. |
+| `oae-failover.conf` | Exécute à nouveau la requête d’origine auprès de votre origine si Edge Optimize renvoie une erreur. |
+| `domains.conf` | Active Optimize at Edge par domaine et contient votre clé API. |
 
-Vous n’avez pas besoin de modifier les `oae-routing.conf` ou les `oae-failover.conf` ; utilisez-les en l’état.
+Vous n’avez pas besoin de modifier `oae-routing.conf` ni `oae-failover.conf` ; utilisez ces éléments tels quels.
 
 **2. Activez votre domaine et définissez la clé API (`domains.conf`)**
 
-Modifiez le `domains.conf` et ajoutez une ligne par domaine que vous activez. Remplacez l’hôte par votre domaine et `YOUR_API_KEY` par la clé de l’interface utilisateur de Adobe Brand Visibility. Domaines non répertoriés routent vers l’origine inchangé, vous pouvez donc activer un domaine à la fois.
+Modifiez `domains.conf` et ajoutez une ligne pour chaque domaine que vous activez.Remplacez l’hôte par votre domaine et `YOUR_API_KEY` par la clé de l’interface d’utilisation d’Adobe Brand Visibility.Les domaines non répertoriés sont acheminés vers l’origine sans modification. Vous pouvez donc activer les domaines un par un.
 
 ```
 SetEnvIfExpr "%{HTTP_HOST} =~ m#(?i)^(www\.)?example\.com(:\d+)?$#" OAE_DOMAIN_ENABLED=1 OAE_API_KEY=YOUR_API_KEY
 ```
 
-**3. Incluez les fichiers dans votre hôte virtuel**
+**3. Inclure les fichiers dans votre hôte virtuel**
 
-Ajoutez les deux lignes de `Include` à votre `<VirtualHost *:443>` existant. Le fichier de routage passe **avant** vos règles de réécriture et de `ProxyPass` ; le fichier de basculement passe **après**. Dans l’exemple ci-dessous, les lignes marquées `#NEWLINE` sont les seules lignes que vous ajoutez pour Optimiser dans Edge ; tout le reste (`ServerName`, `ProxyPass` et le reste) fait partie de votre configuration inchangée.
+Ajoutez les deux lignes `Include` à votre `<VirtualHost *:443>` existant.Le fichier de routage passe **avant** vos règles de réécriture et de `ProxyPass` ; le fichier de basculement passe **après**.Dans l’exemple ci-dessous, les lignes marquées `#NEWLINE` sont les seules lignes que vous ajoutez pour Optimize at Edge ; tout le reste (`ServerName`, `ProxyPass` et le reste) fait partie de votre configuration, qui reste inchangée.
 
 ```
 Define OAE_CONF_DIR conf/oae                       #NEWLINE  directory holding the OAE include files
@@ -73,15 +70,15 @@ Define OAE_CONF_DIR conf/oae                       #NEWLINE  directory holding t
 </VirtualHost>
 ```
 
-**4. Rechargez Apache**
+**4. Recharger Apache**
 
-Validez la configuration et rechargez Apache pour appliquer les modifications.
+Confirmez la configuration et rechargez Apache pour appliquer les modifications.
 
 >[!NOTE]
 >
->Les réponses humaines et optimisées par les robots sont automatiquement conservées dans des entrées de cache distinctes (les ensembles de fichiers de routage `Vary: x-edgeoptimize-config`). Si votre Apache utilise déjà `mod_cache`, assurez-vous qu’il a `CacheQuickHandler Off` afin que la recherche dans le cache s’exécute une fois les en-têtes Edge Optimize définis.
+>Les réponses humaines et optimisées par les robots sont automatiquement conservées dans des entrées de cache distinctes (les ensembles de fichiers de routage `Vary: x-edgeoptimize-config`).Si votre Apache utilise déjà `mod_cache`, assurez-vous qu’il a `CacheQuickHandler Off` afin que la recherche dans le cache s’exécute une fois les en-têtes Edge Optimize définis.
 
-## Autoriser l’optimisation sur Edge via des règles de pare-feu (facultatif)
+## Autoriser Optimize at Edge via des règles de pare-feu (facultatif)
 
 {{waf-allowlist-setup}}
 
