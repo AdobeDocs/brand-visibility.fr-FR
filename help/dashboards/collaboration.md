@@ -1,6 +1,6 @@
 ---
 title: Collaboration
-description: Découvrez comment utiliser le tableau de bord de la collaboration pour inviter des membres de l’équipe dans l’espace de travail Adobe Brand Visibility de votre entreprise.
+description: Découvrez comment utiliser le tableau de bord de la collaboration pour inviter des membres de l’équipe dans l’espace de travail Adobe Brand Visibility de votre entreprise.
 feature: Collaboration
 autotag-review: '2026-07-15T17:47:48.677Z'
 TQID: 'https://experienceleague.adobe.com/2qUY7hpEbvsoaPqLM05ivRdnRunbBByn-EvEQCj6T-0'
@@ -17,19 +17,19 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 111
-ht-degree: 51%
+ht-degree: 100%
 
 ---
 
 
 # Collaboration
 
-Collaboration vous permet d’inviter des membres de l’équipe dans l’espace de travail Adobe Brand Visibility de votre entreprise afin que tout le monde puisse accéder aux informations et aux analyses à partir d’un seul emplacement. En ajoutant des collègues, vous vous assurez que les équipes marketing, SEO, de relations publiques et techniques peuvent travailler ensemble en toute facilité sur l’amélioration de la visibilité de la marque, partager des résultats et agir de manière coordonnée sur les opportunités.
+La collaboration vous permet d’inviter des membres de l’équipe dans l’espace de travail Adobe Brand Visibility de votre entreprise afin que tout le monde puisse accéder aux informations et aux analyses dans un seul endroit.En ajoutant des collègues, vous vous assurez que les équipes marketing, SEO, de relations publiques et techniques peuvent travailler ensemble en toute facilité sur l’amélioration de la visibilité de la marque, partager des résultats et agir de manière coordonnée sur les opportunités.
 
 ## Comment inviter les membres de l’équipe ?
 
-Vous pouvez inviter des membres de l’équipe en ajoutant leur adresse e-mail dans le champ **Adresse e-mail** et en cliquant sur **Envoyer une invitation**. S’ils acceptent, ils rejoindront l’espace de travail Adobe Brand Visibility de votre organisation.
+Vous pouvez inviter des membres de l’équipe en ajoutant leur adresse e-mail dans le champ **Adresse e-mail** et en cliquant sur **Envoyer une invitation**. Si les personnes acceptent, elles rejoindront l’espace de travail Adobe Brand Visibility de votre entreprise.
 
 ![Invitation à collaborer](/help/dashboards/assets/collaboration.png)

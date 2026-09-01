@@ -1,6 +1,6 @@
 ---
 title: Analyse des sentiments des utilisateurs sur Reddit
-description: Découvrez comment Adobe Brand Visibility analyse les threads Reddit pour afficher des recommandations qui améliorent la perception et la visibilité de votre marque dans les résultats Recherche optimisée par l'IA.
+description: Découvrez comment Adobe Brand Visibility analyse les fils de discussion Reddit pour générer des recommandations qui améliorent la perception et la visibilité de votre marque dans les résultats de recherche optimisée par l’IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
 TQID: 'https://experienceleague.adobe.com/trt7J6hxXtRdGat8Ohhd32JkwwIAJ26G8M98pBrN1CY'
@@ -15,9 +15,9 @@ role_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1165
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -42,7 +42,7 @@ Elle analyse votre marque selon quatre critères :
 
 ## Fonctionnement
 
-Adobe Brand Visibility surveille les threads Reddit cités par les systèmes d’IA pour les invites dans le jeu d’invites de votre tableau de bord Présence des marques. Lorsque des fils de discussion cités sont détectées, il analyse ces fils et leurs commentaires afin d’identifier les mentions de marque, le sentiment, la part de voix et les citations d’IA. Il compare la performance de votre marque par rapport à celle de vos concurrents, identifie les rubriques récurrentes qui engendrent les sentiments et génère des recommandations pour améliorer la perception.
+Adobe Brand Visibility surveille les fils de discussion Reddit cités par les systèmes d’IA lorsqu’ils correspondent à des prompts inclus dans votre ensemble de prompts du tableau de bord de présence de la marque.Lorsque des fils de discussion cités sont détectées, il analyse ces fils et leurs commentaires afin d’identifier les mentions de marque, le sentiment, la part de voix et les citations d’IA. Il compare la performance de votre marque par rapport à celle de vos concurrents, identifie les rubriques récurrentes qui engendrent les sentiments et génère des recommandations pour améliorer la perception.
 
 Si aucun fil de discussion Reddit cité n’est détecté pour les prompts de votre ensemble de prompts, cette opportunité n’apparaîtra pas dans votre tableau de bord.
 
@@ -93,7 +93,7 @@ Vous y trouverez ce qui suit :
 - **Mentions de marque dans les threads** — Votre part de voix par rapport à celle des marques associées et des concurrents.
 - **Suivi du marché** — Graphique filtrable dans lequel vous pouvez sélectionner jusqu’à cinq marques concurrentes pour comparer la part de voix entre les threads.
 
-### Analyse des sentiments
+### Analyse des sentiments des utilisateurs et utilisatrices
 
 Effectue le suivi de la perception de la marque sur les threads analysés avec un graphique de **répartition des sentiments** indiquant le pourcentage de sentiments favorables, neutres et défavorables sur les threads.
 

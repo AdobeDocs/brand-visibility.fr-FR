@@ -27,29 +27,29 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1488
-ht-degree: 68%
+ht-degree: 100%
 
 ---
 
-# Bonnes pratiques de configuration des catégories, rubriques, invites et autres marques à suivre
+# Bonnes pratiques relatives à la configuration des catégories, rubriques, prompts et autres marques à suivre
 
-Cette section décrit les bonnes pratiques pour décider de la manière dont vous souhaitez configurer les catégories, rubriques, invites et autres marques à suivre. En outre, elle contient des informations sur la bibliothèque de prompts sectoriels, qu’Adobe a développée grâce à des recherches approfondies menées avec des spécialistes de chaque secteur.
+Cette section décrit les bonnes pratiques pour décider de la manière dont vous souhaitez configurer les catégories, rubriques, prompts et autres marques à suivre.En outre, elle contient des informations sur la bibliothèque de prompts sectoriels, qu’Adobe a développée grâce à des recherches approfondies menées avec des spécialistes de chaque secteur.
 
-Cette configuration est une première étape essentielle. Ce que vous décidez maintenant détermine la manière dont les informations sont adaptées au contexte de votre entreprise. Toute modification apportée aux catégories à l’avenir réinitialise les données historiques.
+Cette configuration constitue une première étape clé.Ce que vous décidez maintenant détermine la manière dont les informations sont adaptées au contexte de votre entreprise. Toute modification apportée aux catégories à l’avenir réinitialise les données historiques.
 
-Dans le tableau de bord [[!UICONTROL Gestion des marques]](/help/dashboards/customer-configuration.md), vous définissez la manière dont votre marque est surveillée et analysée au sein de la plateforme LLM Optimizer.
+Dans le tableau de bord [[!UICONTROL Gestion des marques]](/help/dashboards/customer-configuration.md), vous définissez la manière dont votre marque sera surveillée et analysée au sein de la plateforme LLM Optimizer.
 
-Vous pouvez personnaliser les catégories (telles que les unités commerciales ou les lignes de produits), effectuer le suivi d’autres marques et ajouter des alias de mention de marque pour capturer toutes les variations de votre marque dans les invites. Cette configuration garantit que la plateforme adapte les informations à votre contexte commercial, ce qui permet une visibilité, un trafic et une analyse des opportunités précis.
+Vous pouvez personnaliser des catégories (telles que des unités commerciales ou des lignes de produits), effectuer le suivi d’autres marques et ajouter des alias de mention de marque pour capturer toutes les variations de votre marque dans les prompts.Cette configuration garantit que la plateforme adapte les informations à votre contexte commercial, ce qui permet une visibilité, un trafic et une analyse des opportunités précis.
 
 Par défaut, chaque organisation commence par une marque active et d’autres marques suggérées parmi lesquelles choisir.
 
-![Brand Management : navigation dans l’application (expérience orientée marque)](/help/assets/brand-centric-experience/llmo-app-shell.png)
+![Gestion des marques : navigation dans l’application (expérience orientée marque](/help/assets/brand-centric-experience/llmo-app-shell.png))
 
-![Gestion des marques - Présentation de la configuration](/help/assets/brand-centric-experience/brands-management-configuration.png)
+![Gestion des marques : vue d’ensemble de la configuration](/help/assets/brand-centric-experience/brands-management-configuration.png)
 
-Pour configurer des rubriques et des invites pour une marque spécifique, utilisez le tableau de bord **Bibliothèque d&#39;invites**.
+Pour configurer des rubriques et des prompts pour une marque spécifique, utilisez le tableau de bord **Bibliothèque de prompts**.
 
 <!-- Add link to Prompt Library page when available-->
 
@@ -61,17 +61,17 @@ Pour faciliter la prise en main des prompts et des rubriques, Adobe a créé une
 
 Pour utiliser la bibliothèque de prompts sectoriels :
 
-1. Accédez au tableau de bord **Bibliothèque d’invites**.
-1. Sélectionnez **Télécharger la bibliothèque d’invites** pour télécharger le fichier de bibliothèque à partir de Adobe Brand Visibility.
+1. Accédez au tableau de bord **Bibliothèque de prompts**.
+1. Sélectionnez **Télécharger la bibliothèque de prompts** pour télécharger le fichier de bibliothèque à partir d’Adobe Brand Visibility.
 1. Examinez les **rubriques** et **prompts** suggérés pour le secteur de votre marque dans l’onglet correspondant et choisissez les options les plus pertinentes.
 1. Consultez la **colonne Étape du parcours client** pour afficher les options de prompts tout au long du cycle de vie du client ou de la cliente (par exemple, découverte, conversion, rétention). Les prompts destinés aux premières étapes/au haut du tunnel sont hautement prioritaires, mais envisagez également des options pour les étapes ultérieures afin de favoriser la fidélisation, d’assurer le service clientèle, etc.
-1. Modifiez les rubriques ou les invites selon les besoins pour mieux prendre en charge vos objectifs avant de charger vos rubriques et invites dans Adobe Brand Visibility (par exemple, ajouter votre marque/nom de produit, ajouter la terminologie propre à la marque). Les invites peuvent être ajoutées à Adobe Brand Visibility manuellement ou par chargement en masse à l&#39;aide du modèle *.csv* fourni.
+1. Modifiez les rubriques ou les prompts selon les besoins pour mieux prendre en charge vos objectifs avant de charger vos rubriques et prompts dans Adobe Brand Visibility (par exemple, ajoutez votre marque/nom de produit, ajoutez la terminologie propre à la marque).Les prompts peuvent être ajoutés à Adobe Brand Visibility manuellement ou par chargement en masse à l’aide du modèle *.csv* fourni.
 
 <!--![Industry prompt library download](/help/assets/best-practices/download-prompts.png) - add screenshot to steps-->
 
 >[!TIP]
 >
-> Utilisez une combinaison d’invites spécifiques au domaine recommandées par Adobe Brand Visibility lors de la configuration initiale et la bibliothèque d’invites du secteur pour traiter votre stratégie d’invites.
+> Utilisez une combinaison de prompts spécifiques au domaine recommandés par Adobe Brand Visibility lors de la configuration initiale et la bibliothèque de prompts sectoriels pour élaborer votre stratégie relative aux prompts.
 
 ### Bases de la recherche de la bibliothèque de prompts
 
@@ -83,11 +83,11 @@ La bibliothèque de prompts sectoriels a été élaborée dans le cadre d’une 
 
 Principales rubriques recherchées par les clients et les clientes de tous les secteurs d’activité :
 
-* **Auto :** résolution des problèmes automobiles, comparaison des véhicules et financement/crédit-bail
+* **Auto :** résolution des problèmes automobiles, comparaison des véhicules et financement/crédit-bail.
 * **Services financiers :** recherche de produits financiers.
-* **Soins de santé :** recherche des symptômes ou des problèmes de santé, comparaison des options de traitement et compréhension des résultats de laboratoire ou des termes médicaux
-* **Télécom :** Comparaison des plans, des conditions contractuelles et des promotions, et vérification du service dans la région locale
-* **AirlineTravel :** Préparation d&#39;un voyage, recherche et réservation de voyages
+* **Soins de santé :** recherche de symptômes ou de problèmes de santé, comparaison des options de traitement, compréhension des résultats de laboratoire ou des termes médicaux.
+* **Télécommunications :** comparaison des plans, des conditions contractuelles et des promotions, vérification du service dans la région locale.
+* **Voyage :** se préparer pour un voyage, rechercher et réserver un voyage.
 
 Tendances clientes basées sur la recherche optimisée par l’IA et comportement de prompt dans les outils LLM :
 
@@ -158,11 +158,11 @@ Lorsque vous établissez des rubriques, créez une liste courte et simple (6-12 
 * Support/Contact
 * Entreprise/Actualités (si vous en avez vraiment besoin)
 
-![Ajout de rubriques dans Adobe Brand Visibility](/help/assets/best-practices/add-new-topic1.png)
+![Ajout de sujets dans Adobe Brand Visibility](/help/assets/best-practices/add-new-topic1.png)
 
 Lors de la création de la liste, tenez compte des points suivants :
 
-* Quelqu&#39;un peut-il comprendre le sujet en 5 secondes à partir du texte de l&#39;invite ? Si ce n’est pas le cas, renommez/simplifiez.
+* Le sujet est-il compréhensible en 5 secondes à partir du texte du prompt ?Si ce n’est pas le cas, renommez/simplifiez.
 * Une autre équipe sera-t-elle chargée de la correction des différentes rubriques ? Si oui, vous avez choisi des rubriques utiles.
 
 <!-- Last bullet point does not make sense. Clarification needed. Also not sure what is meant by "editor"?-->
@@ -175,7 +175,7 @@ Quelques conseils utiles supplémentaires :
 >[!IMPORTANT]
 >
 > * Conservez les rubriques basées sur l’intention, et non sur l’organisation.
-> * N’ajoutez pas de catégories/filtres pour les marques/non-marques/zones géographiques, car vous pouvez les filtrer spécifiquement dans le tableau de bord **[!UICONTROL Présence des marques]**.
+> * N’ajoutez pas de catégories/filtres pour les marques, l’absence de marque ou les zones géographiques, car vous pouvez utilisez ces filtres directement dans le tableau de bord **[!UICONTROL Présence de la marque]**.
 > * Les rubriques sont réparties en plusieurs catégories. Vous **ne pouvez pas** définir des rubriques uniques pour chaque catégorie.
 > * Un seul prompt **peut** exister dans plusieurs rubriques ou catégories.
 
@@ -193,16 +193,16 @@ Bonnes pratiques liées aux prompts :
 
 >[!TIP]
 >
->* Vous pouvez utiliser des outils tels que Adobe Brand Visibility et la console de recherche Google avec des filtres RegEx pour identifier les structures de questions courantes (par exemple, « comment », « quoi », « quand », « où ») et découvrir les invites que les personnes utilisent pour visiter votre site.
+>* Vous pouvez utiliser des outils tels qu’Adobe Brand Visibility et la Google Search Console avec des filtres RegEx pour identifier les structures de questions les plus courantes (par exemple, « comment », « quoi », « quand », « où ») et découvrir les prompts que les personnes utilisent pour accéder à votre site.
 >* Pour savoir quels prompts sont pertinents pour votre site/marque, vous pouvez utiliser les données de recherche sur site, les FAQ dans les pages de résultats des moteurs de recherche ou même demander directement aux chatbots LLM quelles questions les clients et les clientes peuvent poser sur votre marque.
 
 ## Bonnes pratiques de suivi des autres marques
 
-Le suivi d’autres marques vous permet de surveiller la visibilité et les mentions dans les réponses LLM pour les invites et les sujets importants pour votre entreprise.
+Suivre les autres marques vous permet de surveiller la visibilité et les mentions dans les réponses des LLM pour les prompts et les sujets importants pour votre entreprise.
 
-[!UICONTROL **Autres marques à suivre**] est disponible dans **Gestion des marques** > **Suivi des marchés** et vous permet d’en ajouter d’autres, y compris des concurrents, pour suivre leur visibilité pour des invites et des sujets spécifiques.
+[!UICONTROL **Autres marques à suivre**] est disponible dans **Gestion des marques** > **Suivi du marché** et vous permet d’en ajouter d’autres, y compris des concurrents, pour suivre leur visibilité pour des prompts et des sujets spécifiques.
 
-Avec d’autres marques à suivre, vous pouvez voir à quelle fréquence d’autres marques sont mentionnées aux côtés de votre marque dans différentes régions et catégories et comparer leur visibilité à la vôtre.
+Avec Autres marques à suivre, vous pouvez voir à quelle fréquence d’autres marques sont mentionnées en même temps que la vôtre dans différentes régions et catégories et comparer leur visibilité à la vôtre.
 
 >[!TIP]
 >
@@ -210,7 +210,7 @@ Avec d’autres marques à suivre, vous pouvez voir à quelle fréquence d’aut
 
 ## En savoir plus
 
-* [Brands Management](/help/dashboards/customer-configuration.md) permet de configurer les catégories et les autres marques à suivre.
-* [Bibliothèque d&#39;invites](/help/dashboards/customer-configuration.md) est l&#39;endroit où vous configurez vos rubriques et invites.
-* [Bonnes pratiques relatives à &#x200B;](/help/tutorials/best-practices.md) décrit les bonnes pratiques concernant l’optimisation de LLM
+* [Gestion des marques](/help/dashboards/customer-configuration.md) permet de configurer les catégories et les autres marques à suivre.
+* [Bibliothèque de prompts](/help/dashboards/customer-configuration.md) est l’endroit où vous configurez les sujets et les prompts qui vous intéressent.
+* Les [bonnes pratiques relatives à Adobe Brand Visibility](/help/tutorials/best-practices.md) décrivent les bonnes pratiques concernant l’optimisation des LLM.
 

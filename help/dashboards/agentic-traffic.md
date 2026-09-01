@@ -16,18 +16,18 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1253
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
 
 # Trafic généré par l’IA agentique {#agentic-traffic}
 
-Le tableau de bord du trafic généré par l’IA agentique montre comment les agents d’IA (robots d’exploration et chatbots) interagissent avec votre site. Cette vue vous permet de suivre le nombre total de requêtes et les mesures générales liées aux performances. Vous pouvez également afficher la distribution du trafic sur les marchés, les catégories, les pages et les agents. Les données utilisées par ce tableau de bord proviennent des journaux CDN. Vous devez donc configurer le **transfert des journaux CDN** pour afficher les mesures. Il existe également des filtres personnalisables pour vous aider à affiner les données affichées. Accédez à **Trafic d’agent** et sélectionnez le site pour lequel vous souhaitez afficher les informations sur le trafic d’agent.
+Le tableau de bord du trafic généré par l’IA agentique montre comment les agents d’IA (robots d’exploration et chatbots) interagissent avec votre site. Cette vue vous permet de suivre le nombre total de requêtes et les mesures générales liées aux performances. Vous pouvez également afficher la distribution du trafic sur les marchés, les catégories, les pages et les agents. Les données utilisées par ce tableau de bord proviennent des journaux CDN. Vous devez donc configurer le **transfert des journaux CDN** pour afficher les mesures. Il existe également des filtres personnalisables pour vous aider à affiner les données affichées. Accédez à **Trafic généré par l’IA agentique** et sélectionnez le site pour lequel vous souhaitez afficher les informations sur le trafic généré par l’IA agentique.
 
-![Trafic généré par l’IA agentique – Sélecteur de site (expérience orientée marque)](/help/assets/brand-centric-experience/agentic-traffic-dashboard.png)
+![Trafic généré par l’IA agentique — Sélecteur de site (expérience orientée marque)](/help/assets/brand-centric-experience/agentic-traffic-dashboard.png)
 
 Cette page contient les éléments suivants :
 
@@ -38,17 +38,17 @@ Cette page contient les éléments suivants :
 * [Meilleures et pires performances](#top-bottom-movers)
 * [Analyse des performances des URL et des agents utilisateurs](#user-url-performance)
 
-## Transfert de journaux CDN {#cdn-setup}
+## Transfert des journaux CDN {#cdn-setup}
 
 Sans **transfert des journaux CDN**, le tableau de bord du trafic généré par l’IA agentique est vide. Pour afficher les interactions agentiques, vous devez configurer le **transfert des journaux CDN**.
 
-Vous pouvez ajouter des informations de transfert de journal CDN en accédant à **Brands Management** et en cliquant sur le libellé **CDN**.
+Vous pouvez ajouter des informations sur le transfert de journaux CDN en accédant à **Gestion des marques** et en cliquant sur le libellé **CDN**.
 
-![Gestion des marques – Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+![Gestion des marques — Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 Pour plus de détails concernant le transfert des journaux lors de l’utilisation d’un CDN géré par la clientèle (BYOCDN), consultez [Vue d’ensemble du transfert de journaux BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md).
 
-Adobe Brand Visibility traite un sous-ensemble de champs des journaux du réseau CDN. Bien que les noms des champs de journaux bruts varient selon le fournisseur de réseau CDN, ils sont normalisés et présentés comme suit :
+Adobe Brand Visibility traite un sous-ensemble de champs des journaux CDN.Bien que les noms des champs de journaux bruts varient selon le fournisseur de réseau CDN, ils sont normalisés et présentés comme suit :
 
 * URL (chemin et paramètres de requête)
 * Agent utilisateur

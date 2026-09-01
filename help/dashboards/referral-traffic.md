@@ -17,9 +17,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
 source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 741
-ht-degree: 92%
+ht-degree: 100%
 
 ---
 
@@ -38,7 +38,7 @@ Accédez à **Trafic de recommandation** et sélectionnez le site pour lequel vo
 <!-- -->
 
 >[!NOTE]
->Vous pouvez également connecter **&#x200B;**&#x200B;(CJA) pour remplir l’onglet **Impact commercial**, une fois CJA activé pour votre organisation. Voir [Intégration de &#x200B;](/help/dashboards/customer-journey-analytics-integration.md) pour plus d’informations.
+>Vous pouvez également connecter **Customer Journey Analytics** (CJA) pour remplir l’onglet **Impact commercial**, une fois CJA activé pour votre organisation.Pour en savoir plus, consultez [Intégration de Customer Journey Analytics](/help/dashboards/customer-journey-analytics-integration.md).
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
@@ -85,7 +85,7 @@ Après avoir sélectionné le filtre souhaité, cliquez sur **Appliquer les filt
 
 Le tableau de bord met en évidence les performances globales de recommandation en affichant des mesures clés, notamment :
 
-* **Trafic de recommandation des LLM** - Trafic total provenant d’utilisateurs humains qui ont cliqué sur des liens de citation dans des réponses générées par l’IA.
+* **Trafic de recommandation provenant des LLM** : trafic total provenant de personnes qui ont cliqué sur des liens de citation dans des réponses générées par l’IA.
 * **Taux de consentement** : pourcentage de visiteurs et visiteuses qui acceptent un prompt de consentement.
 * **Taux de rebond** : pourcentage de sessions provenant de sources de recommandation qui n’ont eu aucun événement d’engagement.
 
@@ -101,7 +101,7 @@ The Top Referral URLs list surfaces your site's most visited pages from referral
 
 ## Détails sur les sources de recommandation et analyse des performances des URL {#traffic-details}
 
-Les tableaux Détails des sources de recommandation et Analyse des performances des URL vous permettent d’évaluer à la fois le volume et la qualité du trafic. Cliquez sur chaque onglet pour plus de détails :
+Les tableaux Détails des sources de recommandation et Analyse des performances des URL vous permettent d’évaluer à la fois le volume et la qualité du trafic. Cliquez sur chaque onglet ci-dessous pour plus de détails :
 
 ![Détails du trafic de recommandation](/help/dashboards/assets/traffic-details.png)
 

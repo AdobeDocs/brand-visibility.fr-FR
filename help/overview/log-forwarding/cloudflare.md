@@ -1,6 +1,6 @@
 ---
 title: Transfert de journaux - Cloudflare
-description: Découvrez comment transférer les journaux CDN de Cloudflare vers le compartiment S3 Adobe pour la collecte de données de trafic agentic dans Adobe Brand Visibility.
+description: Découvrez comment transférer les journaux CDN de Cloudflare vers le compartiment S3 d’Adobe pour la collecte de données du trafic généré par l’IA agentique dans Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:45:52.167Z'
 TQID: 'https://experienceleague.adobe.com/6D7Xe-ysQOSsNMONyart2HaTfdyQR64l0r3AeFNsOpI'
@@ -19,26 +19,26 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 388
-ht-degree: 64%
+ht-degree: 100%
 
 ---
 
 
 # Transfert de journaux : Cloudflare {#log-forwarding-cloudflare}
 
-Cette page explique comment transférer les journaux CDN de Cloudflare vers le compartiment S3 d’Adobe pour la collecte de données du trafic généré par l’IA agentique. Vous utiliserez la page de configuration du réseau CDN de Adobe Brand Visibility pour vous intégrer à Adobe Brand Visibility. Une fois le processus d’intégration terminé, suivez les étapes indiquées sur cette page pour configurer le transfert des journaux dans la console du tableau de bord Cloudflare.
+Cette page explique comment transférer les journaux CDN de Cloudflare vers le compartiment S3 d’Adobe pour la collecte de données du trafic généré par l’IA agentique. Vous utiliserez la page de configuration du réseau CDN d’Adobe Brand Visibility pour l’intégration à Adobe Brand Visibility.Une fois le processus d’intégration terminé, suivez les étapes indiquées sur cette page pour configurer le transfert des journaux dans la console du tableau de bord Cloudflare.
 
 ## Étape 1 : intégration dans Adobe Brand Visibility {#step-1}
 
 Sur la page Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/) :
 
-1. Accédez à **Gestion des marques**.
+1. Accédez à la **Gestion des marques**.
 
 1. Cliquez sur le libellé **CDN**.
 
-   ![Gestion des marques – Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestion des marques — Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Cliquez sur **Prise en main**.
 
@@ -65,11 +65,11 @@ Dans le tableau de bord [Cloudflare](https://dash.cloudflare.com/login), procéd
 1. Dans **Sélectionner une destination**, choisissez **Amazon S3**.
 1. Saisissez les informations de destination suivantes :
 
-   - **Compartiment** - Nom du compartiment S3. Copiez la valeur de la page Configuration du réseau CDN Adobe Brand Visibility .
+   - **Compartiment** - Nom du compartiment S3. Copiez la valeur de la page à partir de la page de configuration du CDN d’Adobe Brand Visibility.
 
      ![Nom du compartiment](/help/overview/assets/log-forwarding/common/bucket-name.png)
 
-   - **Chemin** : emplacement du compartiment dans le conteneur de stockage. Copiez la valeur de la page Configuration du réseau CDN Adobe Brand Visibility .
+   - **Chemin** : emplacement du compartiment dans le conteneur de stockage. Copiez la valeur de la page à partir de la page de configuration du CDN d’Adobe Brand Visibility.
 
      ![Chemin Cloudflare](/help/overview/assets/log-forwarding/cloudflare/cloudflare-path.png)
 
@@ -77,7 +77,7 @@ Dans le tableau de bord [Cloudflare](https://dash.cloudflare.com/login), procéd
 
      ![Sous-dossiers quotidiens](/help/overview/assets/log-forwarding/cloudflare/cloudflare-daily-subfolders.png)
 
-   - **Région du compartiment** — Copiez la valeur de la page Configuration du réseau CDN Adobe Brand Visibility .
+   - **Région du compartiment** : copiez la valeur à partir de la page de configuration du CDN d’Adobe Brand Visibility.
 
      <!-- ![Region](/help/overview/assets/log-forwarding/cloudflare/cloudflare-region.png)-->
 
@@ -85,7 +85,7 @@ Dans le tableau de bord [Cloudflare](https://dash.cloudflare.com/login), procéd
 
    Une fois les étapes ci-dessus terminées, sélectionnez **Continuer**.
 
-1. Pour prouver la propriété, Cloudflare enverra un fichier à la destination que vous avez désignée. Pour trouver le jeton, cliquez sur le bouton **Ouvrir** dans l’onglet **Vue d’ensemble** du fichier de vérification de la propriété. Copiez le jeton de propriété de la page de configuration du réseau CDN de Adobe Brand Visibility, puis collez-le dans le tableau de bord Cloudflare pour vérifier votre accès au compartiment . Saisissez le jeton de propriété et sélectionnez **Continuer**.
+1. Pour prouver la propriété, Cloudflare enverra un fichier à la destination que vous avez désignée. Pour trouver le jeton, cliquez sur le bouton **Ouvrir** dans l’onglet **Vue d’ensemble** du fichier de vérification de la propriété. Copiez le jeton de propriété à partir de la page de configuration du CDN d’Adobe Brand Visibility, puis collez-le dans le tableau de bord Cloudflare pour vérifier votre accès au compartiment.Saisissez le jeton de propriété et sélectionnez **Continuer**.
 
    <!--![Ownership token](/help/overview/assets/log-forwarding/cloudflare/cloudflare-ownership-token.png)-->
 
@@ -95,7 +95,7 @@ Dans le tableau de bord [Cloudflare](https://dash.cloudflare.com/login), procéd
 
    - Saisissez le **nom de la tâche**.
 
-   - Dans **Envoyer les champs suivants**, consultez les valeurs de la page de configuration de Adobe Brand Visibility.
+   - Dans **Envoyer les champs suivants**, consultez les valeurs de la page de configuration d’Adobe Brand Visibility.
 
      ![Champs Logpush](/help/overview/assets/log-forwarding/cloudflare/cloudflare-logpush-fields.png)
 

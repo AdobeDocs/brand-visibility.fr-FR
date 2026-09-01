@@ -1,6 +1,6 @@
 ---
-title: Présence des marques (version d’essai)
-description: Découvrez comment utiliser l’expérience d’évaluation du tableau de bord de Présence des marques pour comprendre comment votre marque est perçue au niveau des réponses générées par l’IA.
+title: Présence de la marque (version d’essai)
+description: Découvrez comment utiliser la version d’essai du tableau de bord Présence de la marque pour comprendre comment votre marque est perçue dans les réponses générées par l’IA.
 feature: Brand Presence
 autotag-review: '2026-07-15T17:44:10.254Z'
 TQID: 'https://experienceleague.adobe.com/XBRLNcs-1flf9qdYI93NAwqusTP8i8-1ulTfz-iLD-4'
@@ -17,9 +17,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1364
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
@@ -28,11 +28,11 @@ ht-degree: 89%
 
 Le tableau de bord de présence de la marque fournit un aperçu détaillé de la manière dont votre marque est perçue au niveau des réponses générées par l’IA. Il indique où, à quelle fréquence et dans quel contexte votre marque est mentionnée. Vous pouvez utiliser ce tableau de bord pour mesurer la visibilité, suivre les citations et explorer les tendances du sentiment. Le tableau de bord est divisé en plusieurs sections, chacune fournissant des informations différentes. Il existe également des filtres personnalisables pour vous aider à affiner les données affichées.
 
-Présentation de ![Présence des marques (version d’essai) avec des filtres, des mesures clés, le suivi du sentiment, l’analyse du marché et des informations sur les données](/help/dashboards/assets/brand-presence-trial-overview.png)
+![Présentation de Présence de la marque (version d’essai) avec des filtres, des mesures clés, le suivi du marché, l’analyse des sentiments des utilisateurs et utilisatrices et des informations sur les données](/help/dashboards/assets/brand-presence-trial-overview.png)
 
-Si vous passez de cette expérience d’évaluation à une expérience améliorée optimisée par Semrush, consultez la section [Transition d’une expérience d’évaluation vers une expérience améliorée](/help/dashboards/brand-visibility-overview.md#transitioning-trial-to-enhanced).
+Si vous passez de la version d’essai à l’expérience améliorée optimisée par Semrush, consultez la section [Passage de la version d’essai à l’expérience améliorée](/help/dashboards/brand-visibility-overview.md#transitioning-trial-to-enhanced).
 
-Accédez à la Présence des marques **&#x200B;**. Dans la liste déroulante des marques, sélectionnez la marque à analyser ou choisissez **Toutes les marques** pour bénéficier d’une visibilité sur l’ensemble de vos marques.
+Accédez à **Présence de la marque**. Dans la liste déroulante des marques, sélectionnez la marque à analyser ou choisissez **Toutes les marques** pour bénéficier d’une visibilité sur l’ensemble de vos marques.
 
 <!-- ![Brand Presence overview](/help/dashboards/assets/brand-main.png)-->
 
@@ -41,7 +41,7 @@ Cette page contient les éléments suivants :
 * [Filtres](#filters)
 * [Métriques générales](##key-metrics)
 * [Suivi du marché](##market-tracking)
-* [Analyse des sentiments](##sentiment-analysis)
+* [Analyse des sentiments des utilisateurs et utilisatrices](##sentiment-analysis)
 * [Informations sur les données](#data-insights)
 
 ## Filtres {#filters}
@@ -51,7 +51,7 @@ En haut de la page, vous pouvez appliquer des filtres pour affiner votre vue. Le
 * **Période** pour sélectionner la période pour les données affichées. Par exemple, les quatre dernières semaines. Vous avez également la possibilité de personnaliser la période en sélectionnant l’option **Semaines personnalisées**.
 * **Catégorie** pour filtrer les résultats affichés par catégories prédéfinies ou catégories personnalisées.
 * **Rubrique** pour filtrer par rubrique pour analyser les thèmes de contenu et les domaines pour lesquels votre marque apparaît dans les réponses de l’IA.
-* **Plateforme** afin de choisir le moteur d’IA à analyser. Adobe Brand Visibility prend actuellement en charge le ChatGPT, les présentations de l’IA Google, le mode Google AI, le copilote Microsoft, Google Gemini et Perplexity.
+* **Plateforme** afin de choisir le moteur d’IA à analyser. Adobe Brand Visibility prend actuellement en charge ChatGPT, Google AI Overviews, Google AI Mode, Microsoft Copilot, Google Gemini, et Perplexity.
 * **Origine des prompts** pour sélectionner l’origine des prompts. L’origine peut être saisie par l’utilisateur, l’utilisatrice ou générée par l’IA.
 * **Branding de prompt** pour filtrer les résultats par prompt de marque ou prompt sans marque.
 * **Région** pour filtrer les résultats par zone géographique. Toutes les régions ne seront pas disponibles au lancement.
@@ -80,17 +80,17 @@ Les indicateurs de tendance pour chaque mesure clé montrent l’évolution de c
 
 ## Suivi du marché {#market-tracking}
 
-Dans la section Suivi du marché , vous pouvez sélectionner jusqu’à cinq autres marques et comparer leurs mentions et citations par rapport à votre marque. Vous pouvez ainsi afficher et comparer vos performances par rapport à celles d’autres marques.
+Dans la section Suivi du marché, vous pouvez sélectionner jusqu’à cinq autres marques et comparer leurs mentions et citations par rapport à votre marque.Vous pouvez ainsi afficher et comparer vos performances par rapport à celles d’autres marques.
 
 ![Suivi du marché](/help/dashboards/assets/other-comparison.png)
 
 La sélection des autres marques s’effectue dans la liste déroulante et les graphiques sont mis à jour lorsque vous cliquez sur **Appliquer les filtres**. Les graphiques affichent côte à côte les mentions de la marque hebdomadaires et les références hebdomadaires à la marque. Vous pouvez également placer le pointeur de la souris sur le graphique pour voir l’évolution des données sur l’ensemble de la période hebdomadaire.
 
-## Analyse des sentiments {#sentiment-analysis}
+## Analyse des sentiments des utilisateurs et utilisatrices {#sentiment-analysis}
 
-Dans la section Analyse des Sentiments , vous pouvez suivre la manière dont votre marque est perçue dans les réponses de l’IA échantillonnée. La mesure par sentiment peut être positive, neutre ou négative. Par exemple, elle peut être positive si les réponses mettent en évidence la qualité du produit, ou négative si elles mentionnent un service de mauvaise qualité. Le graphique des tendances montre les changements dans la perception de la marque d’une semaine à l’autre. Cette section n’est renseignée qu’une fois votre marque mentionnée.
+Dans la section Analyse des sentiments des utilisateurs et utilisatrices, vous pouvez suivre la manière dont votre marque est perçue dans les réponses échantillonnées de l’IA.La mesure du sentiment peut être positive, neutre ou négative.Par exemple, elle peut être positive si les réponses mettent en évidence la qualité du produit, ou négative si elles mentionnent un service de mauvaise qualité. Le graphique des tendances montre les changements dans la perception de la marque d’une semaine à l’autre. Cette section n’est renseignée qu’une fois votre marque mentionnée.
 
-![Analyse des sentiments des utilisateurs](/help/dashboards/assets/sentiment-trend.png)
+![Analyse des sentiments des utilisateurs et utilisatrices](/help/dashboards/assets/sentiment-trend.png)
 
 ## Données et part de voix {#data-insights}
 

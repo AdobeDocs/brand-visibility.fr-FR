@@ -1,6 +1,6 @@
 ---
-title: Ajouter des résumés compatibles avec LLM
-description: Découvrez comment Adobe Brand Visibility identifie les pages à trafic élevé qui ne disposent pas de résumés concis et d’éléments clés pour les agents d’IA, et comment les examiner et les déployer avec Optimize sur Edge.
+title: Ajout de résumés compatibles avec les LLM
+description: Découvrez comment Adobe Brand Visibility identifie les pages à fort trafic qui ne disposent pas de résumés concis et d’éléments clés pour les assistants IA, et comment les examiner et les déployer avec Optimize at Edge.
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:03.003Z'
 TQID: 'https://experienceleague.adobe.com/InOzeT7WlDaACpB-WT0F-JqI1nopOJewihCP9eUQnNY'
@@ -17,83 +17,83 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 797
-ht-degree: 9%
+ht-degree: 100%
 
 ---
 
 
-# Ajouter des résumés compatibles avec LLM
+# Ajout de résumés compatibles avec les LLM
 
-L’opportunité Ajouter des résumés compatibles avec LLM identifie les pages à trafic élevé qui manquent de résumés structurés concis, ce qui rend plus difficile pour les agents d’IA de comprendre rapidement les informations clés de la page. Il présente des résumés clairs et des points clés fondés sur le contenu de votre page existante. Cela permet aux agents d’interpréter et de capturer plus efficacement les revendications de marque importantes et augmente la probabilité que votre contenu soit inclus avec précision dans les réponses de l’IA.
+L’opportunité Ajouter des résumés compatibles avec LLM identifie les pages à trafic élevé qui manquent de résumés structurés concis, ce qui rend plus difficile pour les agents IA de comprendre rapidement les informations clés de la page. Elle présente des résumés clairs et des points clés fondés sur le contenu de votre page existante. Cela permet aux agents d’interpréter et de capturer plus efficacement les revendications de marque importantes et augmente la probabilité que votre contenu soit inclus avec précision dans les réponses de l’IA.
 
-Pour chaque URL affectée, vous pouvez passer en revue les suggestions générées par l’IA, puis les déployer avec [Optimiser sur Edge](/help/dashboards/optimize-at-edge/overview.md) afin que le trafic agentic soit plus clair et analysable, sans nécessiter de modifications du système de gestion de contenu (CMS).
+Pour chaque URL affectée, vous pouvez passer en revue les suggestions générées par l’IA, puis les déployer avec [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md) afin que le trafic généré par l’IA agentique soit plus clair et analysable, sans nécessiter de modifications du système de gestion de contenu (CMS).
 
 ## Comment cela résout le problème
 
-Les correctifs sont appliqués à l’aide de [Optimiser dans Edge](/help/dashboards/optimize-at-edge/overview.md), qui :
+Les correctifs sont appliqués à l’aide de [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md), qui :
 
 - Diffuse un instantané HTML prégénéré aux agents d’IA.
-- Enrichit la page avec des résumés et/ou des points importants dans l’HTML qu’ils récupèrent.
+- Enrichit la page avec des résumés et/ou des points importants dans le HTML qu’ils récupèrent.
 - Fonctionne au niveau de la couche CDN (aucune modification de CMS).
-- Est uniquement accessible par l’IA : aucun impact sur les visiteurs humains ou les robots d’optimisation du moteur de recherche.
-- Déploie en quelques minutes et est **entièrement réversible** à partir de l’interface de Adobe Brand Visibility.
+- est uniquement accessible par l’IA : aucun impact sur les personnes ou les robots de SEO ;
+- est déployé en quelques minutes et est **entièrement réversible** à partir de l’interface d’Adobe Brand Visibility.
 
 ## Fonctionnement
 
-Adobe Brand Visibility identifie les pages à trafic élevé où des **résumés** et **points clés** au niveau des pages ou des sections peuvent aider à la compréhension de l’IA. Les URL concernées apparaissent dans le tableau **URL avec suggestions** de l’onglet **Suggestions actuelles**, où vous pouvez développer une ligne pour examiner chaque recommandation.
+Adobe Brand Visibility identifie les pages à fort trafic où des **résumés** et **points clés** au niveau des pages ou des sections peuvent faciliter la compréhension par l’IA.Les URL concernées apparaissent dans le tableau **URL avec suggestions** de l’onglet **Suggestions actuelles**, où vous pouvez développer une ligne pour examiner chaque recommandation.
 
 ![URL avec suggestions sur les suggestions actuelles, ligne développée avec suggestions de résumé de page et de section](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-expand.png)
 
-Le tableau **URL avec suggestions** répertorie les pages où des résumés aideraient à la découverte agentique. Les suggestions sont organisées en **Suggestions actuelles**, **Suggestions fixes** et **Suggestions ignorées**. Pour chaque URL, vous pouvez effectuer les opérations suivantes :
+Le tableau **URL avec suggestions** répertorie les pages où des résumés aideraient à la découverte agentique. Les suggestions sont organisées en trois vues : **Suggestions actuelles**, **Suggestions résolues** et **Suggestions ignorées**. Pour chaque URL, vous pouvez effectuer les opérations suivantes :
 
 - **Développez la ligne** pour afficher l’analyse et le texte du résumé proposé (et les points clés, le cas échéant).
-- **Aperçu** la comparaison avant et après pour le trafic d’agent.
-- **Marquer comme corrigé** si vous avez traité l’opportunité en dehors de Adobe Brand Visibility.
+- **Affichez l’aperçu** de la comparaison avant et après pour le trafic généré par l’IA agentique.
+- **Marquer comme résolu** si vous avez traité l’opportunité en dehors d’Adobe Brand Visibility.
 - **Ignorer** les suggestions qui ne sont pas pertinentes.
 
-Chaque entrée développée affiche des instructions récapitulatives au niveau de la page et de la section, **générées par l’IA** une copie, des contrôles de modification et un contexte lié à la page active.
+Chaque entrée développée affiche des instructions récapitulatives au niveau de la page et de la section, une copie **générée par l’IA**, des contrôles de modification et un contexte lié à la page active.
 
-Cliquez sur **Aperçu** dans la colonne **Actions** pour ouvrir l’aperçu de l’optimisation. Il compare l’aspect actuel de votre page en matière de trafic d’agent avec la vue de post-optimisation (par exemple, le contenu injecté **résumé** et **point clé** aligné sur les emplacements suggérés). Vous pouvez ouvrir ou ignorer cet aperçu à tout moment avant le déploiement.
+Cliquez sur **Aperçu** dans la colonne **Actions** pour ouvrir l’aperçu de l’optimisation. Cela permet de comparer l’aspect actuel de votre page en matière de trafic généré par l’IA agentique avec la vue de post-optimisation (par exemple, du contenu **résumé** et **point clé** injecté et aligné sur les emplacements suggérés). Vous pouvez ouvrir ou ignorer cet aperçu à tout moment avant le déploiement.
 
-Lorsque vous êtes prêt à publier, cochez les cases pour sélectionner les éléments de ligne de résumé et de point clé. Le pied de page indique le nombre de sélections et fournit **Marquer comme fixe**, **Ignorer les suggestions** et **Déployer les optimisations**.
+Lorsque vous êtes en mesure de publier, cochez les cases pour sélectionner les éléments de ligne de résumé et de point clé. Le pied de page indique le nombre de sélections et fournit **Marquer comme résolu**, **Ignorer les suggestions** et **Déployer les optimisations**.
 
-![Suggestions actuelles avec éléments de ligne de résumé sélectionnés et déployer des optimisations dans le pied de page](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-select-url.png)
+![Suggestions actuelles avec éléments de ligne de résumé sélectionnés et Déployer des optimisations dans le pied de page](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-select-url.png)
 
 ### Déploiement de l’optimisation
 
-Lorsque vous êtes prêt à publier en périphérie, cliquez sur **Déployer les optimisations**. Une boîte de dialogue **Déployer vers Edge** répertorie les URL sélectionnées et les détails d’optimisation. Vérifiez la liste, puis choisissez **Déployer** ou **Annuler**.
+Lorsque vous êtes en mesure de publier en périphérie, cliquez sur **Déployer les optimisations**. Une boîte de dialogue **Déployer sur Edge** répertorie les URL sélectionnées et les détails d’optimisation. Vérifiez la liste, puis choisissez **Déployer** ou **Annuler**.
 
-Boîte de dialogue ![Déployer sur Edge](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-deploy-dialog.png)
+![Boîte de dialogue Déployer sur Edge](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-deploy-dialog.png)
 
-Après un déploiement réussi, le **Déploiement terminé** confirme le nombre d’optimisations activées et note que les agents d’IA peuvent prendre du temps pour indexer la mise à jour. Fermez la boîte de dialogue et ouvrez **Suggestions fixes** pour vérifier le statut.
+Après un déploiement réussi, **Déploiement terminé** confirme le nombre d’optimisations activées et note que les agents d’IA peuvent prendre du temps pour indexer la mise à jour. Fermez la boîte de dialogue et ouvrez **Suggestions résolues** pour vérifier le statut.
 
-![Confirmation de fin du déploiement](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-deploy-confirm.png)
+![Confirmation de déploiement terminé](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-deploy-confirm.png)
 
 >[!NOTE]
 >
 >Le processus d’intégration à Optimize at Edge doit être terminé pour pouvoir déployer des optimisations. Si vous n’avez pas encore effectué l’intégration, cliquer sur **Déployer des optimisations** vous redirigera vers le processus d’intégration. Pour plus d’informations sur le fonctionnement d’Optimize at Edge, les fournisseurs de réseau CDN pris en charge et le processus d’intégration, consultez la page [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md).
 
-### Suggestions fixes et Afficher en direct
+### Suggestions résolues et Afficher en direct
 
-Dans **Suggestions fixes**, les URL déployées affichent **Optimisées** dans la colonne de statut. Développez une ligne pour passer en revue la copie de résumé déployée et les instructions.
+Dans **Suggestions résolues**, les URL déployées affichent **Optimisé** dans la colonne de statut. Développez une ligne pour passer en revue la copie de résumé déployée et les instructions.
 
-![Onglet Suggestions fixes avec statut Optimisé, résumés déployés étendus, Afficher en direct et Détails](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-fixed.png)
+![Onglet Suggestions résolues avec statut Optimisé, Résumés de déploiement développé, Afficher en direct et Détails](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-fixed.png)
 
-Cliquez sur **Afficher en direct** sur la ligne pour ouvrir une vue en lecture seule du **contenu actuel de la page** diffusé à des fins de vérification (y compris les blocs **résumé** et **point clé** injectés, le cas échéant). Utilisez **Details** pour les analyses. Lorsque vous devez annuler des modifications de périphérie en bloc, sélectionnez les lignes optimisées à l’aide des cases à cocher, puis utilisez **Restaurer** dans l’en-tête.
+Cliquez sur **Afficher en direct** sur la ligne pour ouvrir une vue en lecture seule du **contenu actuel de la page** diffusé à des fins de vérification (y compris les blocs **résumé** et **point clé** injectés, le cas échéant). Utilisez **Détails** pour les analyses. Lorsque vous devez annuler des modifications de périphérie en bloc, sélectionnez les lignes optimisées à l’aide des cases à cocher, puis utilisez **Restaurer** dans l’en-tête.
 
 ![Suggestions fixes avec cases à cocher pour la sélection en bloc avant la restauration](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-select-in-fixed.png)
 
 ## Restauration
 
-Si vous changez d’avis, vous pouvez annuler toute optimisation déployée. Dans la vue **Suggestions fixes**, sélectionnez les lignes optimisées à rétablir, puis cliquez sur **Restaurer** dans l’en-tête.
+Si vous changez d’avis, vous pouvez annuler toute optimisation déployée. Dans la vue **Suggestions résolues**, sélectionnez les lignes optimisées à rétablir, puis cliquez sur **Restaurer** dans l’en-tête.
 
 La boîte de dialogue **Restaurer** répertorie les suggestions qui seront restaurées, avec un court avertissement indiquant que les optimisations déployées seront rétablies. Confirmez la liste, puis cliquez sur **Restaurer** ou **Annuler**.
 
 ![Boîte de dialogue Restaurer répertoriant les suggestions à rétablir](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-rollback-dialog.png)
 
-Une fois l’opération terminée, un résumé **Annulé avec succès** s’affiche ; fermez-le pour revenir au tableau de bord.
+Une fois l’opération terminée, un résumé **Restauration réussie** s’affiche ; fermez-le pour revenir au tableau de bord.
 
 ![Restauration terminée — Restauration réussie](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-rollback-confirm.png)
 

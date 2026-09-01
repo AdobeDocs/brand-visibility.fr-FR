@@ -1,6 +1,6 @@
 ---
 title: 'Transfert de journal : autre (chargement manuel)'
-description: Découvrez comment charger manuellement les journaux CDN dans le compartiment S3 Adobe pour la collecte de données de trafic agentic dans Adobe Brand Visibility lors de l’utilisation d’un fournisseur de réseau CDN non pris en charge.
+description: Découvrez comment charger manuellement les journaux CDN dans le compartiment S3 d’Adobe pour la collecte de données du trafic généré par l’IA agentique dans Adobe Brand Visibility lors de l’utilisation d’un fournisseur de CDN non pris en charge.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T18:08:55.588Z'
 TQID: 'https://experienceleague.adobe.com/tuB95AJnFbB4O0o2BYHiRP-W0RTxzMeMLNg-5OjF-8s'
@@ -21,16 +21,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 674
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
 
 # Transfert de journal : autre (chargement manuel) {#log-forwarding-other}
 
-La méthode d’approvisionnement **Autre BYOCDN** est une option fourre-tout pour les clients qui souhaitent fournir des journaux CDN à Adobe Brand Visibility lorsque :
+La méthode d’approvisionnement **Autre BYOCDN** est une option générique pour les clientes et clients qui souhaitent transmettre des journaux CDN à Adobe Brand Visibility dans les cas suivants :
 
 - Les **chargements manuels** sont recommandés : par exemple, les équipes opérationnelles exportent les journaux et les chargent régulièrement.
 - Les **processus automatisés ad hoc** sont utilisés : scripts ponctuels, exportations planifiées, tâches sans serveur.
@@ -40,13 +40,13 @@ Cette méthode imite le modèle de « transfert continu » : les journaux son
 
 ## Étape 1 : intégration dans Adobe Brand Visibility {#step-1}
 
-Sous [&#128279;](https://abv.adobe.com/) :
+Dans [Adobe Brand Visibility](https://abv.adobe.com/) :
 
 1. Accédez à **Gestion des marques**.
 
 1. Cliquez sur le libellé **CDN**.
 
-   ![Gestion des marques – Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestion des marques — Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Cliquez sur **Prise en main**.
 

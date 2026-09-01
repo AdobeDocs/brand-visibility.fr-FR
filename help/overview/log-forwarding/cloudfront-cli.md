@@ -21,16 +21,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 381
-ht-degree: 82%
+ht-degree: 100%
 
 ---
 
 
 # Transfert de journaux : CloudFront (interface de ligne de commande AWS) {#log-forwarding-cloudfront-cli}
 
-Cette page explique comment transférer les journaux CDN de CloudFront vers le compartiment S3 d’Adobe pour la collecte de données du trafic généré par l’IA agentique. Vous utiliserez la page de configuration du réseau CDN de Adobe Brand Visibility pour vous intégrer à Adobe Brand Visibility. Une fois le processus d’intégration terminé, suivez les étapes fournies sur cette page pour configurer le transfert des journaux à l’aide de l’[interface de ligne de commande AWS](https://aws.amazon.com/cli/) à l’[étape 2](#step-2-cli).
+Cette page explique comment transférer les journaux CDN de CloudFront vers le compartiment S3 d’Adobe pour la collecte de données du trafic généré par l’IA agentique. Vous utiliserez la page de configuration du réseau CDN d’Adobe Brand Visibility pour l’intégration à Adobe Brand Visibility.Une fois le processus d’intégration terminé, suivez les étapes fournies sur cette page pour configurer le transfert des journaux à l’aide de l’[interface de ligne de commande AWS](https://aws.amazon.com/cli/) à l’[étape 2](#step-2-cli).
 
 >[!NOTE]
 >
@@ -38,13 +38,13 @@ Cette page explique comment transférer les journaux CDN de CloudFront vers le 
 
 ## Étape 1 : intégration dans Adobe Brand Visibility {#step-1}
 
-Sur la page Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/) :
+Sur la page Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/) :
 
 1. Accédez à **Gestion des marques**.
 
 1. Cliquez sur le libellé **CDN**.
 
-   ![Gestion des marques – Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestion des marques — Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Cliquez sur **Prise en main**.
 
@@ -156,4 +156,4 @@ aws logs create-delivery \
   --record-fields 'date' 'time' 'x-edge-location' 'cs-method' 'cs(Host)' 'cs-uri-stem' 'sc-status' 'cs(Referer)' 'cs(User-Agent)' 'time-to-first-byte' 'sc-content-type' 'x-host-header'
 ```
 
-&lt;!—Alignez `--record-fields` et `--s3-delivery-configuration` sur la liste de champs et le suffixe de chemin affichés sur votre page de configuration du réseau CDN Adobe Brand Visibility si la documentation ou les valeurs du produit changent.—>
+&lt;!--Alignez `--record-fields` et `--s3-delivery-configuration` sur la liste des champs et le suffixe de chemin affichés sur la page de configuration du réseau CDN Adobe Brand Visibility si la documentation ou les valeurs du produit changent.-->

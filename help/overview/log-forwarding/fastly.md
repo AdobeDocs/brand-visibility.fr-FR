@@ -1,6 +1,6 @@
 ---
 title: Transfert de journaux - Fastly
-description: Découvrez comment transférer les journaux CDN de Fastly vers le compartiment S3 Adobe pour la collecte de données de trafic agentic dans Adobe Brand Visibility.
+description: Découvrez comment transférer les journaux CDN de Fastly vers le compartiment S3 Adobe pour la collecte de données de trafic généré par l’IA agentique dans Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:51:11.580Z'
 TQID: 'https://experienceleague.adobe.com/HPUxzfbvA4DtdNmjgTMvVVv-WqtjPcAUeZmg8JdvL-s'
@@ -19,26 +19,26 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 390
-ht-degree: 72%
+ht-degree: 100%
 
 ---
 
 
 # Transfert de journaux : Fastly {#log-forwarding-fastly}
 
-Cette page explique comment transférer les journaux CDN de Fastly vers le compartiment S3 d’Adobe pour la collecte de données de trafic généré par l’IA agentique. Vous utiliserez la page de configuration du réseau CDN de Adobe Brand Visibility pour vous intégrer à Adobe Brand Visibility. Une fois le processus d’intégration terminé, suivez les étapes fournies sur cette page pour configurer le transfert des journaux dans la console web Fastly.
+Cette page explique comment transférer les journaux CDN de Fastly vers le compartiment S3 d’Adobe pour la collecte de données de trafic généré par l’IA agentique. Vous utiliserez la page de configuration du réseau CDN d’Adobe Brand Visibility pour l’intégration à Adobe Brand Visibility.Une fois le processus d’intégration terminé, suivez les étapes fournies sur cette page pour configurer le transfert des journaux dans la console web Fastly.
 
 ## Étape 1 : intégration dans Adobe Brand Visibility {#step-1}
 
 Sur la page Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/) :
 
-1. Accédez à **Gestion des marques**.
+1. Accédez à la **Gestion des marques**.
 
 1. Cliquez sur le libellé **CDN**.
 
-   ![Gestion des marques – Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestion des marques — Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Cliquez sur **Prise en main**.
 1. À côté de **Activer les informations sur le trafic généré par l’IA**, cliquez sur **Configurer**.
@@ -63,10 +63,10 @@ Pour créer un point d’entrée S3, sur le **panneau de Contrôle Fastly** :
 | **Placement** | Par défaut |
 | **Format du journal** | Utilisez la chaîne de format du journal indiquée dans la section **Chaîne de format du journal** ci-dessous. |
 | **Format de date et heure** | `%Y-%m-%dT%H:%M:%S.000` |
-| **Nom du compartiment** | Copiez le **nom du compartiment** de la page de configuration de Adobe Brand Visibility. ![Nom du compartiment](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
-| **Domaine** | Copiez le **Nom de domaine** de la page de configuration de Adobe Brand Visibility. ![Nom du domaine](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
+| **Nom du compartiment** | Copiez le **nom du compartiment** sur la page de configuration d’Adobe Brand Visibility.![Nom du compartiment](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
+| **Domaine** | Copiez le **Nom de domaine** sur la page de configuration d’Adobe Brand Visibility.![Nom du domaine](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
 | **Méthode d’accès** | **Identifiants d’utilisation** |
-| **Identifiants d’utilisation** | Copiez la **clé d’accès** et la **clé secrète** de la page de configuration de Adobe Brand Visibility. ![Clés d’accès](/help/overview/assets/log-forwarding/common/access-keys.png) |
+| **Identifiants d’utilisation** | Copiez la **clé d’accès** et la **clé secrète** sur la page de configuration d’Adobe Brand Visibility.![Clés d’accès](/help/overview/assets/log-forwarding/common/access-keys.png) |
 | **Période** | `300` |
 
 **Chaîne de format des journaux :**
@@ -83,7 +83,7 @@ Une fois les étapes ci-dessus terminées, cliquez sur **Options avancées** et 
 
 | Champ | Description |
 | --- | --- |
-| **Chemin** | Copiez **Chemin** à partir de la page de configuration de Adobe Brand Visibility. ![Chemin](/help/overview/assets/log-forwarding/fastly/fastly-path.png) |
+| **Chemin** | Copiez le **chemin** sur la page de configuration d’Adobe Brand Visibility.![Chemin](/help/overview/assets/log-forwarding/fastly/fastly-path.png) |
 | **Sélectionnez un format de ligne de journal.** | Vide |
 | **Compression** | Gzip |
 | **Niveau de redondance** | Standard |

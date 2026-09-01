@@ -1,6 +1,6 @@
 ---
 title: 'Transfert de journaux : Imperva'
-description: Découvrez comment transférer les journaux CDN d’Imperva vers le compartiment Adobe S3 pour la collecte de données de trafic agentic dans Adobe Brand Visibility.
+description: Découvrez comment transférer les journaux CDN d’Imperva vers le compartiment S3 d’Adobe pour la collecte de données de trafic généré par l’IA agentique dans Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:57:30.264Z'
 TQID: 'https://experienceleague.adobe.com/l-DYz7pXzFDqZn1rnZWUOG9PpRqosq00LmGrlsOMqNk'
@@ -21,26 +21,26 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 360
-ht-degree: 72%
+ht-degree: 100%
 
 ---
 
 
 # Transfert de journaux : Imperva {#log-forwarding-imperva}
 
-Ce guide explique comment transférer les journaux CDN d’Imperva vers le compartiment S3 d’Adobe pour la collecte de données de trafic généré par l’IA agentique. Vous utiliserez la page de configuration du réseau CDN de Adobe Brand Visibility pour vous intégrer à Adobe Brand Visibility. Une fois le processus d’intégration terminé, suivez les étapes indiquées sur cette page pour configurer le transfert des journaux à partir de la console web d’Imperva.
+Ce guide explique comment transférer les journaux CDN d’Imperva vers le compartiment S3 d’Adobe pour la collecte de données de trafic généré par l’IA agentique. Vous utiliserez la page de configuration du réseau CDN d’Adobe Brand Visibility pour l’intégration à Adobe Brand Visibility.Une fois le processus d’intégration terminé, suivez les étapes indiquées sur cette page pour configurer le transfert des journaux à partir de la console web d’Imperva.
 
 ## Étape 1 : intégration dans Adobe Brand Visibility {#step-1}
 
 Sur la page Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/) :
 
-1. Accédez à **Gestion des marques**.
+1. Accédez à la **Gestion des marques**.
 
 1. Cliquez sur le libellé **CDN**.
 
-   ![Gestion des marques – Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Gestion des marques — Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 1. Cliquez sur **Prise en main**.
 1. À côté de **Activer les informations sur le trafic généré par l’IA**, cliquez sur **Configurer**.
@@ -70,7 +70,7 @@ Dans la [console Imperva](https://my.imperva.com) :
    | Champ | Description | Remarque |
    |---|---|---|
    | **Nom de la connexion** | Nom explicite pour la connexion (par exemple, Journaux S3 de production). Vous pouvez changer le nom par défaut. | |
-   | **Chemin** | Emplacement du dossier où seront stockés les fichiers journaux. Utilisez le format `<Amazon S3 bucket name>/<log folder>`. Par exemple : `MyBucket/MyImpervaLogFolder`. | `Amazon S3 bucket name` est le **nom du compartiment** de la page de configuration de Adobe Brand Visibility. ![Nom du compartiment](/help/overview/assets/log-forwarding/imperva/imperva-bucket-name.png) Le dossier de journal est **Chemin** de la page de configuration de Adobe Brand Visibility. ![Chemin](/help/overview/assets/log-forwarding/imperva/imperva-path.png) |
+   | **Chemin** | Emplacement du dossier où seront stockés les fichiers journaux. Utilisez le format `<Amazon S3 bucket name>/<log folder>`. Par exemple : `MyBucket/MyImpervaLogFolder`. | `Amazon S3 bucket name` est le **nom du compartiment** sur la page de configuration d’Adobe Brand Visibility.![Nom du compartiment](/help/overview/assets/log-forwarding/imperva/imperva-bucket-name.png) Le dossier de journaux correspond au **chemin** indiqué sur la page de configuration d’Adobe Brand Visibility.![Chemin](/help/overview/assets/log-forwarding/imperva/imperva-path.png) |
 
 5. Cliquez sur **Tester la connexion**. Imperva effectue un test complet au cours duquel un fichier de test (sans données réelles) est envoyé dans le dossier désigné, puis supprimé une fois le transfert terminé.
 
@@ -79,7 +79,7 @@ Dans la [console Imperva](https://my.imperva.com) :
 
 6. Cliquez sur **Enregistrer** pour enregistrer la configuration.
 
-7. Configurez les options de journalisation (types de journalisation, niveau de journalisation, format, compression) et les **niveaux de journalisation**. Vous pouvez obtenir les valeurs à partir de la page de configuration de Adobe Brand Visibility.
+7. Configurez les options de journalisation (types de journalisation, niveau de journalisation, format, compression) et les **niveaux de journalisation**. Les valeurs sont disponibles sur la page de configuration d’Adobe Brand Visibility.
 
    | Champ | Remarque |
    |---|---|

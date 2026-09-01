@@ -1,6 +1,6 @@
 ---
-title: Analyse des sentiments des utilisateurs cités
-description: Découvrez comment Adobe Brand Visibility analyse les URL les plus citées pour afficher des recommandations qui améliorent la perception et la visibilité de votre marque dans les résultats Recherche optimisée par l'IA.
+title: Analyse des sentiments des utilisateurs et utilisatrices citée
+description: Découvrez comment Adobe Brand Visibility analyse les URL les plus citées pour générer des recommandations qui améliorent la perception et la visibilité de votre marque dans les résultats de recherche optimisée par l’IA.
 feature: Opportunities
 autotag-review: '2026-07-15T17:45:11.828Z'
 TQID: 'https://experienceleague.adobe.com/B-gDBklZ7XjMCQx-HaYx8H8yr9eZbXBvuRTAUfqJ-QU'
@@ -16,14 +16,14 @@ role_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1032
-ht-degree: 94%
+ht-degree: 100%
 
 ---
 
 
-# Analyse des sentiments des utilisateurs cités
+# Analyse des sentiments des utilisateurs et utilisatrices citée
 
 Lorsque les systèmes d’IA répondent à des questions sur votre marque, ils s’appuient sur un ensemble d’URL qui sont le plus citées : il s’agit de pages web tierces fréquemment référencées dans les réponses générées par l’IA. La manière dont votre marque est présentée sur ces pages détermine directement la manière dont les systèmes d’IA la représentent pour les utilisateurs et les utilisatrices.
 
@@ -43,7 +43,7 @@ Elle présente quatre mesures clés :
 
 ## Fonctionnement
 
-Adobe Brand Visibility identifie les URL les plus citées apparaissant dans les réponses générées par l’IA pour les invites dans l’ensemble d’invites de votre tableau de bord Présence des marques. Il analyse ces pages en fonction des mentions de marque, du sentiment, de la part de voix et des citations de l’IA. Il compare la performance de votre marque par rapport à celle de vos concurrents sur le marché, identifie les rubriques récurrentes et génère des recommandations pour combler les lacunes de perception sur les pages qui comptent le plus pour les systèmes d’IA.
+Adobe Brand Visibility identifie les URL les plus citées apparaissant dans les réponses générées par l’IA pour les prompts de l’ensemble de prompts de votre tableau de bord de présence de la marque.Il analyse ces pages en fonction des mentions de marque, du sentiment, de la part de voix et des citations de l’IA. Il compare la performance de votre marque par rapport à celle de vos concurrents sur le marché, identifie les rubriques récurrentes et génère des recommandations pour combler les lacunes de perception sur les pages qui comptent le plus pour les systèmes d’IA.
 
 Si aucune URL citée n’est détectée pour les prompts de votre ensemble de prompts, cette opportunité n’apparaîtra pas dans votre tableau de bord.
 
@@ -82,7 +82,7 @@ Vous y trouverez ce qui suit :
 - **Mentions de la marque dans les pages** : votre part de voix par rapport aux marques associées et aux concurrents.
 - **Suivi du marché** : graphique filtrable où vous pouvez sélectionner jusqu’à cinq marques concurrentes pour comparer leurs parts de voix dans les pages analysées.
 
-### Analyse des sentiments
+### Analyse des sentiments des utilisateurs et utilisatrices
 
 Effectue le suivi de la perception de la marque sur les pages analysées avec un graphique de **distribution des sentiments** indiquant la répartition en pourcentage des sentiments favorables, neutres et défavorables sur les différentes pages.
 

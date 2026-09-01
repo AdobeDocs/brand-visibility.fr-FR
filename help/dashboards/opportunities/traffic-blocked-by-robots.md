@@ -1,6 +1,6 @@
 ---
 title: Trafic bloqué par robots.txt
-description: Découvrez comment Adobe Brand Visibility détecte que votre fichier robots.txt empêche les agents d’IA d’accéder à votre contenu et comment le corriger.
+description: Découvrez comment Adobe Brand Visibility détecte que votre fichier robots.txt empêche les agents IA d’accéder à votre contenu et comment corriger ce problème.
 feature: Opportunities
 autotag-review: '2026-07-15T18:04:23.113Z'
 TQID: 'https://experienceleague.adobe.com/rk82xEtvYBr47tTNzhC6ZbFw1Bim3Otr-D2ncBWPmwM'
@@ -19,9 +19,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 824
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
@@ -41,7 +41,7 @@ Elle met en évidence deux mesures clés en un coup d’œil :
 
 ## Fonctionnement
 
-Adobe Brand Visibility récupère votre fichier `robots.txt` et compare vos pages les plus consultées à six principaux agents utilisateurs d’agents AI :
+Adobe Brand Visibility récupère votre fichier `robots.txt` et compare vos pages les plus consultées à six principaux agents utilisateurs IA :
 
 - ClaudeBot
 - GPTBot
@@ -86,7 +86,7 @@ User-agent: GPTBot
 Disallow: /blog/cold-brewing-101
 ```
 
-Une fois votre fichier `robots.txt` mis à jour et republié, Adobe Brand Visibility détectera la modification lors de la prochaine exécution d’audit et marquera la suggestion comme résolue.
+Une fois votre fichier `robots.txt` mis à jour et republié, Adobe Brand Visibility détectera le changement lors de la prochaine exécution d’audit et marquera la suggestion comme résolue.
 
 ## Tester l’opportunité avec la démo
 
@@ -104,17 +104,17 @@ La GEO exige que les robots d’exploration IA puissent accéder au contenu de v
 
 Le blocage général signifie que tous les robots d’indexation, y compris les robots d’indexation Web généralistes, sont interdits d’accès à une page. Le blocage sélectif signifie que les robots d’indexation généralistes peuvent accéder à la page, mais pas les agents IA spécifiques. Cette opportunité n’indique que le blocage sélectif car il représente une exclusion intentionnelle ou accidentelle d’agents IA d’un contenu qui est sinon public, ce qui constitue le résultat le plus exploitable.
 
-**Quels agents d’IA Adobe Brand Visibility vérifie-t-il ?**
+**Quels agents IA Adobe Brand Visibility vérifie-t-il ?**
 
-Adobe Brand Visibility vérifie ClaudeBot, GPTBot, OAI-SearchBot, OAI-User, PerplexityBot et Perplexity-User.
+Adobe Brand Visibility vérifie les agents ClaudeBot, GPTBot, OAI-SearchBot, OAI-User, PerplexityBot et Perplexity-User.
 
 **Comment dois-je faire pour bloquer intentionnellement certains agents IA ?**
 
 Vous pouvez examiner chaque directive marquée et choisir de conserver le bloc intentionnellement. Les suggestions ignorées sont conservées lors des exécutions d’audit et ne seront pas réaffichées à moins que le fichier `robots.txt` ne soit modifié et que la règle ne réapparaisse.
 
-**Comment Adobe Brand Visibility suit-il les modifications apportées à mon fichier robots.txt au fil du temps ?**
+**Comment Adobe Brand Visibility applique-t-il un suivi des modifications apportées à mon fichier robots.txt au fil du temps ?**
 
-Adobe Brand Visibility utilise le hachage pour suivre le contenu `robots.txt` sur plusieurs exécutions. Si une règle de blocage précédemment résolue réapparaît (par exemple, après une mise à jour du fichier `robots.txt`), elle sera réaffichée sous la forme d’une nouvelle suggestion.
+Adobe Brand Visibility utilise le hachage pour suivre le contenu de votre `robots.txt` au fil des différentes exécutions.Si une règle de blocage précédemment résolue réapparaît (par exemple, après une mise à jour du fichier `robots.txt`), elle sera réaffichée sous la forme d’une nouvelle suggestion.
 
 **Comment les meilleures pages sont-elles déterminées ?**
 

@@ -1,6 +1,6 @@
 ---
 title: Analyse des sentiments des utilisateurs et utilisatrices sur Youtube
-description: Découvrez comment Adobe Brand Visibility analyse les vidéos et les commentaires de YouTube pour faire apparaître des recommandations qui améliorent la perception et la visibilité de votre marque dans les résultats Recherche optimisée par l'IA.
+description: Découvrez comment Adobe Brand Visibility analyse les vidéos et les commentaires sur YouTube pour générer des recommandations qui améliorent la perception et la visibilité de votre marque dans les résultats de recherche optimisée par l’IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:20.630Z'
 TQID: 'https://experienceleague.adobe.com/qWlMzK13noSQULxakuUKHlDGZ-307yJjGJ4vsru2W6M'
@@ -16,9 +16,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1257
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -45,7 +45,7 @@ Elle analyse votre marque selon six critères :
 
 ## Fonctionnement
 
-Adobe Brand Visibility surveille les vidéos YouTube citées par les systèmes d’IA à la recherche d’invites dans le jeu d’invites de votre tableau de bord Présence des marques. Lorsque des vidéos citées sont détectées, il analyse ces vidéos et leurs commentaires afin d’identifier les mentions de marque, le sentiment, la part de voix et les citations d’IA. Il compare la performance de votre marque par rapport à celle de vos concurrents et des marques associées, identifie les sujets récurrents qui alimentent le sentiment et génère des recommandations pour améliorer la perception.
+Adobe Brand Visibility surveille les vidéos YouTube citées par les systèmes d’IA pour les prompts de l’ensemble des prompts du tableau de bord Présence de la marque.Lorsque des vidéos citées sont détectées, il analyse ces vidéos et leurs commentaires afin d’identifier les mentions de marque, le sentiment, la part de voix et les citations d’IA. Il compare la performance de votre marque par rapport à celle de vos concurrents et des marques associées, identifie les sujets récurrents qui alimentent le sentiment et génère des recommandations pour améliorer la perception.
 
 Si aucune vidéo YouTube n’est citée en réponse aux invites de référence, cette opportunité n’apparaîtra pas dans votre tableau de bord.
 
@@ -97,7 +97,7 @@ Vous y trouverez ce qui suit :
 - **Mentions de la marque dans les commentaires** — La même comparaison dans l’ensemble des commentaires.
 - **Suivi du marché** — Un graphique filtrable où vous pouvez sélectionner jusqu’à cinq marques concurrentes pour comparer leurs parts de voix dans les vidéos et les commentaires.
 
-### Analyse des sentiments
+### Analyse des sentiments des utilisateurs et utilisatrices
 
 Suit la perception de la marque dans le contenu analysé avec un graphique **Répartition des sentiments** qui montrent le pourcentage de sentiments favorables, neutres et défavorables dans les vidéos et les commentaires.
 

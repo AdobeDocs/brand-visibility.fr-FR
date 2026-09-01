@@ -1,6 +1,6 @@
 ---
 title: Vue d’ensemble des tableaux de bord
-description: Cet article décrit chacun des tableaux de bord de Adobe Brand Visibility (anciennement LLM Optimizer). Cliquez sur chaque lien pour en savoir plus sur leurs fonctionnalités.
+description: Cet article décrit chacun des tableaux de bord dans Adobe Brand Visibility (anciennement LLM Optimizer).Cliquez sur chaque lien pour en savoir plus sur leurs fonctionnalités.
 feature: Onboarding
 autotag-review: '2026-07-15T17:49:14.691Z'
 TQID: 'https://experienceleague.adobe.com/tF7WvqcuYsu--kShNo215zbbVg1fFQg-TXLH-YHQw0c'
@@ -16,18 +16,18 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 715
-ht-degree: 76%
+ht-degree: 100%
 
 ---
 
 
 # Vue d’ensemble des tableaux de bord
 
-Bienvenue dans la vue d’ensemble des tableaux de bord. Les tableaux de bord de Adobe Brand Visibility aident les spécialistes marketing à effectuer le suivi de la visibilité des marques et du sentiment sur les plateformes Recherche optimisée par l&#39;IA, à identifier les opportunités d’optimisation et à implémenter des modifications normatives pour améliorer les citations et les performances.
+Bienvenue dans la vue d’ensemble des tableaux de bord. Les tableaux de bord dans Adobe Brand Visibility aident les responsables marketing à effectuer le suivi de la visibilité de la marque et du sentiment sur les plateformes de recherche optimisée par l’IA, à identifier les opportunités d’optimisation et à implémenter des modifications normatives afin d’améliorer les citations et les performances.
 
-Les vues principales incluent la visibilité de l’IA, la gestion des invites, la Visibilité des marques, l’agent et le Trafic de recommandation, l’inspecteur d’URL, les opportunités, la gestion des marques et Collaboration.
+Les vues principales incluent les suivantes : Visibilité IA, Gestion des prompts, Visibilité de la marque, Trafic généré par l’IA agentique et Trafic de recommandation, Inspecteur d’URL, Opportunités, Gestion des marques et Collaboration.
 
 <!--
 CARDS
@@ -93,8 +93,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./ai-visibility.md" title="Tableaux de bord de visibilité de l’IA" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-visibility-overview.png" alt="Tableaux de bord de visibilité de l’IA"
+                    <a href="./ai-visibility.md" title="Tableaux de bord Visibilité IA" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-visibility-overview.png" alt="Tableaux de bord Visibilité IA"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -102,9 +102,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./ai-visibility.md" target="_blank" rel="referrer" title="Tableaux de bord de visibilité de l’IA">Tableaux de bord de visibilité de l’IA</a>
+                        <a href="./ai-visibility.md" target="_blank" rel="referrer" title="Tableaux de bord Visibilité IA">Tableaux de bord Visibilité IA</a>
                     </p>
-                    <p class="is-size-6">La visibilité de l'IA, optimisée par Semrush, vous donne une base instantanée et vous permet de voir la demande réelle autour de votre marque.</p>
+                    <p class="is-size-6">La visibilité IA, optimisée par Semrush, vous propose une ligne de base instantanée et vous permet de voir la demande réelle autour de votre marque.</p>
                 </div>
                 <a href="./ai-visibility.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
@@ -116,8 +116,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./prompt-management.md" title="Tableaux de bord de gestion des invites" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-prompt-strategy.png" alt="Tableaux de bord de gestion des invites"
+                    <a href="./prompt-management.md" title="Tableaux de bord Gestion des prompts" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-prompt-strategy.png" alt="Tableaux de bord Gestion des prompts"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -125,9 +125,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./prompt-management.md" target="_blank" rel="referrer" title="Tableaux de bord de gestion des invites">Tableaux de bord de gestion des invites</a>
+                        <a href="./prompt-management.md" target="_blank" rel="referrer" title="Tableaux de bord Gestion des prompts">Tableaux de bord Gestion des prompts</a>
                     </p>
-                    <p class="is-size-6">Le tableau de bord Stratégie d'invite vous recommande des invites et le tableau de bord Bibliothèque d'invites vous permet de gérer vos invites.</p>
+                    <p class="is-size-6">Le tableau de bord Stratégie de prompts vous recommande des prompts et le tableau de bord Bibliothèque de prompts vous permet de gérer vos prompts.</p>
                 </div>
                 <a href="./prompt-management.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
@@ -139,8 +139,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./brand-visibility-overview.md" title="Tableaux de bord Visibilité des marques" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice16by9.png" alt="Tableaux de bord Visibilité des marques"
+                    <a href="./brand-visibility-overview.md" title="Tableaux de bord Visibilité de la marque" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice16by9.png" alt="Tableaux de bord Visibilité de la marque"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -148,7 +148,7 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" title="Tableaux de bord Visibilité des marques">Tableaux de bord </a>
+                        <a href="./brand-visibility-overview.md" target="_blank" rel="referrer" title="Tableaux de bord Visibilité de la marque">Tableaux de bord Visibilité de la marque</a>
                     </p>
                     <p class="is-size-6">Effectue le suivi de l’apparence de votre marque sur les plateformes de recherche LLM, y compris l’analyse des sentiments et l’évaluation des autres marques.</p>
                 </div>
@@ -196,7 +196,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./referral-traffic.md" target="_blank" rel="referrer" title="Tableau de bord du trafic de recommandation">Tableau de bord du trafic de recommandation</a>
                     </p>
-                    <p class="is-size-6">Mesure les visites humaines provenant de références générées par l’IA qui vous permettent de découvrir l’interaction réelle des utilisateurs et des utilisatrices avec l’IA.</p>
+                    <p class="is-size-6">Mesure les visites humaines provenant de références générées par l’IA qui vous permettent de découvrir l’interaction réelle des utilisateurs et utilisatrices avec l’IA.</p>
                 </div>
                 <a href="./referral-traffic.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>
@@ -277,8 +277,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./customer-configuration.md" title="Tableau de bord de la gestion des marques" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/dashboards/assets/brands-management-card.png" alt="Tableau de bord de la gestion des marques"
+                    <a href="./customer-configuration.md" title="Tableau de bord Gestion des marques" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/dashboards/assets/brands-management-card.png" alt="Tableau de bord Gestion des marques"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -286,9 +286,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./customer-configuration.md" target="_blank" rel="referrer" title="Tableau de bord de la gestion des marques">Tableau de bord de la gestion des marques</a>
+                        <a href="./customer-configuration.md" target="_blank" rel="referrer" title="Tableau de bord Gestion des marques">Tableau de bord Gestion des marques</a>
                     </p>
-                    <p class="is-size-6">Permet aux entreprises de gérer les marques dans Adobe Brand Visibility et de configurer le réseau CDN et les intégrations.</p>
+                    <p class="is-size-6">Permet aux entreprises de gérer les marques dans Adobe Brand Visibility et de configurer le CDN et les intégrations.</p>
                 </div>
                 <a href="./customer-configuration.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">En savoir plus</span>

@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge - Fastly (BYOCDN)
-description: Découvrez comment configurer Fastly BYOCDN pour optimiser sur Edge dans Adobe Brand Visibility.
+description: Découvrez comment configurer Fastly BYOCDN pour Optimize at Edge dans Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T17:50:43.991Z'
 TQID: 'https://experienceleague.adobe.com/Ueis3UcuGZz19FUJavq44dF3q3Irz2Ri4s7JTCB-H80'
@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 352
-ht-degree: 84%
+ht-degree: 100%
 
 ---
 
@@ -32,21 +32,21 @@ Cette configuration achemine le trafic généré par l’IA agentique (demandes 
 
 **Conditions préalables**
 
-Avant de configurer les règles Fastly VCL, vérifiez que vous disposez des éléments suivants :
+Avant de configurer les règles Fastly VCL, vérifiez que vous disposez des éléments suivants :
 
 * Accès à Fastly pour votre domaine.
-* Clé d’API Edge Optimize récupérée à partir de l’interface utilisateur de Adobe Brand Visibility. Pour connaître les étapes, voir [Récupération de vos clés API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* La clé API Edge Optimize récupérée à partir de l’interface d’utilisation d’Adobe Brand Visibility.Pour connaître les étapes, voir [Récupération de vos clés API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Facultatif) Pour tester le routage de préproduction, consultez [Clé API de préproduction](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 ## Configuration
 
 Ajoutez les trois fragments de code VCL suivants à votre service Fastly. Ces fragments de code gèrent les requêtes d’agent de routage vers Edge Optimize, la séparation des clés de cache et le basculement vers votre origine par défaut.
 
-![Configuration du serveur principal Fastly](/help/assets/optimize-at-edge/fastly-backend-config.png)
+![Configuration du back-end Fastly](/help/assets/optimize-at-edge/fastly-backend-config.png)
 
 ![Ajouter des fragments de code VCL](/help/assets/optimize-at-edge/add-vcl-snippets.png)
 
-### extrait de code vcl_recv
+### Fragment de code vcl_recv
 
 ```
 unset req.http.x-edgeoptimize-url;
@@ -66,7 +66,7 @@ if (!req.http.x-edgeoptimize-request
 }
 ```
 
-### fragment de code vcl_hash
+### Fragment de code vcl_hash
 
 ```
 if (req.http.x-edgeoptimize-config) {
@@ -75,7 +75,7 @@ if (req.http.x-edgeoptimize-config) {
 }
 ```
 
-### fragment de code vcl_delivery
+### Fragment de code vcl_deliver
 
 ```
 if (req.http.x-edgeoptimize-config && resp.status >= 400) {
@@ -102,7 +102,7 @@ Le fragment de code `vcl_deliver` gère automatiquement le basculement. Si Edge 
 | Edge Optimize renvoie `4XX` ou `5XX` | La requête est redémarrée et diffusée à partir de l’origine par défaut. |
 | Réponse de basculement | Inclut l’en-tête `x-edgeoptimize-fo: 1`. |
 
-## Autoriser l’optimisation sur Edge via des règles de pare-feu (facultatif)
+## Autoriser Optimize at Edge via des règles de pare-feu (facultatif)
 
 {{waf-allowlist-setup}}
 
