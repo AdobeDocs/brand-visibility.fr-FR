@@ -28,7 +28,7 @@ Adobe Brand Visibility est régulièrement mis à jour avec de nouvelles fonctio
 * **Intégration de marques et de domaines en libre-service** - Gérez plusieurs marques en tant que client payant ou un seul domaine en tant qu’utilisateur débutant. Voir [Démarrage rapide](/help/overview/quick-start.md).
 * **Stratégie d’invite** - Invites à fort impact provenant de Semrush, de la console de recherche Google, des rôles synthétiques et des tentatives de citation. Voir [Gestion des invites](/help/dashboards/prompt-management.md).
 * **[Présence des marques](/help/dashboards/brand-visibility-overview.md)** - Surveillance continue des mesures de Part de voix, de Visibilité des marques et de visibilité de Source.
-* Workspace d’opportunités ](/help/dashboards/opportunities/opportunity-workspace.md)**- Organisez la stratégie d’optimisation avec le suivi des déploiements et la gestion du cycle de vie.**[
+* Workspace d’opportunités [&#128279;](/help/dashboards/opportunities/opportunity-workspace.md)**- Organisez la stratégie d’optimisation avec le suivi des déploiements et la gestion du cycle de vie.**
 * **[Moteur de mesure d’impact](/help/dashboards/opportunities/impact-measurement-engine.md)** - Mesurez l’efficacité des optimisations des Visibilités du contenu de récupération en suivant les modifications du taux de citation.
 
 ## 2026-08-01
@@ -41,7 +41,7 @@ Adobe Brand Visibility est régulièrement mis à jour avec de nouvelles fonctio
 
 **Nouveautés :**
 
-* **[Trafic de recommandation ](/help/dashboards/referral-traffic.md) Améliorations d’Insights** - Les modifications du modèle et de la plateforme sont désormais visualisées avec des marqueurs verticaux et des info-bulles de survol, y compris un marqueur pour la mise à jour de liaison ChatGPT du 7 mai.
+* **[Trafic de recommandation &#x200B;](/help/dashboards/referral-traffic.md) Améliorations d’Insights** - Les modifications du modèle et de la plateforme sont désormais visualisées avec des marqueurs verticaux et des info-bulles de survol, y compris un marqueur pour la mise à jour de liaison ChatGPT du 7 mai.
 * **[Optimiser dans Edge](/help/dashboards/optimize-at-edge/overview.md) : prise en charge de Claude** - Les workflows d’optimisation de contenu prennent désormais en charge les modèles Claude.
 * **Améliorations de l’intégration du réseau CDN** - Prise en charge étendue de la fonctionnalité [réseau CDN géré par AEM Cloud Service](/help/dashboards/optimize-at-edge/aemcs-managed-cdn.md) avec les domaines protégés par WAF, à l’aide de l’intégration en un clic.
 
@@ -58,8 +58,8 @@ Adobe Brand Visibility est régulièrement mis à jour avec de nouvelles fonctio
 
 **Nouveautés :**
 
-* Intégration de **[Google Analytics](/help/dashboards/google-analytics-integration.md)** - Désormais disponible pour les clients payants pour mesurer le [Trafic de recommandation ](/help/dashboards/referral-traffic.md).
-* **[Présence des marques ](/help/dashboards/brand-visibility-overview.md) Améliorations** - Les déménageurs de Sentiment incluent désormais une colonne Région, les tableaux d’informations sont réorganisés par valeur de mesure, la légende du paysage du marché est filtrée et les périodes de panne des données sont visualisées.
+* Intégration de **[Google Analytics](/help/dashboards/google-analytics-integration.md)** - Désormais disponible pour les clients payants pour mesurer le [Trafic de recommandation &#x200B;](/help/dashboards/referral-traffic.md).
+* **[Présence des marques &#x200B;](/help/dashboards/brand-visibility-overview.md) Améliorations** - Les déménageurs de Sentiment incluent désormais une colonne Région, les tableaux d’informations sont réorganisés par valeur de mesure, la légende du paysage du marché est filtrée et les périodes de panne des données sont visualisées.
 * **[Opportunités](/help/dashboards/opportunities-overview.md) : exportation CSV** - Exportez les données d’erreur d’opportunité 4xx/5xx/403 regroupées par URL et agent utilisateur.
 
 ## 2026-04-25
@@ -70,12 +70,12 @@ Adobe Brand Visibility est régulièrement mis à jour avec de nouvelles fonctio
 * **[Trafic agent](/help/dashboards/agentic-traffic.md) prise en charge** - La taxonomie des robots a été étendue pour inclure les variantes OAI-AdsBot et Google Action Agent.
 * **Optimiser sur Edge pour le réseau CDN géré par Adobe** : configuration en 1 clic désormais disponible dans l’interface utilisateur pour les clients [réseau CDN Fastly AEM Cloud Service](/help/dashboards/optimize-at-edge/aemcs-managed-cdn.md).
 * **Extension Chrome pour [Optimiser sur Edge](/help/dashboards/optimize-at-edge/overview.md) Validateur** - Publication d’une extension pour valider le routage, vérifier les en-têtes de basculement et vérifier le contournement du trafic humain.
-* **** - Extension mise à jour avec des chemins d’accès à l’action plus clairs, des étapes suivantes guidées, des rapports téléchargeables et des informations partageables.
+* **&#x200B;**&#x200B;- Extension mise à jour avec des chemins d’accès à l’action plus clairs, des étapes suivantes guidées, des rapports téléchargeables et des informations partageables.
 * **[Opportunité Wikipedia](/help/dashboards/opportunities/wikipedia-analysis.md)** - Exportez des recommandations sous la forme de PDF structurés avec des références de performances et des indicateurs visuels.
 
 **Correctifs de bugs :**
 
-* Correction de la déduplication et de l&#39;affichage du nombre de citations de propriété dans la Présence des marques [](/help/dashboards/brand-visibility-overview.md).
+* Correction de la déduplication et de l&#39;affichage du nombre de citations de propriété dans la Présence des marques [&#128279;](/help/dashboards/brand-visibility-overview.md).
 * Correction de la gestion des caractères non-ASCII dans les alias de marque et les noms de rubrique dans [Configuration du client](/help/dashboards/customer-configuration.md).
 
 ## 2026-04-03
@@ -83,7 +83,7 @@ Adobe Brand Visibility est régulièrement mis à jour avec de nouvelles fonctio
 **Nouveautés :**
 
 * **Expérience axée sur la marque - Désormais généralement disponible** - Les nouveaux clients optent par défaut pour l’interface utilisateur de marque avec une configuration axée sur l’intégration. Voir [Expérience orientée marque](/help/overview/quick-start.md#brand-centric-experience).
-* **[Intégration d’Adobe Analytics ](/help/dashboards/adobe-analytics-integration.md) - Désormais disponible pour tous** - Les clients payants peuvent connecter Adobe Analytics pour mesurer l’impact sur le trafic de recommandation et l’entreprise.
+* **[Intégration d’Adobe Analytics &#x200B;](/help/dashboards/adobe-analytics-integration.md) - Désormais disponible pour tous** - Les clients payants peuvent connecter Adobe Analytics pour mesurer l’impact sur le trafic de recommandation et l’entreprise.
 * **Expérience d’évaluation mise à jour** - Chemin guidé pour déployer des optimisations sur 10 URL pour un type d’opportunité ; les autres opportunités sont floues pour les clients payants. Voir [Démarrage rapide](/help/overview/quick-start.md).
 * **Notifications** - Une notification en cloche in-app vous avertit lorsque les optimisations sont mises en ligne.
 
@@ -92,7 +92,7 @@ Adobe Brand Visibility est régulièrement mis à jour avec de nouvelles fonctio
 **Nouveautés :**
 
 * **Reconception de la configuration du réseau CDN** - Une disposition modulaire de carte des tâches avec prise en charge des environnements d’évaluation et de production. Voir [Présentation du transfert de journal BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md).
-* **[Présence des marques ](/help/dashboards/brand-visibility-overview.md) Améliorations** - Filtrage de rubrique à sélection multiple avec informations agrégées, colonne d’intention de l’utilisateur contrôlée et filtrage de Part de voix amélioré.
+* **[Présence des marques &#x200B;](/help/dashboards/brand-visibility-overview.md) Améliorations** - Filtrage de rubrique à sélection multiple avec informations agrégées, colonne d’intention de l’utilisateur contrôlée et filtrage de Part de voix amélioré.
 * **Prise en charge régionale et de plateforme** - Ajout de la prise en charge des Émirats arabes unis et du Koweït.
 
 ## 2026-03-06
@@ -108,7 +108,7 @@ Adobe Brand Visibility est régulièrement mis à jour avec de nouvelles fonctio
 **Nouveautés :**
 
 * **Expansion du marché (Hong Kong)** - Hong Kong ajouté à la carte des codes pays pour la sélection du marché.
-* **Prise en charge du modèle de popularité unifiée** - L’IA et les invites humaines utilisent désormais l’estimation de popularité basée sur LLM, avec des info-bulles améliorées. Voir [ Bonnes pratiques pour les catégories, rubriques, invites et autres à suivre](/help/overview/best-practices-topics-prompts.md).
+* **Prise en charge du modèle de popularité unifiée** - L’IA et les invites humaines utilisent désormais l’estimation de popularité basée sur LLM, avec des info-bulles améliorées. Voir [&#x200B; Bonnes pratiques pour les catégories, rubriques, invites et autres à suivre](/help/overview/best-practices-topics-prompts.md).
 * **Prise en charge des filtres Markdown** - Ajout du filtrage de type de contenu .md avec une détection améliorée de l’extension d’URL dans [Inspecteur d’URL](/help/dashboards/url-inspector.md).
 * **Améliorations des infobulles** - Les noms tronqués et les en-têtes de colonne affichent désormais le texte intégral au survol.
 
@@ -116,21 +116,21 @@ Adobe Brand Visibility est régulièrement mis à jour avec de nouvelles fonctio
 
 **Nouveautés :**
 
-* **LLMO University** - Bibliothèque vidéo organisée pour l’apprentissage des fonctionnalités de Adobe Brand Visibility et des bonnes pratiques de géolocalisation. Voir [ Bonnes pratiques ](/help/tutorials/best-practices.md).
+* **LLMO University** - Bibliothèque vidéo organisée pour l’apprentissage des fonctionnalités de Adobe Brand Visibility et des bonnes pratiques de géolocalisation. Voir [&#x200B; Bonnes pratiques &#x200B;](/help/tutorials/best-practices.md).
 * **Bannière de lisibilité des citations** - La page Aperçu affiche désormais la lisibilité du contenu pour les modèles d’IA, avec un call-to-action [Visibilité du contenu de récupération](/help/dashboards/opportunities/recover-content-visibility.md).
 * **Améliorations des suggestions d’opportunités** - Ordre de synthèse cohérent, suggestions de FAQ sélectionnables, avertissements Wikipédia corrigés et coche Optimisée qui remplace le score de citabilité. Voir [Présentation des opportunités](/help/dashboards/opportunities-overview.md).
 
 **Correctifs de bugs :**
 
 * Correction de la disparition de la colonne [URL Inspector](/help/dashboards/url-inspector.md) Market lorsqu’un filtre était appliqué.
-* Correction d’une boucle d’actualisation infinie dans [Trafic de recommandation ](/help/dashboards/referral-traffic.md) avec un zoom de 110 % du navigateur.
+* Correction d’une boucle d’actualisation infinie dans [Trafic de recommandation &#x200B;](/help/dashboards/referral-traffic.md) avec un zoom de 110 % du navigateur.
 * Correction d’un flash visuel dans le panneau Configuration du réseau CDN lors du chargement. Voir [Présentation du transfert de journal BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md).
 
 ## 2026-02-16
 
 **Nouveautés :**
 
-* **Intégration de la console de recherche Google - Désormais disponible** - Intégration directe à la console de recherche Google pour les invites basées sur les requêtes de recherche. Voir [ Bonnes pratiques pour les catégories, rubriques, invites et autres à suivre](/help/overview/best-practices-topics-prompts.md).
+* **Intégration de la console de recherche Google - Désormais disponible** - Intégration directe à la console de recherche Google pour les invites basées sur les requêtes de recherche. Voir [&#x200B; Bonnes pratiques pour les catégories, rubriques, invites et autres à suivre](/help/overview/best-practices-topics-prompts.md).
 * **Ignorer les invites suggérées depuis la console de recherche Google** - Marquez les invites suggérées par la console de recherche Google comme ignorées pour cibler votre espace de travail. Voir [Gestion des invites](/help/dashboards/prompt-management.md).
 * **Mise à jour de la prise en charge de la région globale (WW)** - La configuration de région globale prend désormais automatiquement par défaut la région des États-Unis.
 * **Rotation des informations d’identification S3 pour le transfert du journal de réseau CDN** - Les utilisateurs Fast et Akamai CDN peuvent faire pivoter les informations d’identification S3 directement depuis [Configuration du client](/help/dashboards/customer-configuration.md).
@@ -138,7 +138,7 @@ Adobe Brand Visibility est régulièrement mis à jour avec de nouvelles fonctio
 **Correctifs de bugs :**
 
 * Correction de l’application du filtre [Inspecteur d’URL](/help/dashboards/url-inspector.md) aux données des domaines cités.
-* Correction de la coupure du badge de marché [Présence des marques ](/help/dashboards/brand-visibility-overview.md) dans les conteneurs flexibles.
+* Correction de la coupure du badge de marché [Présence des marques &#x200B;](/help/dashboards/brand-visibility-overview.md) dans les conteneurs flexibles.
 * Correction d’une erreur de dépassement de capacité de la pile sur la page [Aperçu](/help/dashboards/dashboards-overview.md) avec des jeux de données de Présence des marques volumineux.
 
 ## 2026-02-07
@@ -149,7 +149,7 @@ Adobe Brand Visibility est régulièrement mis à jour avec de nouvelles fonctio
 * **Tutoriels vidéo au format binaire sur le produit** - Ajout de vidéos contextuelles à l’ensemble du produit pour un apprentissage rapide.
 * **Mise à jour terminologique de l’interface utilisateur : « Région » vers « Marché »** - Terminologie mise à jour dans l’interface utilisateur.
 * **Contrôles de configuration automatiques du réseau CDN** - Vérification du blocage d’accès aux pages, avec des recommandations guidées. Voir [Présentation du transfert de journal BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md).
-* **Filtrage plus intelligent des types d’appareils pour le Trafic de recommandation LLM** - Les filtres s’ajustent désormais dynamiquement en fonction des données disponibles. Voir le Trafic de recommandation [](/help/dashboards/referral-traffic.md).
+* **Filtrage plus intelligent des types d’appareils pour le Trafic de recommandation LLM** - Les filtres s’ajustent désormais dynamiquement en fonction des données disponibles. Voir le Trafic de recommandation [&#128279;](/help/dashboards/referral-traffic.md).
 * **Infobulles d’aide contextuelle pour [Trafic de recommandation](/help/dashboards/referral-traffic.md)** - Ajout d’infobulles d’aide intégrées pour des explications rapides.
 * **Nouvelle expérience d’analyse Wikipédia (optimisation hors site)** - Une interface utilisateur dédiée pour améliorer la présence Wikipédia, avec des onglets Détails de l’article, Comparaison du marché et Suggestions. Voir [Analyse Wikipédia](/help/dashboards/opportunities/wikipedia-analysis.md).
 * **Contrôle d’accès de base (clients payants uniquement)** - Contrôle d’accès à l’aide de profils utilisateur IMS, disponible pour les clients payants sur demande. Voir [Contrôle d’accès](/help/dashboards/access-control.md).
@@ -172,8 +172,8 @@ Adobe Brand Visibility est régulièrement mis à jour avec de nouvelles fonctio
 * **Intégration « Autre réseau BYOCDN » améliorée** - Prise en charge étendue pour toute configuration de réseau CDN client. Voir [Autre (chargement manuel)](/help/overview/log-forwarding/other.md).
 * **Nombre d’exécutions dans les détails de l’URL** - Affichez le nombre d’exécutions pour les rubriques et les invites de la boîte de dialogue [Inspecteur d’URL](/help/dashboards/url-inspector.md) Détails de l’URL.
 * **Agents uniques dans [Trafic d’agents](/help/dashboards/agentic-traffic.md) Informations** - Une nouvelle colonne Agents uniques affiche le nombre et le nom des agents par le biais de fenêtres contextuelles.
-* **Prise en charge du mode IA de Google en Allemagne** - Le suivi de [Présence des marques ](/help/dashboards/brand-visibility-overview.md) inclut désormais la prise en charge du mode IA de Google en Allemagne.
-* **Exportation améliorée de Présence des marques** - L’exportation de Data Insights comprend désormais des données de tendance pour les Scores de visibilité, les Mentions et les Citations de propriété. Voir [Aperçu de la Visibilité des marques ](/help/dashboards/brand-visibility-overview.md).
+* **Prise en charge du mode IA de Google en Allemagne** - Le suivi de [Présence des marques &#x200B;](/help/dashboards/brand-visibility-overview.md) inclut désormais la prise en charge du mode IA de Google en Allemagne.
+* **Exportation améliorée de Présence des marques** - L’exportation de Data Insights comprend désormais des données de tendance pour les Scores de visibilité, les Mentions et les Citations de propriété. Voir [Aperçu de la Visibilité des marques &#x200B;](/help/dashboards/brand-visibility-overview.md).
 * **Topic Rationale Popovers Added** - Les fenêtres contextuelles expliquent pourquoi les sujets sont populaires ou catégorisés de différentes manières. Voir [Gestion des invites](/help/dashboards/prompt-management.md).
 
 ## 2025-12-15
@@ -241,9 +241,9 @@ Adobe Brand Visibility est régulièrement mis à jour avec de nouvelles fonctio
 
 **Disponibilité générale :**
 
-* **** - Annonce de disponibilité générale pour comprendre et améliorer la visibilité des marques dans la recherche optimisée par l’IA. Voir [Présentation de ](/help/overview/overview.md).
+* **&#x200B;**&#x200B;- Annonce de disponibilité générale pour comprendre et améliorer la visibilité des marques dans la recherche optimisée par l’IA. Voir [Présentation de &#x200B;](/help/overview/overview.md).
 * **[Présence des marques](/help/dashboards/brand-visibility-overview.md)** - Suivez l’apparence de la marque sur tous les LLM avec les mentions, la citation, le sentiment et les informations sur la part de voix.
-* **[Agentic](/help/dashboards/agentic-traffic.md) &amp; [Trafic de recommandation ](/help/dashboards/referral-traffic.md) Insights** - Découvrez les interactions LLM avec votre contenu et comment les citations génèrent les visites des utilisateurs.
+* **[Agentic](/help/dashboards/agentic-traffic.md) &amp; [Trafic de recommandation &#x200B;](/help/dashboards/referral-traffic.md) Insights** - Découvrez les interactions LLM avec votre contenu et comment les citations génèrent les visites des utilisateurs.
 * **[Inspecteur d’URL](/help/dashboards/url-inspector.md)** - Analysez les performances des pages dans les recherches pilotées par l’IA et la visibilité des citations concurrentielles.
 * **[Opportunités d’optimisation](/help/dashboards/opportunities-overview.md)** - Recommandations normatives pour stimuler la visibilité des marques.
-* **[](/help/dashboards/collaboration.md)** - Invitez des coéquipiers et exportez des informations au format CSV pour une analyse plus approfondie.
+* **[&#128279;](/help/dashboards/collaboration.md)** - Invitez des coéquipiers et exportez des informations au format CSV pour une analyse plus approfondie.
