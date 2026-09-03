@@ -1,96 +1,96 @@
 ---
 title: Présentation de Brand Visibility
-description: Découvrez comment Brand Visibility mesure la visibilité de l’IA de votre organisation par rapport à la stratégie d’invite que vous avez configurée.
+description: Découvrez comment Brand Visibility mesure la visibilité de votre organisation dans les résultats de l’IA en fonction de la stratégie de prompts que vous avez configurée.
 source-git-commit: 996d3f49558b5955667946722be051805039634f
 workflow-type: tm+mt
 source-wordcount: '771'
-ht-degree: 1%
+ht-degree: 96%
 
 ---
 
 
 # Présentation de Brand Visibility
 
-Brand Visibility vous aide à comprendre comment votre marque est représentée dans les conversations sur l’IA qui comptent le plus pour votre entreprise.
+Brand Visibility vous aide à comprendre comment votre marque est représentée dans les conversations avec l’IA les plus importantes pour votre entreprise.
 
-Contrairement à la visibilité de l’IA, qui fournit des informations générales sur le marché à l’aide de la base de données d’invites d’IA de Semrush Enterprise AIO, Brand Visibility mesure les performances de votre entreprise par rapport à la stratégie d’invites que vous avez configurée. Il fournit des mesures de visibilité continues pour les invites que vous surveillez activement, ce qui vous permet d&#39;évaluer les performances, d&#39;identifier les tendances et de comprendre comment les systèmes d&#39;IA représentent votre marque au fil du temps.
+Contrairement à Visibilité IA, qui fournit des informations générales sur le marché à l’aide de la base de données de prompts d’IA de Semrush Enterprise AIO, Brand Visibility mesure les performances de votre entreprise en fonction de la stratégie de prompts que vous avez configurée. Il fournit des mesures de visibilité continues pour les prompts que vous surveillez activement, ce qui vous permet d’évaluer les performances, d’identifier les tendances et de comprendre comment les systèmes d’IA représentent votre marque.
 
-Brand Visibility comprend les fonctionnalités suivantes :
+Brand Visibility comprend les fonctionnalités suivantes :
 
-* **Présence des marques** - Surveillez la visibilité de votre marque dans l&#39;ensemble de votre stratégie d&#39;invite configurée.
+* **Présence de la marque** : surveillez la visibilité de votre marque dans l’ensemble de votre stratégie de prompts configurée.
 
-Utilisez Brand Visibility pour :
+Utilisez Brand Visibility pour effectuer les opérations suivantes :
 
-* Surveillez la visibilité des invites les plus importantes pour votre entreprise.
-* Suivre les changements de visibilité au fil du temps.
-* Comprendre comment les systèmes d’IA représentent votre marque.
-* Évaluez l’impact des efforts d’optimisation.
-* Identifier les possibilités d’améliorer la représentation de la marque.
+* Surveiller la visibilité des prompts les plus importants pour votre entreprise
+* Suivre l’évolution de la visibilité
+* Comprendre comment les systèmes d’IA représentent votre marque
+* Évaluer l’impact des efforts d’optimisation
+* Identifier les potentiels d’amélioration de la représentation de la marque
 
 ## Présence de la marque {#brand-presence}
 
-Présence des marques fournit une mesure continue de la visibilité de l’IA de votre entreprise, tandis que la visibilité de l’IA vous permet de découvrir des opportunités dans le paysage Recherche optimisée par l&#39;IA plus large.
+Présence de la marque fournit des mesures continues de la visibilité de votre entreprise dans les résultats de l’IA, tandis que Visibilité IA vous permet de découvrir des opportunités dans l’écosystème de la recherche optimisée par l’IA.
 
-Présence des marques mesure en permanence la visibilité de votre organisation à l’aide des invites de votre bibliothèque d’invites. Ces invites sont exécutées de manière récurrente sur les plateformes d’IA prises en charge. Vous pouvez ainsi surveiller les changements de visibilité au fil du temps, comparer vos produits à ceux de vos concurrents et évaluer l’impact de vos efforts d’optimisation.
+Présence de la marque mesure en continu la visibilité de votre organisation à l’aide des prompts de votre bibliothèque de prompts. Ces prompts sont exécutés régulièrement sur les plateformes d’IA prises en charge. Vous pouvez ainsi surveiller l’évolution de la visibilité, comparer vos produits à ceux de vos concurrents et évaluer l’impact de vos efforts d’optimisation.
 
-Utilisez Présence des marques pour :
+Utilisez Présence de la marque pour effectuer les opérations suivantes :
 
-* Surveillez la visibilité sur les invites de votre bibliothèque d&#39;invites.
-* Suivez les tendances de visibilité au fil du temps.
-* Analysez les mentions, les citations et les mesures de visibilité.
-* Comparez les performances sur les plateformes et marchés d’IA.
-* Mesurez l’impact des efforts d’optimisation.
+* Surveiller la visibilité avec les prompts de votre bibliothèque de prompts
+* Suivre l’évolution des tendances de visibilité
+* Analyser les mentions, les citations et les mesures de visibilité
+* Comparer les performances sur les différentes plateformes et les différents marchés IA
+* Mesurer l’impact des efforts d’optimisation
 
-Présence des marques est plus efficace lorsqu’elle est utilisée avec Prompt Strategy et Prompt Library. À mesure que vous affinez votre stratégie d’invite et que vous étendez la couverture d’invite, Présence des marques fournit une vue de plus en plus complète de la visibilité de l’IA de votre entreprise.
+Présence de la marque sera plus efficace si vous l’utilisez avec une stratégie de prompts et une bibliothèque de prompts. À mesure que vous affinez votre stratégie de prompts et que vous incluez davantage de prompts, Présence de la marque fournit une vision de plus en plus complète de la visibilité de votre entreprise dans les réponses de l’IA.
 
-### Fonctionnement de Présence des marques {#how-brand-presence-works}
+### Fonctionnement de Présence de la marque {#how-brand-presence-works}
 
-Présence des marques mesure en permanence la visibilité à l’aide des invites configurées dans votre bibliothèque d’invites.
+Présence de la marque mesure en continu la visibilité en s’appuyant sur les prompts configurés dans votre bibliothèque de prompts.
 
-Chaque invite est exécutée sur une base récurrente sur les plateformes d’IA prises en charge, ce qui permet à Adobe Brand Visibility de surveiller la manière dont votre marque apparaît dans les réponses générées par l’IA et la manière dont ces performances changent au fil du temps.
+Chaque prompt est exécuté régulièrement sur les plateformes d’IA prises en charge, ce qui permet à Adobe Brand Visibility de surveiller la manière dont votre marque apparaît dans les réponses générées par l’IA ainsi que l’évolution des performances.
 
-À mesure que votre bibliothèque d’invites évolue, Présence des marques intègre automatiquement les invites nouvellement traitées dans vos mesures de visibilité continues, offrant ainsi une vue de plus en plus complète de la visibilité de l’IA de votre organisation.
+À mesure que votre bibliothèque de prompts évolue, Présence de la marque intègre automatiquement les nouveaux prompts dans vos mesures de visibilité continues, offrant ainsi une vision de plus en plus complète de la visibilité de votre organisation dans les réponses de l’IA.
 
-Pour de meilleurs résultats :
+Pour des résultats optimaux, procédez comme suit :
 
-1. Utilisez **la visibilité de l’IA** pour comprendre le paysage Recherche optimisée par l&#39;IA et identifier les opportunités.
-1. Utilisez **Invite de stratégie** pour découvrir les conversations les plus pertinentes pour votre entreprise.
-1. Ajoutez ces invites à votre **bibliothèque d&#39;invites**.
-1. Utilisez **&#x200B;**&#x200B;pour surveiller en permanence la visibilité et comparer les performances.
+1. Utilisez **Visibilité IA** pour comprendre l’écosystème de la recherche optimisée par l’IA et identifier les opportunités.
+1. Utilisez une **stratégie de prompts** pour découvrir les conversations les plus pertinentes pour votre entreprise.
+1. Ajouter des suggestions de prompt à votre **bibliothèque de prompts**.
+1. Utilisez **Présence de la marque** pour surveiller en continu la visibilité et comparer les performances.
 
-### Expériences Présence des marques {#brand-presence-experiences}
+### Expériences de Présence de la marque {#brand-presence-experiences}
 
-L’expérience de Présence des marques varie en fonction de votre édition de Adobe Brand Visibility. Voir [Présence des marques (avec Semrush)](/help/dashboards/brand-presence-semrush.md) et [Présence des marques (d’essai)](/help/dashboards/brand-presence-trial.md).
+L’expérience de Présence de la marque varie en fonction de votre édition d’Adobe Brand Visibility. Consultez [Présence de la marque (avec Semrush)](/help/dashboards/brand-presence-semrush.md) et [Présence de la marque (version d’essai)](/help/dashboards/brand-presence-trial.md).
 
-### Transition de la version d’évaluation à la version améliorée {#transitioning-trial-to-enhanced}
+### Passage de la version d’essai à l’expérience améliorée {#transitioning-trial-to-enhanced}
 
-L’expérience de Présence des marques améliorée est optimisée par Semrush et comprend un tableau de bord repensé, une couverture de plateforme d’IA étendue, une évaluation comparative plus riche et des informations supplémentaires.
+L’expérience améliorée de Présence de la marque est optimisée par Semrush et comprend un tableau de bord repensé, une plus grande prise en charge des plateformes d’IA, une évaluation comparative plus riche et des informations supplémentaires.
 
-Si vous quittez l’expérience d’évaluation, vous remarquerez des mises à jour du tableau de bord, des noms des mesures et de l’organisation de l’invite. Ces modifications sont attendues et fournissent une vue plus complète des performances de votre marque sur les réponses générées par l’IA.
+Si vous passez à l’expérience améliorée vous remarquerez des mises à jour du tableau de bord, des noms des mesures et de l’organisation des prompts. Ces changements sont normaux et offrent une vision plus complète des performances de votre marque dans les réponses générées par l’IA.
 
-#### Modifications de la mesure de présence des marques {#metric-changes}
+#### Modifications des mesures dans Présence de la marque {#metric-changes}
 
-Le tableau suivant résume les modifications apportées aux mesures Présence des marques dans l’expérience améliorée.
+Le tableau suivant résume les modifications apportées aux mesures dans l’expérience améliorée de Présence de la marque.
 
-| Essai | Amélioré | Remarques |
+| Version d’essai | Expérience améliorée | Notes |
 |---|---|---|
-| **Score de visibilité** | **Visibilité des marques** | Renommé. La visibilité des marques mesure le pourcentage d’invites dans lesquelles votre marque est mentionnée. |
-| **Mentions de marque** | **Mentions** | Renommé. Calculée selon la même méthodologie que l&#39;expérience de l&#39;essai - chaque réponse est comptabilisée une fois si votre marque est mentionnée. |
-| **Citations** | **Citations** | Renommé. Calculée selon la même méthodologie que l&#39;expérience de l&#39;essai - chaque réponse est comptée une fois si votre site Web est cité. |
-| - | **Visibilité** | **Nouveau.** Mesure la fréquence d’utilisation de votre site web en tant que source dans les réponses générées par l’IA. |
-| **Popularité** | **Volume de rubrique** | Remplacé par le volume de recherche réel d’une rubrique au lieu d’une classification Élevée, Medium ou Faible. |
-| **Part de voix** | **Part de voix** | Mise à jour de la méthodologie qui intègre la demande de recherche et la position de classement afin de fournir une mesure plus représentative de la visibilité de votre marque. |
+| **Score de visibilité** | **Visibilité de la marque** | Renommée. Visibilité de la marque mesure le pourcentage de prompts dans lesquels votre marque est mentionnée. |
+| **Mentions de la marque** | **Mentions** | Renommée. Calculée selon la même méthodologie que dans la version d’essai : chaque réponse est comptabilisée une fois si votre marque est mentionnée. |
+| **Citations** | **Citations** | Renommée. Calculée selon la même méthodologie que dans la version d’essai : chaque réponse est comptabilisée une fois si votre site web est cité. |
+| - | **Visibilité en tant que source** | **Nouveau.** Mesure la fréquence d’utilisation de votre site web en tant que source dans les réponses générées par l’IA. |
+| **Popularité** | **Volume associé au sujet** | Remplacée par le volume de recherche réel d’un sujet au lieu d’une classification Élevé, Moyen ou Faible. |
+| **Part de voix** | **Part de voix** | Mise à jour de la méthodologie qui intègre la demande de recherche et la position dans le classement afin de fournir une mesure plus représentative de la visibilité de votre marque. |
 | **Sentiment** | **Sentiment** | Mise à jour afin d’analyser le sentiment pour chaque aspect de votre marque mentionné dans une réponse de l’IA, offrant ainsi une vue plus nuancée de la perception de la marque. |
 
-#### Demander les modifications d&#39;organisation {#prompt-organization-changes}
+#### Changement de l’organisation des prompts {#prompt-organization-changes}
 
-L’organisation de l’invite a également été mise à jour dans l’expérience améliorée.
+L’organisation des prompts a également été mise à jour dans l’expérience améliorée.
 
-| Essai | Amélioré | Remarques |
+| Version d’essai | Expérience améliorée | Notes |
 |---|---|---|
-| **Catégories** | **Catégories** | Les catégories continuent d&#39;organiser votre bibliothèque d&#39;invites. |
-| **Rubriques** | **Sous-catégories** | Les rubriques existantes créées par l’utilisateur deviennent des sous-catégories au sein de leur catégorie associée. |
+| **Catégories** | **Catégories** | Votre bibliothèque de prompts est toujours organisée selon des catégories. |
+| **Sujets** | **Sous-catégories** | Les sujets existants créés par les utilisateurs ou les utilisatrices deviennent des sous-catégories de leur catégorie. |
 
 >[!NOTE]
 >
->Certaines mesures de l’expérience améliorée utilisent des méthodologies mises à jour et des sources de données supplémentaires. Par conséquent, les valeurs peuvent être différentes de celles affichées au cours de l’expérience d’essai. Lorsque vous comparez les performances historiques, utilisez **Mentions** et **Citations** pour effectuer la comparaison la plus proche des mesures de l’essai et concentrez-vous sur les tendances globales plutôt que sur les comparaisons directes de mesures individuelles.
+>Certaines mesures de l’expérience améliorée utilisent des méthodologies mises à jour et des sources de données supplémentaires. Par conséquent, les valeurs peuvent être différentes de celles affichées dans la version d’essai. Lorsque vous comparez les performances historiques, utilisez **Mentions** et **Citations** pour effectuer la comparaison la plus proche des mesures de l’essai et concentrez-vous sur les tendances globales plutôt que sur les comparaisons directes de mesures individuelles.

@@ -1,6 +1,6 @@
 ---
-title: Récupérez vos clés API
-description: Comment récupérer vos clés API Edge Optimize de production et d’évaluation à partir de Adobe Brand Visibility.
+title: Récupérer vos clés API
+description: Comment récupérer les clés API Edge Optimize des environnements de production et d’évaluation depuis Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:12.505Z'
 TQID: 'https://experienceleague.adobe.com/X3vIzxrlaqJ5Mx3K8rOpX2QqgGyxT6p8qfdLzTWC1gQ'
@@ -20,18 +20,18 @@ topic_v2:
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
 source-wordcount: 332
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
 
-# Récupérez vos clés API
+# Récupérer vos clés API
 
-Avant de configurer votre réseau CDN, récupérez vos clés d’API Edge Optimize à partir de l’interface utilisateur de Adobe Brand Visibility. Vous avez besoin d’une clé API de **production** pour le trafic en direct. Vous pouvez également récupérer une clé API de **préproduction** pour tester d’abord le routage sur un nom d’hôte de préproduction.
+Avant de configurer votre CDN, récupérez les clés API Edge Optimize depuis l’interface d’utilisation d’Adobe Brand Visibility. Vous avez besoin d’une clé API de **production** pour le trafic en direct. Vous pouvez également récupérer une clé API de **préproduction** pour tester d’abord le routage sur un nom d’hôte de préproduction.
 
 ## Clé API de production
 
-1. Accédez à **Brands Management** et cliquez sur le libellé **CDN**.
+1. Accédez à **Gestion des marques** et cliquez sur le libellé **CDN**.
 
    ![Gestion des marques — Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -63,7 +63,7 @@ Pour valider le routage dans un environnement inférieur avant d’activer le ro
 
 **Étapes**
 
-1. Accédez à **Brands Management** et cliquez sur le libellé **CDN**.
+1. Accédez à **Gestion des marques** et cliquez sur le libellé **CDN**.
 2. Sous **Déployer les optimisations sur les agents d’IA**, sélectionnez **Ajouter un domaine de préproduction** (ou **Domaine de préproduction** si un domaine de préproduction est déjà configuré).
 3. Saisissez l’URL complète de l’environnement de test, y compris `https://` et sélectionnez **Définir le domaine**.
 4. Copiez la clé API de **préproduction** depuis la boîte de dialogue de confirmation.
