@@ -1,12 +1,12 @@
 ---
 user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
-user-guide-description: 'Dynamisez votre marque avec Adobe Brand Visibility. Suivez des mentions, découvrez des informations et imposez-vous dans la recherche optimisée par l’IA. Prenez le contrôle de votre visibilité : commencez à l’optimiser dès maintenant !'
+user-guide-description: 'Dynamisez votre marque avec Adobe Brand Visibility. Suivez des mentions, découvrez des informations et imposez-vous dans la recherche optimisée par l’IA. Prenez le contrôle de votre visibilité : commencez à l’optimiser dès maintenant !'
 color: red
-source-git-commit: dcc8af3b2faa3aa9ea7530ee7a9b2487fbcb7c40
+source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
 workflow-type: tm+mt
-source-wordcount: '223'
-ht-degree: 78%
+source-wordcount: '225'
+ht-degree: 100%
 
 ---
 
@@ -14,21 +14,22 @@ ht-degree: 78%
 # Adobe Brand Visibility {#using}
 
 + [Adobe Brand Visibility](/help/home.md)
-+ Adobe Brand Visibility Essentials{#essentials}
-  + [Nouveautés de Adobe Brand Visibility](/help/overview/whats-new.md)
-  + [Présentation de Adobe Brand Visibility](/help/overview/overview.md)
++ Adobe Brand Visibility Essentials{#essentials}
+  + [Nouveautés d’Adobe Brand Visibility](/help/overview/whats-new.md)
+  + [Vue d’ensemble d’Adobe Brand Visibility](/help/overview/overview.md)
   + [Démarrage rapide](/help/overview/quick-start.md)
   + [Bonnes pratiques](/help/tutorials/best-practices.md)
   + [Bonnes pratiques pour les catégories, rubriques, prompts et autres marques à suivre](/help/overview/best-practices-topics-prompts.md)
   + [Notes de mise à jour](/help/overview/release-notes.md)
 + Tableaux de bord{#dashboards}
   + [Vue d’ensemble des tableaux de bord](/help/dashboards/dashboards-overview.md)
-  + [Visibilité IA](/help/dashboards/ai-visibility.md)
+  + [Visibilité IA](/help/dashboards/ai-visibility.md)
   + [Gestion des prompts](/help/dashboards/prompt-management.md)
-  + Visibilité de la marque{#brand-visibility}
+  + Brand Visibility{#brand-visibility}
     + [Présentation de Brand Visibility](/help/dashboards/brand-visibility-overview.md)
-    + [Présence des marques (avec Semrush)](/help/dashboards/brand-presence-semrush.md)
-    + [Présence des marques (version d’essai)](/help/dashboards/brand-presence-trial.md)
+    + [Présence de la marque (avec Semrush)](/help/dashboards/brand-presence-semrush.md)
+    + [Présence de la marque (version d’essai)](/help/dashboards/brand-presence-trial.md)
+    + [Affirmations sur la marque](/help/dashboards/brand-claims.md)
   + [Trafic généré par l’IA agentique](/help/dashboards/agentic-traffic.md)
   + [Trafic de recommandation](/help/dashboards/referral-traffic.md)
   + [Inspecteur d’URL](/help/dashboards/url-inspector.md)
@@ -38,15 +39,15 @@ ht-degree: 78%
     + [Erreurs de trafic généré par l’IA agentique](/help/dashboards/opportunities/agentic-traffic-errors.md)
     + [Trafic bloqué par robots.txt](/help/dashboards/opportunities/traffic-blocked-by-robots.md)
     + [Restauration de la visibilité du contenu](/help/dashboards/opportunities/recover-content-visibility.md)
-    + [Ajouter des résumés compatibles avec LLM](/help/dashboards/opportunities/add-llm-friendly-summaries.md)
-    + [Ajouter des FAQ pertinentes](/help/dashboards/opportunities/add-relevant-faqs.md)
+    + [Ajout de résumés compatibles avec les LLM](/help/dashboards/opportunities/add-llm-friendly-summaries.md)
+    + [Ajouter des questions fréquentes pertinentes](/help/dashboards/opportunities/add-relevant-faqs.md)
     + [Ajouter des résumés de transcription multimédia](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
     + [Ajouter une table des matières](/help/dashboards/opportunities/add-table-of-contents.md)
     + [Simplifier les contenus complexes](/help/dashboards/opportunities/simplify-complex-content.md)
     + [Analyse Wikipédia](/help/dashboards/opportunities/wikipedia-analysis.md)
     + [Analyse des sentiments des utilisateurs et utilisatrices sur Youtube](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
     + [Analyse des sentiments des utilisateurs sur Reddit](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
-    + [Analyse des sentiments des utilisateurs cités](/help/dashboards/opportunities/cited-sentiment-analysis.md)
+    + [Analyse des sentiments des utilisateurs et utilisatrices citée](/help/dashboards/opportunities/cited-sentiment-analysis.md)
     + [Enrichissement du catalogue de produits](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [Enrichissement des pages de détails du produit](/help/dashboards/opportunities/enrich-product-detail-pages.md)
   + [Gestion des marques](/help/dashboards/brands-management.md)
@@ -64,7 +65,7 @@ ht-degree: 78%
 + Ressources supplémentaires{#resources}
   + Optimize at Edge{#optimize-at-edge}
     + [Vue d’ensemble d’Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md)
-    + [Récupérez vos clés API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md)
+    + [Récupérer vos clés API](/help/dashboards/optimize-at-edge/retrieve-api-keys.md)
     + [Réseau CDN géré par AEM Cloud Service (Fastly)](/help/dashboards/optimize-at-edge/aemcs-managed-cdn.md)
     + [Fastly (BYOCDN)](/help/dashboards/optimize-at-edge/fastly-byocdn.md)
     + [Akamai (BYOCDN)](/help/dashboards/optimize-at-edge/akamai-byocdn.md)
@@ -72,13 +73,13 @@ ht-degree: 78%
     + [CloudFront (BYOCDN)](/help/dashboards/optimize-at-edge/cloudfront-byocdn.md)
     + [Azure Front Door (BYOCDN)](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md)
     + [Serveur HTTP Apache](/help/dashboards/optimize-at-edge/apache-http-server.md)
-  + [Moteur De Mesure D&#39;Impact](/help/dashboards/opportunities/impact-measurement-engine.md)
+  + [Moteur de mesure d’impact](/help/dashboards/opportunities/impact-measurement-engine.md)
   + [Contrôle d’accès](/help/dashboards/access-control.md)
   + [Intégration d’Adobe Analytics](/help/dashboards/adobe-analytics-integration.md)
   + [Intégration de Google Analytics](/help/dashboards/google-analytics-integration.md)
-  + [Intégration de Customer Journey Analytics](/help/dashboards/customer-journey-analytics-integration.md)
+  + [Intégration de Customer Journey Analytics](/help/dashboards/customer-journey-analytics-integration.md)
   + [Suggestions Semrush](/help/dashboards/semrush-suggestions.md)
   + [Tentative de citation](/help/dashboards/citation-attempt.md)
   + [Personas synthétiques](/help/dashboards/synthetic-personas.md)
-+ {hide-from-toc}[Utilisation masquée v1](hidden-use-v1.md)
-+ {hide-from-toc}[Utilisation masquée v2](hidden-use-v2.md)
++ {hide-from-toc}[Utilisation masquée v1](hidden-use-v1.md)
++ {hide-from-toc}[Utilisation masquée v2](hidden-use-v2.md)
