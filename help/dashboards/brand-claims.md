@@ -15,7 +15,7 @@ Les revendications de marque vous aident à comprendre comment les systèmes d�
 
 Les réponses générées par l&#39;IA contiennent souvent des énoncés factuels, des comparaisons, des opinions et d&#39;autres assertions sur une marque. Les allégations de marque identifient et organisent ces énoncés afin que vous puissiez comprendre les perceptions que les systèmes d’IA créent au sujet de votre marque, identifier les allégations qui pourraient nécessiter une attention particulière et déterminer les mesures à prendre pour renforcer votre présence des marques.
 
-Les revendications de marque complètent la Présence des marques ****. Bien que Présence des marques vous aide à comprendre si et comment votre marque apparaît dans les réponses générées par l’IA, les revendications de marque vous aident à comprendre ce que les systèmes d’IA disent de votre marque.
+Les revendications de marque complètent la Présence des marques **&#x200B;**. Bien que Présence des marques vous aide à comprendre si et comment votre marque apparaît dans les réponses générées par l’IA, les revendications de marque vous aident à comprendre ce que les systèmes d’IA disent de votre marque.
 
 Utilisez les revendications de marque pour :
 
@@ -116,7 +116,7 @@ Lorsqu’une réclamation nécessite une action, sélectionnez **Créer cette st
 
 La stratégie qui en résulte est ajoutée au Workspace d’opportunités **, où vous pouvez organiser les actions recommandées en opportunités et gérer leur progression.**
 
-Workspace d’opportunités présentant une stratégie organisée en opportunités](/help/dashboards/assets/brand-claims-opportunity-workspace.png)![
+Workspace d’opportunités présentant une stratégie organisée en opportunités![&#128279;](/help/dashboards/assets/brand-claims-opportunity-workspace.png)
 
 Par exemple, une perception défavorable des prix d&#39;une marque pourrait donner lieu à des recommandations visant à renforcer le récit sur les prix sur le site Web de la marque et à s&#39;attaquer au contenu influent de tiers. Ces recommandations peuvent ensuite devenir des opportunités au sein d’une stratégie.
 
