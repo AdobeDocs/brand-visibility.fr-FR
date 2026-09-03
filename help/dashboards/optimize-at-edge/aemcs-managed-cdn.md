@@ -1,30 +1,18 @@
 ---
 title: Optimize at Edge - CDN géré d’AEM Cloud Service (Fastly)
-description: Découvrez comment configurer le réseau CDN géré par AEM Cloud Service (rapidement) pour une optimisation sur Edge dans Adobe Brand Visibility.
+description: Découvrez comment configurer le CDN géré d’AEM Cloud Service (Fastly) pour Optimize at Edge dans Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T16:49:32.275Z'
 TQID: 'https://experienceleague.adobe.com/2-IzfF1iTEzW-gpqPA-t3mffRuhMxaKi1Dp0A62IZ9U'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: c1579802-ddd4-4214-8a91-97b2066abe11id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 843
-ht-degree: 84%
+ht-degree: 100%
 
 ---
 
@@ -49,7 +37,7 @@ Pour accéder à cette fonctionnalité :
 
 Pour commencer à acheminer le trafic généré par l’IA agentique vers Edge Optimizer, procédez comme suit :
 
-1. Accédez à **Brands Management** et cliquez sur le libellé **CDN**.
+1. Accédez à **Gestion des marques** et cliquez sur le libellé **CDN**.
 
    ![Gestion des marques — Transfert des journaux CDN](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -81,9 +69,9 @@ Si une erreur s’affiche lors de l’activation ou de la désactivation du rout
 
 Utilisez la liste ci-dessous pour identifier l’erreur et suivre les instructions.
 
-1. **L’utilisateur n’a pas accès au produit Adobe Brand Visibility**
+1. **La personne n’a pas accès au produit Adobe Brand Visibility**.
 
-   **Cause :** le compte utilisateur ne dispose pas du contexte de produit Adobe Brand Visibility dans votre profil Adobe IMS. Cela est nécessaire pour que la clientèle payante configure le routage du réseau CDN.
+   **Cause :** le compte d’utilisateur ou d’utilisatrice ne dispose pas du contexte de produit Adobe Brand Visibility dans votre profil Adobe IMS. Cela est nécessaire pour que la clientèle payante configure le routage du réseau CDN.
 
    **Recommandation :** vérifiez que le profil de produit **Utilisateurs et utilisatrices Adobe LLM Optimizer** vous a été attribué dans Adobe Admin Console par l’administration de l’organisation.
 
@@ -101,7 +89,7 @@ Utilisez la liste ci-dessous pour identifier l’erreur et suivre les instructio
 
 4. **Erreur lors de l’exploration du site**
 
-   **Cause :** Adobe Brand Visibility n’a pas pu atteindre votre site lors de la configuration du routage. Cela peut se produire si le site est en panne ou inatteignable, ou encore si la demande a expiré.
+   **Cause :** Adobe Brand Visibility n’a pas pu atteindre votre site lors de la configuration du routage. Cela peut se produire si le site est en panne ou inatteignable, ou encore si la demande a expiré.
 
    **Recommandation :** vérifiez que votre site est accessible au public et renvoyez une réponse valide, puis réessayez.
 
@@ -109,13 +97,13 @@ Utilisez la liste ci-dessous pour identifier l’erreur et suivre les instructio
 
    **Cause :** le site a renvoyé un statut HTTP inattendu (et non 2xx ou 301) lors de l’analyse au moment de la configuration.
 
-   **Recommandation :** vérifiez que votre site renvoie une réponse réussie (2xx) pour l’URL de base enregistrée dans Adobe Brand Visibility, puis réessayez.
+   **Recommandation :** vérifiez que votre site renvoie une réponse réussie (2xx) pour l’URL de base enregistrée dans Adobe Brand Visibility, puis réessayez.
 
 6. **Échec de l’authentification avec le service IMS en amont**
 
    **Cause :** la session a peut-être expiré ou un problème est survenu lors de l’authentification auprès d’Adobe IMS pendant la demande de routage.
 
-   **Recommandation :** déconnectez-vous de Adobe Brand Visibility, reconnectez-vous, puis réessayez d’activer le routage.
+   **Recommandation :** déconnectez-vous d’Adobe Brand Visibility, reconnectez-vous, puis réessayez d’activer le routage.
 
 Si le problème persiste, contactez l’équipe Adobe en charge des comptes ou `abv-at-edge@adobe.com`.
 
@@ -157,9 +145,9 @@ Une fois la configuration du routage terminée, vous pouvez éventuellement vér
    | `x-edgeoptimize-request-id` | Présent : contient un ID de requête unique | Absent |
    | `x-edgeoptimize-fo` | Présent uniquement en cas de basculement (valeur : `1`) | Absent |
 
-4. **Vérifier le statut du routage dans Adobe Brand Visibility**
+4. **Vérifier le statut du routage dans Adobe Brand Visibility**
 
-   Vous pouvez également confirmer le routage dans l’interface utilisateur de Adobe Brand Visibility. Accédez à **Brands Management** et cliquez sur le libellé **CDN**. Lorsque le routage est actif, la section **Déployer des optimisations vers les agents IA** indique **Terminé**.
+   Vous pouvez également confirmer le routage dans l’interface d’utilisation d’Adobe Brand Visibility. Accédez à **Gestion des marques** et cliquez sur le libellé **CDN**. Lorsque le routage est actif, la section **Déployer des optimisations vers les agents IA** indique **Terminé**.
 
    ![Déployer des optimisations vers les agents IA - Terminé](/help/assets/optimize-at-edge/cs-fastly-disable-button.png)
 
