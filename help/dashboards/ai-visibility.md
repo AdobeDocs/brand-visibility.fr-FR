@@ -1,9 +1,14 @@
 ---
 title: Visibilité IA
 description: Dans Adobe Brand Visibility (anciennement LLM Optimizer), apprenez à utiliser le tableau de bord Visibilité IA pour analyser la visibilité de votre marque dans les différents environnements de recherche et de découverte optimisées par l’IA, grâce à Semrush Enterprise AIO.
-source-git-commit: 193065aab85f970c9627476b2b9be92db06dba8d
-workflow-type: ht
-source-wordcount: '2476'
+autotag-review: '2026-09-04T18:56:45.224Z'
+TQID: 'https://experienceleague.adobe.com/hkyfOtcPOAd4O3JZ5skQoaPPgx-HRVqUWFi9ihiI0t4'
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
+workflow-type: tm+mt
+source-wordcount: 2476
 ht-degree: 100%
 
 ---
@@ -11,11 +16,11 @@ ht-degree: 100%
 
 # Visibilité IA {#ai-visibility}
 
-Visibilité IA vous aide à comprendre comment les marques apparaissent dans les environnements de recherche et de découverte optimisées par l’IA.Comme de plus en plus de personnes utilisent les assistants IA et les résultats générés par l’IA pour effectuer des recherches, comparer et décider, la façon dont votre marque apparaît dans ces réponses est devenue un canal à part entière, mesurable et différent des classements du référencement naturel.Visibilité IA vous offre une vision claire de ce canal.
+Visibilité IA vous aide à comprendre comment les marques apparaissent dans les environnements de recherche et de découverte optimisées par l’IA. Comme de plus en plus de personnes utilisent les assistants IA et les résultats générés par l’IA pour effectuer des recherches, comparer et décider, la façon dont votre marque apparaît dans ces réponses est devenue un canal à part entière, mesurable et différent des classements du référencement naturel. Visibilité IA vous offre une vision claire de ce canal.
 
-Optimisée par Semrush Enterprise AIO, Visibilité IA utilise un jeu de données d’IA de Semrush, notamment une base de données de plus de 289 millions de prompts, pour effectuer une analyse immédiate de la manière dont les marques sont représentées dans les réponses générées par l’IA.Vous pouvez ainsi évaluer la visibilité, identifier des prompts et des sujets pertinents, et comparer les performances entre les marques sans avoir à configurer au préalable une stratégie de prompts personnalisée.Il n’y a rien à configurer ; vous obtenez une ligne de base au moment d’ouvrir la section et vous pouvez ensuite inclure les sujets et les prompts les plus pertinents dans le jeu de prompts que vous surveillez.
+Optimisée par Semrush Enterprise AIO, Visibilité IA utilise un jeu de données d’IA de Semrush, notamment une base de données de plus de 289 millions de prompts, pour effectuer une analyse immédiate de la manière dont les marques sont représentées dans les réponses générées par l’IA. Vous pouvez ainsi évaluer la visibilité, identifier des prompts et des sujets pertinents, et comparer les performances entre les marques sans avoir à configurer au préalable une stratégie de prompts personnalisée. Il n’y a rien à configurer ; vous obtenez une ligne de base au moment d’ouvrir la section et vous pouvez ensuite inclure les sujets et les prompts les plus pertinents dans le jeu de prompts que vous surveillez.
 
-Visibilité IA prend actuellement en charge l’analyse sur ChatGPT, Google AI Overviews, le mode IA Google et Gemini.Vous pouvez filtrer par moteur d’IA et marché pour vous concentrer sur les segments qui vous intéressent. Dans Vue d’ensemble de la visibilité, vous pouvez également définir la période de reporting pour examiner l’évolution de la visibilité.
+Visibilité IA prend actuellement en charge l’analyse sur ChatGPT, Google AI Overviews, le mode IA Google et Gemini. Vous pouvez filtrer par moteur d’IA et marché pour vous concentrer sur les segments qui vous intéressent. Dans Vue d’ensemble de la visibilité, vous pouvez également définir la période de reporting pour examiner l’évolution de la visibilité.
 
 ## En un coup d’œil {#at-a-glance}
 
@@ -47,7 +52,7 @@ Dans Visibilité IA, les catégories sont composées de trois sections :
 
 Présentation de la visibilité fournit une vue d’ensemble de la visibilité des marques dans les expériences de recherche optimisée par l’IA.
 
-Utilisez Présentation de la visibilité pour comparer la visibilité globale dans les réponses de l’IA, les mentions, l’audience mensuelle et les pages citées, ainsi que leur évolution, pour votre marque et celles de vos concurrents.Les prompts utilisés dans Présentation de la visibilité proviennent de la base de données de prompts de Semrush. Vous obtenez ainsi une analyse immédiate de la visibilité sans avoir à créer ou exécuter un jeu de prompts personnalisé.
+Utilisez Présentation de la visibilité pour comparer la visibilité globale dans les réponses de l’IA, les mentions, l’audience mensuelle et les pages citées, ainsi que leur évolution, pour votre marque et celles de vos concurrents. Les prompts utilisés dans Présentation de la visibilité proviennent de la base de données de prompts de Semrush. Vous obtenez ainsi une analyse immédiate de la visibilité sans avoir à créer ou exécuter un jeu de prompts personnalisé.
 
 ![Présentation de la visibilité avec les mesures clés, les mentions par modèle et les mentions par marché](/help/dashboards/assets/ai-visibility-overview-full.png)
 
@@ -58,28 +63,28 @@ Utilisez la fonction Présentation de la visibilité pour répondre aux question
 * Comment évolue la visibilité ?
 * Pour quels sujets les concurrents sont-ils mentionnés ou cités alors que ma marque ne l’est pas ?
 
-Au-delà des chiffres clés, Présentation de la visibilité vous permet d’explorer les sujets, les prompts, les marques et les sources qui déterminent votre score.Ainsi, vous pouvez établir une ligne de base et identifier les priorités.
+Au-delà des chiffres clés, Présentation de la visibilité vous permet d’explorer les sujets, les prompts, les marques et les sources qui déterminent votre score. Ainsi, vous pouvez établir une ligne de base et identifier les priorités.
 
 ### Organisation de la vue {#visibility-overview-filters}
 
 La barre de filtres située en haut de la page permet d’organiser la vue :
 
-* **Domaine** : marque ou site web que vous souhaitez analyser.Votre marque principale constitue la marque par défaut. Vous pouvez basculer vers n’importe quel domaine, y compris celui d’un concurrent.
-* **Marché** : pays ou région à analyser.Choisissez un marché spécifique ou une vue mondiale.
+* **Domaine** : marque ou site web que vous souhaitez analyser. Votre marque principale constitue la marque par défaut. Vous pouvez basculer vers n’importe quel domaine, y compris celui d’un concurrent.
+* **Marché** : pays ou région à analyser. Choisissez un marché spécifique ou une vue mondiale.
 * **Plateforme** : affichez un seul moteur d’IA ou tous les moteurs combinés.
-* **Période de reporting** : période utilisée pour calculer les mesures et les tendances.La plage disponible s’adapte aux données disponibles pour le marché sélectionné.
+* **Période de reporting** : période utilisée pour calculer les mesures et les tendances. La plage disponible s’adapte aux données disponibles pour le marché sélectionné.
 
 ![Barre de filtres de Présentation de la visibilité](/help/dashboards/assets/ai-visibility-filters.png)
 
 ### Mesures clés {#visibility-overview-key-metrics}
 
-Les quatre cartes situées en haut résument les performances pour le domaine, le marché et la période sélectionnés.Chaque carte comprend une petite courbe de tendance montrant l’évolution.
+Les quatre cartes situées en haut résument les performances pour le domaine, le marché et la période sélectionnés. Chaque carte comprend une petite courbe de tendance montrant l’évolution.
 
 | Mesure | Signification |
 |---|---|
 | **Visibilité IA** | La présence de la marque dans les réponses générées par l’IA, mesurée par la fréquence à laquelle elle est mentionnée par rapport au nombre médian de mentions pour les concurrents. Affiché en pourcentage. |
 | **Mentions** | Nombre total de fois où votre marque a été mentionnée dans les moteurs d’IA inclus dans la vue. |
-| **Audience mensuelle** | Estimation de l’audience mensuelle associée à votre marque dans des environnements d’IA.Indicateur directionnel pour le marché et la période sélectionnés. |
+| **Audience mensuelle** | Estimation de l’audience mensuelle associée à votre marque dans des environnements d’IA. Indicateur directionnel pour le marché et la période sélectionnés. |
 | **Pages citées** | Nombre de pages de votre site qui ont été citées dans les réponses générées par l’IA. |
 
 ![Mesures clés de Présentation de la visibilité](/help/dashboards/assets/ai-visibility-key-metrics.png)
@@ -97,12 +102,12 @@ Lorsque vous filtrez pour afficher un seul moteur ou un seul marché, la répart
 
 ### Exploration des détails {#visibility-overview-explore-detail}
 
-Plusieurs onglets apparaissent en bas de la page, chacun présentant un tableau dans lequel vous pouvez faire des recherches et trier les entrées.Ces tableaux aident à répondre à la question suivante : « Qu’est-ce qui me donne de la visibilité et quelles sont mes opportunités ? »
+Plusieurs onglets apparaissent en bas de la page, chacun présentant un tableau dans lequel vous pouvez faire des recherches et trier les entrées. Ces tableaux aident à répondre à la question suivante : « Qu’est-ce qui me donne de la visibilité et quelles sont mes opportunités ? »
 
 | Onglet | Contenu |
 |---|---|
-| **Prompts et sujets les plus pertinents** | Sujets pour lesquels votre marque est déjà mentionnée, avec la possibilité d’afficher les prompts associés à chaque sujet.Filtrez selon un seuil minimal de visibilité dans les réponses de l’IA pour vous concentrer sur les sujets pour lesquels votre marque est la plus (ou la moins) visible. |
-| **Sujets représentant des opportunités** | Sujets pour lesquels vos concurrents sont mentionnés, mais pas votre marque : les retards à rattraper en priorité.Ajoutez des concurrents pour affiner la comparaison. |
+| **Prompts et sujets les plus pertinents** | Sujets pour lesquels votre marque est déjà mentionnée, avec la possibilité d’afficher les prompts associés à chaque sujet. Filtrez selon un seuil minimal de visibilité dans les réponses de l’IA pour vous concentrer sur les sujets pour lesquels votre marque est la plus (ou la moins) visible. |
+| **Sujets représentant des opportunités** | Sujets pour lesquels vos concurrents sont mentionnés, mais pas votre marque : les retards à rattraper en priorité. Ajoutez des concurrents pour affiner la comparaison. |
 | **Principales marques** | Marques les plus associées à votre domaine dans les réponses de l’IA et fréquence à laquelle chacune est mentionnée. |
 | **Pages citées** | Pages de votre site citées dans les réponses de l’IA et nombre de réponses citant chacune d’elles. |
 | **Sources citées** | Domaines tiers auxquels les moteurs d’IA font référence dans les réponses, avec vos mentions, les pages citées, les prompts et le trafic organique. |
@@ -123,7 +128,7 @@ Les onglets **Prompts et sujets** et **Sujets présentant des opportunités** vo
 
 La recherche de prompts vous permet de découvrir les prompts, les questions et les sujets qui influencent la visibilité dans les réponses de l’IA.
 
-Utilisez la recherche de prompts pour analyser les recherches effectuées avec l’IA, identifier les prompts pertinents pour votre entreprise et comprendre quelles marques et quels domaines apparaissent actuellement dans ces conversations avec l’IA.Au lieu de partir de votre propre domaine, vous commencez à partir d’un sujet : saisissez-le, et la recherche de prompts trouve les sujets associés, les questions posées et les marques et sources qui apparaissent déjà dans les réponses de l’IA.
+Utilisez la recherche de prompts pour analyser les recherches effectuées avec l’IA, identifier les prompts pertinents pour votre entreprise et comprendre quelles marques et quels domaines apparaissent actuellement dans ces conversations avec l’IA. Au lieu de partir de votre propre domaine, vous commencez à partir d’un sujet : saisissez-le, et la recherche de prompts trouve les sujets associés, les questions posées et les marques et sources qui apparaissent déjà dans les réponses de l’IA.
 
 ![État vide de la recherche de prompts avec des filtres de sujet, de marché et de modèle](/help/dashboards/assets/ai-visibility-prompt-research-empty-state.png)
 
@@ -136,7 +141,7 @@ Utilisez la recherche de prompts pour répondre aux questions suivantes :
 
 ### Prise en main : saisir un sujet {#prompt-research-getting-started}
 
-La recherche de prompts est centrée sur le sujet, de sorte que la page reste vide jusqu’à ce que vous lui disiez quoi analyser.Saisissez un thème dans le champ **Sujet** de la barre de filtrage, par exemple une catégorie de produits, un service ou un thème de question, puis appuyez sur Entrée.Les résultats se chargent pour ce sujet et le sujet le plus récent est mémorisé : il apparaîtra la prochaine fois que vous ouvrirez la section.
+La recherche de prompts est centrée sur le sujet, de sorte que la page reste vide jusqu’à ce que vous lui disiez quoi analyser. Saisissez un thème dans le champ **Sujet** de la barre de filtrage, par exemple une catégorie de produits, un service ou un thème de question, puis appuyez sur Entrée. Les résultats se chargent pour ce sujet et le sujet le plus récent est mémorisé : il apparaîtra la prochaine fois que vous ouvrirez la section.
 
 ![Champ Sujet de la recherche de prompts](/help/dashboards/assets/ai-visibility-prompt-research-topic.png)
 
@@ -144,7 +149,7 @@ La recherche de prompts est centrée sur le sujet, de sorte que la page reste vi
 
 Deux filtres permettent d’affiner les résultats :
 
-* **Marché** : pays ou région à analyser.La recherche de prompts s’applique toujours à un seul marché ; choisissez celui qui correspond à votre public.
+* **Marché** : pays ou région à analyser. La recherche de prompts s’applique toujours à un seul marché ; choisissez celui qui correspond à votre public.
 * **Plateforme** : affichez un moteur d’IA spécifique ou tous les moteurs combinés.
 
 Il n’y a pas de filtre de période ou de domaine ici : la recherche de prompts porte sur un sujet particulier dans un marché, et non sur un site spécifique au fil du temps.
@@ -167,11 +172,11 @@ Sous les cartes, la section **Intention des sujets associés** montre comment le
 
 ### Exploration des résultats {#prompt-research-explore-results}
 
-Les résultats sont organisés en trois onglets.Chaque onglet correspond à un tableau dans lequel vous pouvez effectuer des recherches et trier les entrées, et que vous pouvez exporter au format CSV.
+Les résultats sont organisés en trois onglets. Chaque onglet correspond à un tableau dans lequel vous pouvez effectuer des recherches et trier les entrées, et que vous pouvez exporter au format CSV.
 
 | Onglet | Contenu |
 |---|---|
-| **Sujets associés** | Chaque sujet associé à votre requête, avec le **volume** de recherches, le nombre de **prompts** et une évaluation de la **pertinence**.Développez un sujet pour afficher les différents prompts, le moteur d’IA, un extrait de la réponse de l’IA, les marques mentionnées et les sources citées. |
+| **Sujets associés** | Chaque sujet associé à votre requête, avec le **volume** de recherches, le nombre de **prompts** et une évaluation de la **pertinence**. Développez un sujet pour afficher les différents prompts, le moteur d’IA, un extrait de la réponse de l’IA, les marques mentionnées et les sources citées. |
 | **Marques** | Marques mentionnées dans les réponses de l’IA sur ce sujet, avec le nombre de **mentions** pour chaque marque, le nombre de **domaines source** qui les citent et un exemple de prompt. |
 | **Domaines sources** | Les domaines tiers cités dans les réponses de l’IA, avec leurs **mentions**, le nombre d’**URL source** citées, le **trafic organique** estimé et un exemple de prompt. |
 
@@ -190,7 +195,7 @@ Dans l’onglet **Sujets associés**, vous pouvez effectuer les opérations suiv
 
 Comparaison sur le marché vous aide à comparer la visibilité des différentes marques dans les réponses de l’IA.
 
-Utilisez Comparaison sur le marché pour découvrir les performances de votre marque par rapport à d’autres, identifier les sujets pour lesquels vos concurrents ont une meilleure visibilité et repérer les prompts ou sujets pour lesquels vous avez du retard à rattraper.Il place votre marque à côté de celles que vous choisissez, puis montre exactement où ces marques obtiennent des mentions et des citations que votre marque n’obtient pas.
+Utilisez Comparaison sur le marché pour découvrir les performances de votre marque par rapport à d’autres, identifier les sujets pour lesquels vos concurrents ont une meilleure visibilité et repérer les prompts ou sujets pour lesquels vous avez du retard à rattraper. Il place votre marque à côté de celles que vous choisissez, puis montre exactement où ces marques obtiennent des mentions et des citations que votre marque n’obtient pas.
 
 ![Comparaison sur le marché](/help/dashboards/assets/ai-visibility-market-comparison.png)
 
@@ -207,13 +212,13 @@ Comparaison sur le marché part de votre marque et d’un ensemble de marques av
 
 * Votre marque est définie automatiquement à partir du filtre **Domaine**.
 * Jusqu’à quatre autres marques sont ajoutées automatiquement ; les résultats s’affichent sans configuration manuelle.
-* Vous pouvez changer la sélection à tout moment : ajouter ou supprimer des marques sous forme de cadres, avec jusqu’à cinq marques au total (dont la vôtre).Votre propre marque reste toujours dans la comparaison.
+* Vous pouvez changer la sélection à tout moment : ajouter ou supprimer des marques sous forme de cadres, avec jusqu’à cinq marques au total (dont la vôtre). Votre propre marque reste toujours dans la comparaison.
 
 ### Organisation de la vue {#market-comparison-filters}
 
 Deux filtres supplémentaires permettent d’affiner la comparaison :
 
-* **Marché** : pays ou région à analyser.Comparaison sur le marché ne s’applique qu’à un seul marché. Choisissez donc celui qui correspond à votre audience.
+* **Marché** : pays ou région à analyser. Comparaison sur le marché ne s’applique qu’à un seul marché. Choisissez donc celui qui correspond à votre audience.
 * **Plateforme** : comparez avec un moteur d’IA spécifique ou affichez tous les moteurs combinés.
 
 Il n’existe aucun filtre de date. Comparaison sur le marché affiche toujours les données disponibles les plus récentes.
@@ -223,11 +228,11 @@ Il n’existe aucun filtre de date. Comparaison sur le marché affiche toujours 
 Deux vues placent les marques côte à côte :
 
 * **Tableau Comparaison sur le marché** : instantané avec une ligne par marque, montrant la **visibilité dans les réponses de l’IA**, les **mentions** et l’**audience** de chaque marque pour la date de reporting la plus récente.
-* **Graphique de comparaison historique** : l’évolution des mesures au fil du temps, avec une courbe par marque afin que vous puissiez voir lesquelles gagnent ou perdent du terrain.Basculez entre **Mentions**, **Visibilité** et **Audience**.
+* **Graphique de comparaison historique** : l’évolution des mesures au fil du temps, avec une courbe par marque afin que vous puissiez voir lesquelles gagnent ou perdent du terrain. Basculez entre **Mentions**, **Visibilité** et **Audience**.
 
 ### Identification des retards {#market-comparison-gaps}
 
-Sous la comparaison, l’analyse des retards indique exactement où les autres marques apparaissent dans les réponses de l’IA et où votre marque apparaît ou non.Vous pouvez afficher les retards par **sujets** ou par **domaines source**, et les filtrer par type de retard :
+Sous la comparaison, l’analyse des retards indique exactement où les autres marques apparaissent dans les réponses de l’IA et où votre marque apparaît ou non. Vous pouvez afficher les retards par **sujets** ou par **domaines source**, et les filtrer par type de retard :
 
 | Type d’écart | Contenu |
 |---|---|
@@ -236,7 +241,7 @@ Sous la comparaison, l’analyse des retards indique exactement où les autres m
 | **Partagé** | Votre marque et les autres marques apparaissent. |
 | **Unique** | Seule votre marque apparaît. |
 
-La section **Sujets** répertorie chaque sujet avec le **volume** de recherches, la **visibilité** et les **mentions** de votre marque, la **difficulté** du sujet, les **mentions totales de la concurrence** et une répartition des **mentions par marque** indiquant le nombre de fois où chaque marque est mentionnée pour ce sujet (votre marque s’affiche en surbrillance).Développez un sujet pour afficher ses différents prompts, le moteur d’IA, le nombre de marques mentionnées et les sources citées.
+La section **Sujets** répertorie chaque sujet avec le **volume** de recherches, la **visibilité** et les **mentions** de votre marque, la **difficulté** du sujet, les **mentions totales de la concurrence** et une répartition des **mentions par marque** indiquant le nombre de fois où chaque marque est mentionnée pour ce sujet (votre marque s’affiche en surbrillance). Développez un sujet pour afficher ses différents prompts, le moteur d’IA, le nombre de marques mentionnées et les sources citées.
 
 La section **Domaines source** répertorie les sites tiers cités dans les réponses de l’IA, avec le nombre de **pages** citées, les **réponses** qui les ont citées, **vos mentions** quand ce site a été cité, et le **trafic organique** estimé du site.
 
