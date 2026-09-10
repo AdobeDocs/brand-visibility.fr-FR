@@ -2,9 +2,9 @@
 title: Présentation de Brand Visibility
 description: Découvrez comment Brand Visibility mesure la visibilité de votre organisation dans les résultats de l’IA en fonction de la stratégie de prompts que vous avez configurée.
 source-git-commit: 996d3f49558b5955667946722be051805039634f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '771'
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
@@ -93,4 +93,4 @@ L’organisation des prompts a également été mise à jour dans l’expérienc
 
 >[!NOTE]
 >
->Certaines mesures de l’expérience améliorée utilisent des méthodologies mises à jour et des sources de données supplémentaires. Par conséquent, les valeurs peuvent être différentes de celles affichées dans la version d’essai. Lorsque vous comparez les performances historiques, utilisez **Mentions** et **Citations** pour effectuer la comparaison la plus proche des mesures de l’essai et concentrez-vous sur les tendances globales plutôt que sur les comparaisons directes de mesures individuelles.
+>Certaines mesures de l’expérience améliorée utilisent des méthodologies mises à jour et des sources de données supplémentaires. Par conséquent, les valeurs peuvent être différentes de celles affichées dans la version d’essai. Lorsque vous comparez les performances historiques, utilisez **Mentions** et **Citations** qui sont les plus proches des mesures de la version d’essai, et concentrez-vous sur les tendances globales plutôt que sur une comparaison directe entre les mesures.
