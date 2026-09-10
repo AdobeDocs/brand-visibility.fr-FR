@@ -21,9 +21,9 @@ topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1738
-ht-degree: 99%
+ht-degree: 100%
 
 ---
 
@@ -92,7 +92,7 @@ Pour la configuration manuelle, vous devez lier manuellement le worker à votre 
 
 >[!NOTE]
 >
->La configuration guidée est disponible en tant que fonctionnalité d’accès anticipé pour les comptes éligibles. Pour obtenir de l’aide sur l’intégration, contactez votre équipe de compte Adobe ou envoyez un e-mail à [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>La configuration guidée est disponible en tant que fonctionnalité d’accès anticipé pour les comptes éligibles. Pour obtenir de l’aide pour l’intégration, contactez votre équipe Adobe en charge des comptes ou envoyez un e-mail à [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Option 2 : configuration manuelle
 
@@ -189,7 +189,7 @@ Vous pouvez personnaliser le comportement du worker en modifiant les constantes 
 
 ### Liste de robots agentiques
 
-Modifiez le tableau `AGENTIC_BOTS` pour ajouter ou supprimer des agents utilisateur :
+Modifiez le tableau `AGENTIC_BOTS` pour ajouter ou supprimer des agents utilisateurs :
 
 ```javascript
 const AGENTIC_BOTS = [
@@ -271,7 +271,7 @@ const FAILOVER_ON_5XX = false;
 
 Une fois la configuration terminée, vérifiez que le trafic des robots est acheminé vers Edge Optimize et que le trafic humain n’est pas affecté.
 
-**1. Tester le trafic de robots (doit être optimisé)**
+**1.Tester le trafic de robots (doit être optimisé)**
 
 Simulez une requête de robot d’IA à l’aide d’une chaîne utilisateur-agent :
 
@@ -287,7 +287,7 @@ Une réponse réussie inclut l’en-tête `x-edgeoptimize-request-id`, confirman
 < x-edgeoptimize-request-id: 50fce12d-0519-4fc6-af78-d928785c1b85
 ```
 
-**2. Tester le trafic humain (ne devrait PAS être affecté)**
+**2.Tester le trafic humain (ne devrait PAS être affecté)**
 
 Simulez une requête régulière de navigateur humain :
 
@@ -298,7 +298,7 @@ curl -svo /dev/null https://www.example.com/page.html \
 
 La réponse ne doit **pas** contenir l’en-tête `x-edgeoptimize-request-id`. Le contenu de la page et le temps de réponse doivent rester identiques à avant l’activation de l’option Optimize at Edge.
 
-**3. Comment différencier les deux scénarios**
+**3.Comment différencier les deux scénarios**
 
 | En-tête | Trafic de robots (optimisé) | Trafic humain (non affecté) |
 |---|---|---|

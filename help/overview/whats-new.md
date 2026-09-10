@@ -14,7 +14,7 @@ role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
 source-git-commit: 996d3f49558b5955667946722be051805039634f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 459
 ht-degree: 100%
 
@@ -49,7 +49,7 @@ L’indicateur de popularité est désormais remplacé par le volume du sujet. A
 
 ### Existe-t-il de nouvelles mesures dans Adobe Brand Visibility ?
 
-Oui. Adobe Brand Visibility effectue désormais le suivi de la mesure Visibilité de la source, qui reflète la fréquence d’utilisation de votre site web en tant que source dans les réponses de l’IA.
+Oui.Adobe Brand Visibility effectue désormais le suivi de la mesure Visibilité de la source, qui reflète la fréquence d’utilisation de votre site web en tant que source dans les réponses de l’IA.
 
 ### Mon numéro de part de voix est-il différent ?
 
@@ -63,7 +63,7 @@ No. Your existing Brand Mentions metric is now called Mentions, and your existin
 
 ### Mes opportunités existantes sont-elles modifiées ?
 
-Non. Tous les éléments actuellement disponibles dans LLM Optimizer continue à fonctionner exactement de la même manière dans Adobe Brand Visibility : mêmes opportunités, mêmes processus d’identification et de déploiement.
+Non.Tous les éléments actuellement disponibles dans LLM Optimizer continue à fonctionner exactement de la même manière dans Adobe Brand Visibility : mêmes opportunités, mêmes processus d’identification et de déploiement.
 
 ### Combien de temps prennent les mesures d’optimisation ?
 

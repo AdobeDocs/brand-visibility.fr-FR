@@ -25,9 +25,9 @@ topic_v2:
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 3288
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
@@ -42,7 +42,7 @@ Optimize at Edge est une fonctionnalité de déploiement basée sur le réseau E
 
 Optimize at Edge est une alternative plus rapide et plus épurée aux correctifs traditionnels qui nécessitent des efforts d’ingénierie complexes. Comme mentionné, une fois une configuration unique terminée, aucune modification de plateforme ni aucun long cycle de développement ne sont nécessaires pour appliquer les modifications. Vous pouvez publier des améliorations en quelques minutes sans nécessiter l’engagement de l’équipe de développement. Il s’agit d’une méthode sans code permettant d’optimiser votre site web pour les agents d’IA.
 
-Optimize at Edge est conçu pour les utilisateurs et les utilisatrices des équipes marketing, SEO, de contenu et de stratégie numérique. Cette fonctionnalité permet aux utilisateurs et aux utilisatrices d’effectuer l’ensemble du parcours dans Adobe Brand Visibility : identifier des opportunités, comprendre des suggestions et déployer facilement des correctifs. Avec Optimiser at Edge, les utilisateurs et utilisatrices peuvent prévisualiser les modifications, les déployer rapidement à l’extrémité du réseau CDN et vérifier que les optimisations sont actives. Vous pouvez suivre les performances dans l’écosystème Adobe Brand Visibility.
+Optimize at Edge est conçu pour les utilisateurs et les utilisatrices des équipes marketing, SEO, de contenu et de stratégie numérique. Cette fonctionnalité permet aux utilisateurs et aux utilisatrices d’effectuer l’ensemble du parcours dans Adobe Brand Visibility : identifier des opportunités, comprendre des suggestions et déployer facilement des correctifs. Avec Optimize at Edge, les utilisateurs et utilisatrices peuvent prévisualiser les modifications, les déployer rapidement à l’extrémité du CDN et vérifier que les optimisations sont actives.Vous pouvez suivre les performances dans l’écosystème Adobe Brand Visibility.
 
 ### Principaux avantages
 
@@ -243,16 +243,16 @@ Si vous cliquez sur **Déployer les optimisations** avant d’avoir terminé la 
 
 Q : Que se passe-t-il lorsque le contenu est mis à jour à la source ?
 
-Nous diffusons la version optimisée de votre page à partir du cache tant que la page source sous-jacente n’a pas changé. Cependant, lorsque la source change pour la **restauration de la visibilité du contenu**, notre système s’actualise automatiquement afin que les agents IA reçoivent toujours le contenu le plus récent. En effet, nous utilisons les paramètres de durée de vie (TTL) du cache réduits (par ordre de minutes) afin que toute mise à jour de contenu sur votre site déclenche une nouvelle optimisation dans cette fenêtre. Pour les opportunités de contenu comme **Ajouter des résumés LLM**, Adobe Brand Visibility surveille les modifications apportées à la page source. Si une modification est détectée, nous suspendons l’optimisation et la signalons pour révision humaine afin d’éviter toute dérive du contenu entre la page visible par l’agent et la page visible par les personnes. Pour détecter les mises à jour, Adobe Brand Visibility s’appuie sur l’en-tête de réponse HTTP `Last-Modified` de la page source. Chaque fois qu’une optimisation est diffusée pour une page, cet en-tête est vérifié pour déterminer si le contenu source a changé depuis le déploiement de la suggestion. Si l’en-tête `Last-Modified` est absent, l’optimisation est ignorée, car aucun signal fiable ne détecte que la page a été mise à jour.
+Nous diffusons la version optimisée de votre page à partir du cache tant que la page source sous-jacente n’a pas changé. Cependant, lorsque la source change pour la **restauration de la visibilité du contenu**, notre système s’actualise automatiquement afin que les agents IA reçoivent toujours le contenu le plus récent. En effet, nous utilisons les paramètres de durée de vie (TTL) du cache réduits (par ordre de minutes) afin que toute mise à jour de contenu sur votre site déclenche une nouvelle optimisation dans cette fenêtre. Pour les opportunités de contenu comme **Ajouter des résumés LLM**, Adobe Brand Visibility surveille les modifications apportées à la page source. Si une modification est détectée, nous suspendons l’optimisation et la signalons pour révision humaine afin d’éviter toute dérive du contenu entre la page visible par l’agent et la page visible par les personnes.Pour détecter les mises à jour, Adobe Brand Visibility s’appuie sur l’en-tête de réponse HTTP `Last-Modified` de la page source.À chaque optimisation d’une page, cet en-tête est vérifié afin de déterminer si le contenu source a changé depuis le déploiement de la suggestion.Si l’en-tête `Last-Modified` est absent, l’optimisation est ignorée, car il n’existe aucun signal fiable permettant de détecter que la page a été mise à jour.
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
-Q : Dois-je purger mon cache de réseau CDN pour permettre les optimisations ?
+Q : Dois-je vider le cache mon CDN pour permettre les optimisations ?
 
-En général, non. La purge n’est nécessaire que si une politique de cache au niveau de votre réseau CDN force la diffusion de contenu obsolète, en contournant le service Optimize at Edge. Dans ce cas, une fois la suggestion déployée, purgez le cache du réseau CDN uniquement pour le trafic LLM.
+En général, non.La purge n’est nécessaire que si une politique de cache au niveau de votre CDN force la diffusion de contenu obsolète, contournant ainsi le service Optimize at Edge.Dans ce cas, une fois la suggestion déployée, videz le cache du CDN uniquement pour le trafic LLM.
 
 Q : La fonctionnalité Optimize at Edge est-elle réservée aux sites qui utilisent Adobe Edge Delivery Service (EDS) ?
 
-Non. Le service Optimize at Edge est indépendant du réseau CDN et fonctionne avec n’importe quelle architecture front-end, et pas seulement avec celles déployées sur la pile Adobe EDS.
+Non.Le service Optimize at Edge est indépendant du réseau CDN et fonctionne avec n’importe quelle architecture front-end, et pas seulement avec celles déployées sur la pile Adobe EDS.
 
 Q : En quoi le pré-rendu d’Optimize at Edge diffère-t-il du rendu côté serveur (SSR) traditionnel ?
 
@@ -260,11 +260,11 @@ Les deux résolvent différents problèmes et peuvent fonctionner ensemble. Le r
 
 Q. La fonctionnalité Restaurer la visibilité du contenu (c’est-à-dire le pré-rendu) est-elle considérée comme du cloaking ? Il semble qu’une version différente de la page soit diffusée aux agents d’IA.
 
-Non. Le pré-rendu permet aux agents d’IA de voir le même contenu que celui déjà visible par les personnes et les robots d’optimisation du moteur de recherche. De nombreux sites chargent du contenu significatif avec JavaScript, que les agents d’IA classiques n’exécutent pas, de sorte qu’ils peuvent ignorer de grandes parties de la page. Le pré-rendu produit un instantané statique qui capture le texte complet afin que les agents reçoivent les mêmes informations que les humains et les moteurs de recherche. Il **restaure** la parité de contenu pour les LLM ; il n’ajoute ni ne modifie le contenu factuel.
+Non.Le pré-rendu permet aux agents d’IA de voir le même contenu que celui déjà visible par les personnes et les robots d’optimisation du moteur de recherche. De nombreux sites chargent du contenu significatif avec JavaScript, que les agents d’IA classiques n’exécutent pas, de sorte qu’ils peuvent ignorer de grandes parties de la page. Le pré-rendu produit un instantané statique qui capture le texte complet afin que les agents reçoivent les mêmes informations que les humains et les moteurs de recherche. Il **restaure** la parité de contenu pour les LLM ; il n’ajoute ni ne modifie le contenu factuel.
 
 Q. Qu’en est-il des autres possibilités de contenu, telles que l’ajout de résumés compatibles avec LLM, où une nouvelle copie apparaît sur la page diffusée aux agents ? Est-ce du cloaking ?
 
-Non. Optimize at Edge n’introduit pas d’informations auxquelles les personnes et les robots d’exploration SEO ne peuvent pas accéder. Le service réorganise ou résume le contenu déjà existant sur la page afin que les agents d’IA puissent l’interpréter plus facilement. Lorsqu’une personne suit un lien à partir d’une réponse de l’IA vers votre site, elle peut toujours trouver les mêmes informations sous-jacentes sur la page active.
+Non.Optimize at Edge n’introduit pas d’informations auxquelles les personnes et les robots d’exploration SEO ne peuvent pas accéder. Le service réorganise ou résume le contenu déjà existant sur la page afin que les agents d’IA puissent l’interpréter plus facilement. Lorsqu’une personne suit un lien à partir d’une réponse de l’IA vers votre site, elle peut toujours trouver les mêmes informations sous-jacentes sur la page active.
 
 Q. Que se passe-t-il si je déploie des optimisations pour certaines URL de mon domaine, mais pas toutes ?
 
