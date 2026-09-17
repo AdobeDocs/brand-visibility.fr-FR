@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e4fa1a338a7c076e0e56015c545f6fb6a90c5e87
+source-git-commit: a5643f8ee0ae883183c3c2f0a4f5259f59c77eeb
 workflow-type: tm+mt
 source-wordcount: '717'
 ht-degree: 95%
@@ -281,6 +281,8 @@ CARDS
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
 
+ 
+
 >[!NOTE]
 >
->Pour des tutoriels vidéo courts et pratiques sur Recherche optimisée par l&#39;IA et l’acquisition de visibilités des marques en matière d’IA, consultez [Adobe Brand Visibility University](https://experienceleague.adobe.com/fr/docs/brand-visibility-learn/tutorials/overview).
+>Pour des tutoriels vidéo courts et pratiques sur Recherche optimisée par l&#39;IA et l’acquisition de visibilités des marques en matière d’IA, consultez [Adobe Brand Visibility University](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/overview).
