@@ -283,4 +283,4 @@ CARDS
 
 ## Plus de ressources
 
-Pour des tutoriels vidéo courts et pratiques sur Recherche optimisée par l&#39;IA et l’acquisition de visibilités des marques en matière d’IA, consultez [Adobe Brand Visibility University](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/overview).
+Pour des tutoriels vidéo courts et pratiques sur Recherche optimisée par l&#39;IA et l’acquisition de visibilités des marques en matière d’IA, consultez [Adobe Brand Visibility University](https://experienceleague.adobe.com/fr/docs/brand-visibility-learn/tutorials/overview).
