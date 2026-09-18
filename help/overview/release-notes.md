@@ -5,24 +5,32 @@ autotag-review: '2026-09-04T18:57:21.759Z'
 TQID: 'https://experienceleague.adobe.com/Is6-9GeRsgT-OURiwEVBQw7dktz0DpBGgs4OIrWbUKc'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: c898dfb2-0885-42fb-b2af-b2d756752646
+    internal-label: Best practices
   - id: ce425a62-d677-4226-bccd-fea5dcf04388
+    internal-label: Prompt management
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 topic_v2:
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
+    internal-label: Measurement
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
+    internal-label: Accessibility
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
+    internal-label: Taxonomy
 source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
 workflow-type: tm+mt
-source-wordcount: 2044
+source-wordcount: '2044'
 ht-degree: 100%
-
 ---
-
 
 # Notes de mise à jour
 
@@ -165,7 +173,7 @@ Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonct
 * **Mise à jour de la terminologie de l&#39;interface d’utilisation : « Région » devient « Marché »** : terminologie mise à jour dans l’ensemble de l’interface d’utilisation.
 * **Vérifications automatiques de la configuration CDN** : vérification du blocage de l’accès aux pages, avec des recommandations guidées. Consultez [Vue d’ensemble du transfert de journaux avec BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md).
 * **Filtrage plus intelligent du type d’appareil pour le trafic de recommandation LLM** : les filtres s&#39;ajustent désormais dynamiquement en fonction des données disponibles. Consultez [Trafic de recommandation](/help/dashboards/referral-traffic.md).
-* **Info-bulles d’aide contextuelle pour[Trafic de recommandation](/help/dashboards/referral-traffic.md)** : info-bulles d’aide intégrées ajoutées pour des explications rapides.
+* **Info-bulles d’aide contextuelle pour[ Trafic de recommandation](/help/dashboards/referral-traffic.md)** : info-bulles d’aide intégrées ajoutées pour des explications rapides.
 * **Nouvelle expérience d’analyse Wikipédia (optimisation hors site)** : une interface d’utilisation dédiée pour améliorer la présence sur Wikipédia, avec des onglets Détails de l’article, Comparaison du marché et Suggestions. Consultez [Analyse Wikipédia](/help/dashboards/opportunities/wikipedia-analysis.md).
 * **Contrôle d’accès de base (clientes et clients payants uniquement)** : contrôle d’accès utilisant les profils d’utilisateur et d’utilisatrice IMS, disponible pour les clientes et clients payants sur demande. Consultez [Contrôle d’accès](/help/dashboards/access-control.md).
 

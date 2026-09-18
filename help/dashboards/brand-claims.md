@@ -1,131 +1,129 @@
 ---
 title: Affirmations sur la marque
-description: Découvrez comment les revendications de marque dans Adobe Brand Visibility révèlent ce que les systèmes d’IA disent de votre marque, afin que vous puissiez identifier les perceptions, hiérarchiser les revendications et agir.
+description: Découvrez comment les affirmations sur la marque dans Adobe Brand Visibility révèlent ce que les systèmes d’IA disent de votre marque, afin que vous puissiez identifier les perceptions, hiérarchiser les affirmations et agir.
 source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
 workflow-type: tm+mt
 source-wordcount: '1234'
-ht-degree: 1%
-
+ht-degree: 100%
 ---
-
 
 # Affirmations sur la marque {#brand-claims}
 
-Les revendications de marque vous aident à comprendre comment les systèmes d’IA décrivent votre marque, vos produits et vos services dans les réponses générées par l’IA.
+Les affirmations sur la marque vous aident à comprendre comment les systèmes d’IA décrivent votre marque, vos produits et vos services dans les réponses générées par l’IA.
 
-Les réponses générées par l&#39;IA contiennent souvent des énoncés factuels, des comparaisons, des opinions et d&#39;autres assertions sur une marque. Les allégations de marque identifient et organisent ces énoncés afin que vous puissiez comprendre les perceptions que les systèmes d’IA créent au sujet de votre marque, identifier les allégations qui pourraient nécessiter une attention particulière et déterminer les mesures à prendre pour renforcer votre présence des marques.
+Les réponses générées par l’IA contiennent souvent des énoncés factuels, des comparaisons, des opinions et d’autres assertions sur une marque. Les affirmations sur la marque identifient et organisent ces énoncés afin que vous puissiez comprendre les perceptions que les systèmes d’IA créent au sujet de votre marque, identifier les affirmations qui pourraient nécessiter une attention particulière et déterminer les mesures à prendre pour renforcer la présence de votre marque.
 
-Les revendications de marque complètent la Présence des marques **&#x200B;**. Bien que Présence des marques vous aide à comprendre si et comment votre marque apparaît dans les réponses générées par l’IA, les revendications de marque vous aident à comprendre ce que les systèmes d’IA disent de votre marque.
+Les affirmations sur la marque complètent la **présence de la marque**. Alors que la présence de la marque vous aide à comprendre si et comment votre marque apparaît dans les réponses générées par l’IA, les affirmations sur la marque vous aident à comprendre ce que les systèmes d’IA disent de votre marque.
 
-Utilisez les revendications de marque pour :
+Utilisez les affirmations sur la marque pour :
 
-* Comprenez les revendications que les systèmes d’IA associent à votre marque.
+* Comprendre les affirmations que les systèmes d’IA associent à votre marque.
 * Identifier les perceptions favorables, défavorables et neutres.
-* Hiérarchisez les revendications qui peuvent nécessiter une attention particulière.
-* Comprendre les sources qui façonnent la manière dont votre marque est représentée.
-* Examiner les mesures recommandées pour régler les revendications importantes.
-* Connectez les revendications aux stratégies d’optimisation et aux opportunités hors site pertinentes.
+* Hiérarchiser les affirmations qui peuvent nécessiter une attention.
+* Comprendre les sources qui modélisent la représentation de votre marque.
+* Vérifier les mesures recommandées pour traiter les affirmations importantes.
+* Lier des affirmations aux stratégies d’optimisation et aux opportunités hors site pertinentes.
 
 >[!NOTE]
 >
->Les revendications de marque capturent **ce que les systèmes d’IA disent de votre marque**. Une déclaration surfacique ne signifie pas que la déclaration a été vérifiée indépendamment comme un fait. Examinez les réponses et les sources associées lors de l’évaluation d’une réclamation et de la détermination de la mesure appropriée.
+>Les affirmations sur la marque capturent **ce que les systèmes d’IA disent de votre marque**. Une affirmation présentée ne signifie pas que l’affirmation a été vérifiée indépendamment comme étant un fait. Consultez les réponses et les sources associées lors de l’évaluation d’une affirmation et de la détermination de la mesure appropriée.
 
-## Fonctionnement des revendications de marque {#how-it-works}
+## Fonctionnement des affirmations sur la marque {#how-it-works}
 
-Les revendications de marque analysent les réponses générées par l’IA collectées via vos **invites de Présence des marques** et extraient les assertions individuelles faites sur votre marque.
+Les affirmations sur la marque analysent les réponses générées par l’IA collectées via vos **prompts de Présence de la marque** et extraient les assertions individuelles faites sur votre marque.
 
-Les réclamations sont donc basées sur ce que les systèmes d’IA disent en réponse aux invites que vous suivez. Une réponse peut également introduire des informations au-delà de l&#39;objet littéral de l&#39;invite. Par exemple, une invite sur un produit peut entraîner une réponse de l’IA qui discute de son prix, de sa durabilité, de sa garantie ou d’autres attributs. Les revendications de marque peuvent identifier ces instructions supplémentaires lorsqu’elles apparaissent dans la réponse.
+Les affirmations sont donc basées sur ce que les systèmes d’IA disent en réponse aux prompts que vous suivez. Une réponse peut également contenir des informations en plus de l’objet littéral du prompt. Par exemple, un prompt sur un produit peut entraîner une réponse de l’IA qui traite de son prix, de sa durabilité, de sa garantie ou d’autres attributs. Les affirmations sur la marque peuvent identifier ces énoncés supplémentaires lorsqu’ils apparaissent dans la réponse.
 
-Les allégations de marque ne découvrent pas d’allégations sur des sujets qui n’apparaissent jamais dans les réponses analysées. Le maintien d’une couverture rapide et pertinente dans la Présence des marques est donc important pour comprendre l’éventail de perceptions que les systèmes d’IA associent à votre marque.
+Les affirmations sur la marque ne découvrent pas d’affirmations sur des sujets qui n’apparaissent jamais dans les réponses analysées. Il est donc important de maintenir une couverture de prompt pertinente dans Présence de la marque pour comprendre l’éventail de perceptions que les systèmes d’IA associent à votre marque.
 
-Les revendications peuvent être analysées à l&#39;aide de signaux tels que :
+Les affirmations peuvent être analysées à l’aide de signaux tels que les suivants :
 
-| Signal | Ce que cela vous aide à comprendre |
+| Signal | Ce qu’il vous aide à comprendre |
 |---|---|
-| Sentiment | Si la réclamation est favorable, défavorable ou neutre envers votre marque. |
-| Catégorie | Domaine de votre marque ou de votre entreprise associé à la réclamation. |
-| Importance de la marque | Le lien direct entre la réclamation et votre marque. |
-| Type de réclamation | Type d’assertion faite sur votre marque. |
-| Récurrence | Fréquence à laquelle une allégation ou une perception apparaît dans les réponses de l’IA. |
-| Sources | Les sources citées par les systèmes d’IA au moment de faire une allégation. |
+| Sentiment | Si l’affirmation est favorable, défavorable ou neutre vis-à-vis de votre marque. |
+| Catégorie | Domaine de votre marque ou de votre entreprise associé à l’affirmation. |
+| Pertinence de la marque | Lien direct entre l’affirmation et votre marque. |
+| Type d’affirmation | Type d’assertion faite sur votre marque. |
+| Récurrence | Fréquence à laquelle une affirmation ou une perception apparaît dans les réponses de l’IA. |
+| Sources | Sources citées par les systèmes d’IA au moment de l’affirmation. |
 
-Ces signaux permettent de distinguer les déclarations isolées des perceptions récurrentes qui peuvent mériter une plus grande attention.
+Ces signaux permettent de distinguer les énoncés isolés des perceptions récurrentes qui peuvent mériter une plus grande attention.
 
-## Présentation des revendications de marque {#overview}
+## Vue d’ensemble des affirmations sur la marque {#overview}
 
-L’onglet **Aperçu** fournit un aperçu de la manière dont les systèmes d’IA représentent la marque sélectionnée.
+L’onglet **Vue d’ensemble** fournit une vue récapitulative de la manière dont les systèmes d’IA représentent la marque sélectionnée.
 
-![Onglet Aperçu des revendications de marque affichant le nombre total de revendications identifiées, les étapes suivantes recommandées, les principales revendications, la répartition du sentiment et les sources principales](/help/dashboards/assets/brand-claims-overview.png)
+![Onglet Vue d’ensemble des affirmations sur la marque affichant le nombre total d’affirmations identifiées, les étapes suivantes recommandées, les principales affirmations, la répartition des sentiments et les sources principales](/help/dashboards/assets/brand-claims-overview.png)
 
-En haut de la page, vous pouvez voir le nombre total de réclamations identifiées dans les données les plus récentes et la part de ces informations provenant de votre propre site. **Étapes suivantes recommandées** met en évidence les allégations et les actions qui méritent votre attention.
+En haut de la page, vous pouvez voir le nombre total d’affirmations identifiées dans les données les plus récentes et la part de ces informations provenant de votre propre site. **Étapes suivantes recommandées** met en évidence les affirmations et les actions qui méritent votre attention.
 
-Vous pouvez effectuer les actions suivantes :
+Vous pouvez :
 
-* **Examinez la recommandation** pour une revendication prioritaire afin de comprendre son importance et les actions que vous pouvez entreprendre.
-* **Afficher les réclamations** associées aux opportunités hors site pour étudier comment des sources externes peuvent façonner la représentation de votre marque.
+* **Consultez la recommandation** pour une affirmation prioritaire afin de comprendre son importance et les actions que vous pouvez entreprendre.
+* **Affichez les affirmations** associées aux opportunités hors site pour étudier comment des sources externes peuvent modéliser la représentation de votre marque.
 
-**Principales revendications** affiche les revendications prioritaires pour vous aider à vous concentrer sur les perceptions importantes de votre marque. Chaque revendication peut inclure des informations contextuelles telles que sa catégorie et son sentiment. Sélectionnez **Détails** pour examiner une réclamation individuelle.
+**Principales affirmations** affiche les affirmations prioritaires pour vous aider à vous concentrer sur les perceptions importantes vis-à-vis de votre marque. Chaque affirmation peut inclure des informations contextuelles telles que sa catégorie et son sentiment. Sélectionnez **Détails** pour examiner une affirmation individuelle.
 
-**distribution par Sentiment** montre comment les revendications sur votre marque sont distribuées sur des sentiments favorables, neutres et défavorables. Cela vous permet de comprendre rapidement la perception globale reflétée dans les allégations identifiées à partir de vos réponses d’IA.
+**Répartition des sentiments** montre comment les affirmations sur votre marque sont réparties entre les sentiments favorables, neutres et défavorables. Cela vous permet de comprendre rapidement la perception globale reflétée dans les affirmations identifiées à partir de vos réponses de l’IA.
 
-**Sources de Principal** identifie les sources qui façonnent les perceptions générées par l&#39;IA de votre marque. Utilisez ces informations pour comprendre si les systèmes d’IA fondent les revendications sur votre propre contenu ou s’appuient sur des sources externes.
+**Sources principales** identifie les sources qui modélisent les perceptions générées par l&#39;IA de votre marque. Utilisez ces informations pour comprendre si les systèmes d’IA fondent les affirmations sur votre propre contenu ou s’appuient sur des sources externes.
 
-## Explorer les revendications de marque {#explore}
+## Explorer les affirmations sur la marque {#explore}
 
-Sélectionnez l’onglet **Revendications de marque** pour explorer l’ensemble complet des revendications identifiées pour votre marque.
+Sélectionnez l’onglet **Affirmations sur la marque** pour explorer l’ensemble complet d’affirmations identifiées pour votre marque.
 
-Le tableau **Toutes les revendications** affiche les groupes de revendications correspondant aux filtres actuellement sélectionnés. Les affirmations similaires sont regroupées pour vous aider à analyser les perceptions récurrentes sans examiner chaque affirmation individuelle. Le système de revendications sous-jacent fait la distinction entre les grappes d&#39;assertions strictes et les perceptions plus larges des spécialistes du marketing afin de rendre les thèmes répétés plus faciles à comprendre.
+Le tableau **Toutes les affirmations** affiche les groupes d’affirmations correspondant aux filtres actuellement sélectionnés. Les affirmations similaires sont regroupées pour vous aider à analyser les perceptions récurrentes sans examiner chaque assertion individuelle. Le système d’affirmations sous-jacent fait la distinction entre les groupes d’assertions stricts et les perceptions plus larges des spécialistes du marketing afin de rendre les thèmes répétés plus faciles à comprendre.
 
-![Onglet Revendications de marque avec le tableau Toutes les revendications regroupant les revendications similaires en groupes, avec les colonnes revendication, preuve, principales sources et actions](/help/dashboards/assets/brand-claims-all-claims.png)
+![Onglet Affirmations sur la marque avec le tableau Toutes les affirmations regroupant les affirmations similaires en groupes, avec les colonnes d’affirmation, de preuve, de principales sources et d’actions](/help/dashboards/assets/brand-claims-all-claims.png)
 
-Pour chaque réclamation, vous pouvez vérifier les éléments suivants :
+Pour chaque affirmation, vous pouvez vérifier les informations suivantes :
 
 | Champ | Description |
 |---|---|
-| Réclamation | Énoncé ou perception identifié(e) au sujet de votre marque, ainsi que les classifications applicables telles que la catégorie et le sentiment. |
-| Preuve | Indique la fréquence d’affichage de la réclamation et, le cas échéant, si des citations y sont associées. |
-| Meilleures sources | Identifie une source associée à la réclamation. |
-| Actions | Sélectionnez **Détails** pour examiner plus en détail la réclamation. |
+| Affirmation | Énoncé ou perception identifié(e) au sujet de votre marque, ainsi que les classifications applicables telles que la catégorie et le sentiment. |
+| Preuve | Indique la fréquence d’affichage de l’affirmation et, le cas échéant, si des citations y sont associées. |
+| Meilleures sources | Identifie une source associée à l’affirmation. |
+| Actions | Sélectionnez **Détails** pour examiner plus en détail l’affirmation. |
 
-Vous pouvez également filtrer la liste des revendications à l’aide des filtres en haut.
+Vous pouvez également filtrer la liste des affirmations à l’aide des filtres en haut.
 
-## Afficher une réclamation {#view-a-claim}
+## Afficher une affirmation {#view-a-claim}
 
-Sélectionnez une réclamation pour l’examiner plus en détail.
+Sélectionnez une affirmation pour l’examiner plus en détail.
 
-![Vue détaillée de la demande individuelle avec les onglets Présentation, Recommandations et Réponses](/help/dashboards/assets/brand-claims-claim-detail.png)
+![Vue détaillée de l’affirmation individuelle avec les onglets Vue d’ensemble, Recommandations et Réponses](/help/dashboards/assets/brand-claims-claim-detail.png)
 
-L’onglet **Aperçu** résume la situation associée à la revendication et fournit une instruction de positionnement qui décrit la direction souhaitée pour y remédier.
+L’onglet **Vue d’ensemble** résume la situation associée à l’affirmation et fournit un énoncé de positionnement qui décrit la direction souhaitée pour y remédier.
 
-Vous pouvez également consulter le **Les sources qui façonnent cette réponse** pour comprendre quelles sources externes ou détenues contribuent à la perception générée par l’IA.
+Vous pouvez également consulter les **Sources qui modélisent cette réponse** pour comprendre quelles sources externes ou détenues contribuent à la perception générée par l’IA.
 
-L’onglet **Recommendations** fournit des actions recommandées pour résoudre la réclamation. Les recommandations peuvent inclure à la fois :
+L’onglet **Recommandations** fournit des actions recommandées pour traiter l’affirmation. Les recommandations peuvent inclure à la fois :
 
 * Les **actions détenues** sont des actions que vous pouvez effectuer par le biais du contenu ou des expériences contrôlés par votre organisation, comme clarifier les messages ou renforcer le contenu de votre propre site.
 * Les **actions gagnées** sont des actions associées à des sources externes qui peuvent influencer la manière dont les systèmes d’IA représentent votre marque.
 
-Les recommandations sont générées à partir des perceptions identifiées et peuvent inclure des actions telles que le recadrage du contenu détenu, la lutte contre un récit existant, la correction d&#39;une source, l&#39;amplification d&#39;une perception favorable ou la surveillance de la revendication.
+Les recommandations sont générées à partir des perceptions identifiées et peuvent inclure des actions telles que le recadrage du contenu détenu, le démenti d’un récit existant, la correction d’une source, l’amplification d&#39;une perception favorable ou la surveillance de l’affirmation.
 
-L’onglet **Réponses** vous permet de consulter les réponses générées par l’IA associées à la réclamation. Cela permet de comprendre où est apparue la demande et le contexte dans lequel le système d’IA l’a formulée.
+L’onglet **Réponses** vous permet de consulter les réponses générées par l’IA associées à l’affirmation. Cela permet de comprendre où est apparue l’affirmation et le contexte dans lequel le système d’IA l’a formulée.
 
-## Création d’une stratégie pour traiter une réclamation {#create-strategy}
+## Créer une stratégie pour traiter une affirmation {#create-strategy}
 
-Lorsqu’une réclamation nécessite une action, sélectionnez **Créer cette stratégie** parmi ses recommandations.
+Lorsqu’une affirmation nécessite une action, sélectionnez **Créer cette stratégie** parmi ses recommandations.
 
-![Onglet Recommandations d’une réclamation affichant les actions détenues et gagnées et le bouton Créer cette stratégie](/help/dashboards/assets/brand-claims-create-strategy.png)
+![Onglet Recommandations d’une affirmation affichant les actions détenues et gagnées et le bouton Créer cette stratégie](/help/dashboards/assets/brand-claims-create-strategy.png)
 
-La stratégie qui en résulte est ajoutée au Workspace d’opportunités **, où vous pouvez organiser les actions recommandées en opportunités et gérer leur progression.**
+La stratégie qui en résulte est ajoutée à l’**espace de travail des opportunités**, où vous pouvez organiser les actions recommandées en opportunités et gérer leur progression.
 
-Workspace d’opportunités présentant une stratégie organisée en opportunités![&#128279;](/help/dashboards/assets/brand-claims-opportunity-workspace.png)
+![Espace de travail des opportunités présentant une stratégie organisée en opportunités](/help/dashboards/assets/brand-claims-opportunity-workspace.png)
 
-Par exemple, une perception défavorable des prix d&#39;une marque pourrait donner lieu à des recommandations visant à renforcer le récit sur les prix sur le site Web de la marque et à s&#39;attaquer au contenu influent de tiers. Ces recommandations peuvent ensuite devenir des opportunités au sein d’une stratégie.
+Par exemple, une perception défavorable des prix d’une marque pourrait donner lieu à des recommandations visant à renforcer le récit sur les prix sur le site web de la marque et à s&#39;attaquer au contenu influent de tiers. Ces recommandations peuvent ensuite devenir des opportunités au sein d’une stratégie.
 
 ## Explorer les opportunités hors site {#offsite-opportunities}
 
-Les perceptions générées par l’IA peuvent être influencées par du contenu situé en dehors des propriétés de votre entreprise. Les revendications de marque identifient les sources citées associées aux revendications et peuvent connecter ces sources aux opportunités hors site pertinentes. L’analyse sous-jacente prend en charge des sources telles que les pages citées, YouTube, Reddit et Wikipedia lorsque des opportunités correspondantes sont disponibles.
+Les perceptions générées par l’IA peuvent être influencées par du contenu situé en dehors des propriétés de votre entreprise. Les affirmations sur la marque identifient les sources citées associées aux affirmations et peuvent relier ces sources aux opportunités hors site pertinentes. L’analyse sous-jacente prend en charge des sources telles que les pages citées, YouTube, Reddit et Wikipedia lorsque des opportunités correspondantes sont disponibles.
 
-À partir des revendications de marque, vous pouvez explorer ces opportunités pour mieux comprendre comment le contenu externe peut façonner les réponses générées par l’IA sur votre marque.
+À partir des affirmations sur la marque, vous pouvez examiner ces opportunités pour mieux comprendre comment le contenu externe peut modéliser les réponses générées par l’IA sur votre marque.
 
-![Liste des revendications de marque filtrée par le paramètre prédéfini Avec des opportunités , présentant une revendication influencée par les vidéos YouTube citées](/help/dashboards/assets/brand-claims-offsite-opportunities.png)
+![Liste des affirmations sur la marque filtrée par le paramètre prédéfini Avec des opportunités, présentant une affirmation influencée par les vidéos YouTube citées](/help/dashboards/assets/brand-claims-offsite-opportunities.png)
 
-Par exemple, une allégation influencée par un contenu YouTube de grande portée peut conduire à une **analyse de Sentiment YouTube**, où vous pouvez examiner les suggestions hiérarchisées, les preuves à l’appui et les actions recommandées pour répondre à la perception.
+Par exemple, une affirmation influencée par du contenu YouTube de grande portée peut conduire à une **analyse des sentiments des utilisateurs et utilisatrices YouTube**, où vous pouvez consulter les suggestions hiérarchisées, les preuves à l’appui et les actions recommandées pour traiter la perception.
