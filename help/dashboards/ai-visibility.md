@@ -715,8 +715,8 @@
 <target xml:lang="en-XX"><ph id="1" ctype="x-STRONG_EMPHASIS">**</ph>Suivi<ph id="2" ctype="x-STRONG_EMPHASIS">**</ph> : ajoute un sujet (avec tous ses prompts) ou un seul prompt à la surveillance active dans LLM Optimizer, et intègre ainsi un retard concurrentiel à votre stratégie de prompts continue.</target>
 </trans-unit>
 <trans-unit id="tu178" xml:space="preserve">
-<source xml:lang="en-US">For additional information about the underlying AI visibility methodology and data sources, see the <ph id="1" ctype="x-LINK">[</ph>Semrush Enterprise AIO product overview<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</source>
-<target xml:lang="en-XX">Pour plus d’informations sur la méthodologie de visibilité dans les réponses de l’IA et les sources de données utilisées, consultez la <ph id="1" ctype="x-LINK">[</ph>présentation du produit Semrush Enterprise AIO<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</target>
+<source xml:lang="en-US">For additional information about the underlying AI visibility methodology and data sources, see the <ph id="1" ctype="x-LINK">&lbrack;</ph>Semrush Enterprise AIO product overview<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</source>
+<target xml:lang="en-XX">Pour plus d’informations sur la méthodologie de visibilité dans les réponses de l’IA et les sources de données utilisées, consultez la <ph id="1" ctype="x-LINK">&lbrack;</ph>présentation du produit Semrush Enterprise AIO<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</target>
 </trans-unit>
 </body>
 </file>
