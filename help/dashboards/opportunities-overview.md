@@ -73,7 +73,7 @@ Vous trouverez ci-dessous un tableau des opportunités actuellement prises en ch
 ## Espace de travail des opportunités
 
 Une fois que vous avez décidé d’agir sur une opportunité,
-Workspace d’opportunités](/help/dashboards/opportunities/opportunity-workspace.md) permet de planifier, d’exécuter et de suivre l’initiative d’optimisation qui en résulte. [Il regroupe les opportunités associées afin que vous puissiez attribuer la responsabilité, surveiller la progression et mesurer les résultats avec le moteur de mesure d’impact.
+Workspace d’opportunités[&#128279;](/help/dashboards/opportunities/opportunity-workspace.md) permet de planifier, d’exécuter et de suivre l’initiative d’optimisation qui en résulte. Il regroupe les opportunités associées afin que vous puissiez attribuer la responsabilité, surveiller la progression et mesurer les résultats avec le moteur de mesure d’impact.
 
 ## Optimisation automatique {#auto-optimization}
 
