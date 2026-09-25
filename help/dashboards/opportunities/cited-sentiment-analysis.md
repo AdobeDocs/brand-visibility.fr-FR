@@ -1,33 +1,37 @@
 ---
-title: Analyse des sentiments des utilisateurs et utilisatrices citée
+title: Analyse de la visibilité et de la réputation des sources web citées
 description: Découvrez comment Adobe Brand Visibility analyse les URL les plus citées pour générer des recommandations qui améliorent la perception et la visibilité de votre marque dans les résultats de recherche optimisée par l’IA.
 feature: Opportunities
 autotag-review: '2026-07-15T17:45:11.828Z'
 TQID: 'https://experienceleague.adobe.com/B-gDBklZ7XjMCQx-HaYx8H8yr9eZbXBvuRTAUfqJ-QU'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+    internal-label: Brand intelligence
 subfeature_v2:
   - id: cd42f7fa-7c4e-41cf-ba86-6e0de16ed456
+    internal-label: Market intelligence
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1032
-ht-degree: 100%
-
+    internal-label: Insights
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1041'
+ht-degree: 83%
 ---
 
-
-# Analyse des sentiments des utilisateurs et utilisatrices citée
+# Analyse de la visibilité et de la réputation des sources web citées
 
 Lorsque les systèmes d’IA répondent à des questions sur votre marque, ils s’appuient sur un ensemble d’URL qui sont le plus citées : il s’agit de pages web tierces fréquemment référencées dans les réponses générées par l’IA. La manière dont votre marque est présentée sur ces pages détermine directement la manière dont les systèmes d’IA la représentent pour les utilisateurs et les utilisatrices.
 
-L’opportunité d’analyse des sentiments des utilisateurs et utilisatrices pour les éléments cités analyse les URL les plus mentionnées détectées dans les prompts de votre ensemble de prompts du tableau de bord de présence de la marque. Elle évalue les mentions de marque, le sentiment, la part de voix et les rubriques récurrentes sur ces pages. Ensuite, elle présente les recommandations prioritaires pour améliorer la manière dont votre marque est perçue dans le contenu sur lequel les systèmes d’IA s’appuient le plus.
+L’opportunité d’analyse de la visibilité et de la réputation des sources web citées analyse les URL les plus citées détectées pour les invites dans votre ensemble d’invites de tableau de bord de Présence des marques. Elle évalue les mentions de marque, le sentiment, la part de voix et les rubriques récurrentes sur ces pages. Ensuite, elle présente les recommandations prioritaires pour améliorer la manière dont votre marque est perçue dans le contenu sur lequel les systèmes d’IA s’appuient le plus.
 
 Elle présente quatre mesures clés :
 
@@ -36,14 +40,11 @@ Elle présente quatre mesures clés :
 - **Mentions de marque (pages)** : fréquence à laquelle votre marque est mentionnée sur les pages analysées.
 - **Sentiment général (pages)** : sentiment global envers votre marque sur les pages web analysées.
 
->[!NOTE]
->L’analyse des sentiments pour les éléments cités est actuellement en version bêta. Les fonctionnalités et la disponibilité peuvent évoluer avec le développement.
-
-![Tableau de bord d’analyse des sentiments pour les éléments cités](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
+![Tableau de bord d’analyse de la visibilité et de la réputation des sources web citées](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
 
 ## Fonctionnement
 
-Adobe Brand Visibility identifie les URL les plus citées apparaissant dans les réponses générées par l’IA pour les prompts de l’ensemble de prompts de votre tableau de bord de présence de la marque.Il analyse ces pages en fonction des mentions de marque, du sentiment, de la part de voix et des citations de l’IA. Il compare la performance de votre marque par rapport à celle de vos concurrents sur le marché, identifie les rubriques récurrentes et génère des recommandations pour combler les lacunes de perception sur les pages qui comptent le plus pour les systèmes d’IA.
+Adobe Brand Visibility identifie les URL les plus citées apparaissant dans les réponses générées par l’IA pour les prompts de l’ensemble de prompts de votre tableau de bord de présence de la marque. Il analyse ces pages en fonction des mentions de marque, du sentiment, de la part de voix et des citations de l’IA. Il compare la performance de votre marque par rapport à d’autres marques sur le marché, identifie les sujets récurrents et génère des recommandations pour combler les lacunes de perception sur les pages qui comptent le plus pour les systèmes d’IA.
 
 Si aucune URL citée n’est détectée pour les prompts de votre ensemble de prompts, cette opportunité n’apparaîtra pas dans votre tableau de bord.
 
@@ -73,14 +74,14 @@ L’onglet **Performances** fournit une analyse détaillée des performances de 
 
 ### Paysage du marché
 
-Compare les performances de votre marque par rapport aux marques associées et aux concurrents en fonction des mentions dans les pages citées.
+Comparaison avec d&#39;autres marques sur le marché sur la base de la fréquence de co-mention.
 
 ![Panorama du marché](/help/dashboards/opportunities/assets/cited-sentiment-landscape.png)
 
 Vous y trouverez ce qui suit :
 
-- **Mentions de la marque dans les pages** : votre part de voix par rapport aux marques associées et aux concurrents.
-- **Suivi du marché** : graphique filtrable où vous pouvez sélectionner jusqu’à cinq marques concurrentes pour comparer leurs parts de voix dans les pages analysées.
+- **Mentions de marque en pages** — Votre part de voix par rapport aux marques associées et aux autres marques sur le marché.
+- **Suivi du marché** — Graphique filtrable dans lequel vous pouvez sélectionner jusqu’à cinq autres marques pour comparer la part de voix entre les pages analysées.
 
 ### Analyse des sentiments des utilisateurs et utilisatrices
 
@@ -111,7 +112,7 @@ Cliquez sur **Détails** sur n’importe quelle rubrique pour ouvrir une analyse
 
 ## Tester l’opportunité avec la démo
 
-Voir l’opportunité d’analyse des sentiments des éléments cités en action en utilisant l’environnement de démonstration Frescopa - [Voir l’analyse des sentiments des éléments cités dans la démonstration Frescopa](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
+Consultez l&#39;opportunité d&#39;analyse de la visibilité et de la réputation des sources Web citées en action en utilisant l&#39;environnement de démonstration Frescopa - [Voir l&#39;analyse de la visibilité et de la réputation des sources Web citées dans la démonstration Frescopa](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
 
 ## Questions fréquentes
 
@@ -135,9 +136,9 @@ La part de voix est le pourcentage de mentions de marque totales de votre marque
 
 Les citations d’IA indiquent combien de réponses d’IA ont cité une page donnée. Un nombre élevé de citations d’IA indique que la page est activement utilisée par les systèmes d’IA pour générer des réponses sur des rubriques associées. Dans ce cas, le sentiment exprimé dans ces pages est particulièrement important pour la représentation de votre marque par l’IA.
 
-**Comment les concurrents sont-ils identifiés ?**
+**Comment les autres marques du marché sont-elles identifiées ?**
 
-Les concurrents sont identifiés automatiquement en fonction du secteur de votre marque et des marques les plus fréquemment co-mentionnées dans les pages analysées. Vous pouvez sélectionner manuellement jusqu’à cinq marques pour les comparer dans le graphique de suivi du marché.
+Les autres marques présentes sur le marché sont identifiées automatiquement en fonction du secteur d’activité de votre marque et des marques les plus fréquemment mentionnées sur les pages analysées. Vous pouvez sélectionner manuellement jusqu’à cinq marques pour les comparer dans le graphique de suivi du marché.
 
 **À quelle fréquence l’analyse est-elle mise à jour ?**
 
