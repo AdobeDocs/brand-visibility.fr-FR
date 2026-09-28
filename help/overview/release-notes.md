@@ -26,15 +26,111 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
+source-git-commit: e5eb682ddb7bb727bd04cbdc91888e541f63b220
 workflow-type: tm+mt
-source-wordcount: '2044'
-ht-degree: 100%
+source-wordcount: '2969'
+ht-degree: 69%
 ---
 
 # Notes de mise à jour
 
 Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonctionnalités, des améliorations et des correctifs. Consultez les notes de mise à jour ci-dessous pour découvrir les modifications apportées à chaque version.
+
+## 2026-09-26
+
+**Nouveautés :**
+
+* **Revendications de marque**
+
+  * Commentaires au niveau du rapport : sur un rapport de revendications de marque, un groupe de revendications ou sur la ligne à partir des listes principales des revendications/toutes les revendications, vous pouvez désormais évaluer une revendication à l’aide d’un commentaire ou d’une pouces vers le haut, de sorte que les revendications qui sont apparues deviennent plus précises au fil du temps.
+
+* **Visibilité IA**
+
+  * Sélection de modèle persistante : le modèle d’IA que vous avez choisi porte désormais sur les onglets Visibilité de l’IA, Recherche rapide et Recherche de concurrents, de sorte que vous ne le sélectionnez pas à nouveau chaque fois que vous changez de vue.
+
+  * Indicateur de données du domaine racine : dans Visibilité de l’IA et Audience mensuelle, un badge « Données du domaine racine » s’affiche lorsque vous avez sélectionné un sous-domaine ou un sous-dossier, afin que vous ne confondiez pas les nombres au niveau de la racine avec les données incluses dans votre sélection.
+
+* **Inspecteur d’URL**
+
+  * Filtre de plateforme multi-modèles : le filtre de plateforme prend désormais en charge la sélection multiple avec une vue « Tous les modèles » afin que vous puissiez comparer le comportement de citation entre les modèles.
+
+  * Logos de la plateforme dans les détails de citation : les vues des détails de citation affichent le logo de chaque plateforme d’IA au lieu d’une liste de code, afin que vous puissiez identifier la source d’une citation en un coup d’œil.
+
+  * Opportunités hors site à partir des URL citées : les URL tierces citées par les plateformes d’IA, indiquées dans la liste de citations de l’inspecteur des URL, font désormais surface d’un badge d’optimisation lié à l’opportunité hors site correspondante, afin que vous puissiez agir directement sur l’écart au lieu de le suivre séparément.
+
+* **Trafic Agentic**
+
+  * Plateformes de Copilote IA et GitHub de Meta - Les deux peuvent désormais être sélectionnés dans le filtre de la plateforme de trafic agent. Leur trafic est donc attribué correctement, au lieu d’être replié dans un « autre » compartiment.
+
+* **Invite de stratégie**
+
+  * Motif d’ignorance facultatif : lorsque vous ignorez une invite suggérée dans les suggestions d’invite, vous pouvez désormais en noter la raison, de sorte que les suggestions futures soient mieux calibrées au lieu de répéter les mêmes suggestions rejetées.
+
+  * Actualisation de la console de recherche à la demande : à partir des suggestions de l’invite, extrayez un nouveau jeu de données GSC à la demande au lieu d’attendre selon le planning, avec un minuteur de recharge précis au lieu d’un « 10 minutes » codé en dur.
+
+* **Bibliothèque d’invites**
+
+  * Imbrication illimitée des balises : dans le filtre et le sélecteur de balises de la bibliothèque d’invites (y compris l’import/export de balises CSV), les balises personnalisées prennent désormais en charge l’imbrication arbitrairement profonde. Votre taxonomie n’est donc pas limitée par la structure de l’outil.
+
+* Workspace Opportunités et Opportunités ****
+
+  * Ajouter des invites d’expérience à votre bibliothèque : à partir du rapport de performances d’une expérience, convertissez les invites avec un effet élévateur de taux de citation éprouvé directement dans votre bibliothèque d’invites, de sorte que les invites gagnantes soient réutilisées au lieu de rester enfouies dans un rapport unique.
+
+  * Annuler une optimisation en cours - À partir d’une expérience géographique en cours d’exécution, annulez-la en plein vol avec une boîte de dialogue de confirmation indiquant ce qui est restauré, de sorte qu’une expérience incorrecte n’ait pas à s’exécuter jusqu’à la fin avant que vous puissiez l’arrêter.
+
+  * Exportation des CSV d’opportunités de contenu : les sections FAQ, Lisibilité, Résumé et Opportunité de table des matières exportent désormais le CSV au niveau des suggestions, afin que vous puissiez analyser ou partager des recommandations en dehors de l’application.
+
+**Correctifs :**
+
+* Correction d’un cas où le changement d’organisation pouvait afficher brièvement les données d’une organisation incorrecte.
+
+* Correction de la fenêtre contextuelle du filtre Appliquer le rendu du bouton hors écran sur les fenêtres à hauteur courte/mobile.
+
+* Plusieurs correctifs de localisation.
+
+* Correction des cartes d’opportunité à période d’évaluation qui s’affichaient entièrement floues au lieu d’être visibles mais verrouillées, afin que les clients à la période d’évaluation puissent voir ce qu’ils déverrouilleraient avant la mise à niveau.
+
+* La création, le changement de nom et la suppression de balises réessaient désormais automatiquement sur un problème de serveur transitoire au lieu d’afficher une erreur que vous deviez réessayer manuellement.
+
+* Correction du chargement des recommandations d’invite d’écart de couverture à partir d’une source de données incorrecte et affichant une source vide.
+
+* Correction de l’étendue incorrecte des marques suivies par les sous-dossiers sur les données du domaine parent, qui exagérait ou attribuait mal la visibilité des marques spécifiques aux lignes de produits.
+
+## 2026-09-19
+
+**Nouveautés :**
+
+* **Balises personnalisées en accès anticipé pour les clients payants** - Les balises personnalisées avec des opérations en bloc permettent aux clients payants d’organiser de grandes bibliothèques d’invites autour de leur propre taxonomie au lieu des catégories par défaut de l’outil.
+* **Filtre de plateforme à sélection multiple dans Agentic et Trafic de recommandation** - Filtrez par plusieurs plateformes à la fois sur les deux tableaux de bord.
+
+**Correctifs :**
+
+* Correction de problèmes de localisation des revendications de marque.
+
+## 2026-09-12
+
+**Nouveautés :**
+
+* **Revendications de marque à la demande pour les clients en version d’évaluation** - Les clients en version d’évaluation peuvent déclencher eux-mêmes l’exécution des revendications de marque.
+* **Colonne Source dans les exportations CSV de bibliothèque d’invites** - Les exportations d’invites incluent désormais directement la valeur source sous-jacente, de sorte que les clients effectuant une analyse en aval n’ont pas à effectuer de référence croisée de l’application pour savoir d’où vient une invite.
+* **Classification agentic des robots étendue** - Plusieurs robots nouvellement identifiés sont désormais classés, avec « Recherche » fusionné en « Chatbots », de sorte que les rapports agentic sur le trafic attribuent correctement les visites au lieu de les regrouper dans un compartiment fourre-tout.
+
+**Correctifs :**
+
+* Correction de la colonne Comparaison des marchés « Mentionnés » qui affichait toujours un décompte statique au lieu de marques avec des mentions réelles - les clients affichaient des données trompeuses sur les concurrents.
+* Correction du tracé du graphique du sentiment Aperçu par nombre d’invites au lieu du nombre de mentions.
+* Correction du retrait silencieux des cartes d’invite du GSC après la migration de la taxonomie ; certains clients ne recevaient aucune invite, sans indication de raison.
+* Correction du filtre de pays de la page d’erreur qui affichait les codes bruts au lieu des noms de pays complets.
+* Correction des sous-sites de chemin d’accès qui demandaient à nouveau la configuration du réseau CDN/Analytics au lieu de l’hériter de la racine du domaine, ainsi que d’un bug lié à la double flèche.
+* Correction du KPI des citations de Présence des marques qui affichait 0 malgré les citations sous-jacentes valides. Les clients supposaient probablement que leur contenu n’était pas du tout cité.
+
+* Correction de la description des meilleurs performeurs d’URL qui affichait toujours un nombre codé en dur de 10 au lieu du nombre réel.
+
+## 2026-09-02
+
+**Nouveautés :**
+
+* **Revendications de marque** - Allez au-delà de la compréhension de l’apparition de votre marque dans les réponses générées par l’IA pour découvrir ce que les systèmes d’IA en disent réellement. Les allégations de marque font ressortir les perceptions qui prennent forme autour de votre marque, mettent en évidence celles qui comptent le plus et révèlent les sources qui les influencent. De là, vous pouvez comprendre ce qui motive le récit et transformer ces informations en stratégies et en opportunités pour renforcer la manière dont votre marque est représentée dans les expériences d’IA.
 
 ## 2026-08-20
 
