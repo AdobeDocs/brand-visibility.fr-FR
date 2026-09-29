@@ -31,9 +31,9 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: 3876c8fade2e1123a73f90109855030c929df4f9
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '719'
-ht-degree: 95%
+ht-degree: 100%
 ---
 # Adobe Brand Visibility
 
@@ -283,4 +283,4 @@ CARDS
 
 ## Plus de ressources
 
-Pour des tutoriels vidéo courts et pratiques sur Recherche optimisée par l&#39;IA et l’acquisition de visibilités des marques en matière d’IA, consultez [Adobe Brand Visibility University](https://experienceleague.adobe.com/fr/docs/brand-visibility-learn/tutorials/overview).
+Pour des tutoriels vidéo courts et pratiques sur la recherche optimisée par l’IA et l’obtention de la visibilité de la marque dans les réponses d’IA, consultez [Université Adobe Brand Visibility](https://experienceleague.adobe.com/fr/docs/brand-visibility-learn/tutorials/overview).
