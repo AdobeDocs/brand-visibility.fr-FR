@@ -26,15 +26,35 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: e5eb682ddb7bb727bd04cbdc91888e541f63b220
+source-git-commit: 99bb63d46a9547ddca48f1c90ccf47b02cf2dcbe
 workflow-type: tm+mt
-source-wordcount: '2969'
-ht-degree: 69%
+source-wordcount: '3195'
+ht-degree: 65%
 ---
 
 # Notes de mise à jour
 
 Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonctionnalités, des améliorations et des correctifs. Consultez les notes de mise à jour ci-dessous pour découvrir les modifications apportées à chaque version.
+
+## 2026-10-03
+
+**Nouveautés :**
+
+* **Visibilité IA**
+  * **Instantanés mensuels explicites** - Un sélecteur de mois remplace les périodes flottantes, par des comparaisons de KPI mois par mois et un indicateur « Données obtenues » pour le mois en cours. Ainsi, ce que vous sélectionnez correspond à la manière dont les données sous-jacentes sont calculées.
+* **Trafic et Trafic de recommandation Agentic**
+  * **Périodes personnalisées persistantes** - Les sélections de semaines personnalisées, y compris les semaines partielles, restent désormais intactes entre les actualisations et les URL partagées. Par conséquent, un lien partagé s’ouvre aux dates exactes que vous avez choisies.
+* Workspace Opportunités et Opportunités **&#x200B;**
+  * **Vérifications d’optimisation plus claires** - Dans la liste d’URL d’une expérience, les pages optimisées affichent désormais une vérification verte et les pages non confirmées comme optimisées affichent un avertissement orange avec le code d’état HTTP, afin que vous puissiez voir quelles pages nécessitent toujours une attention.
+
+### Correctifs de bugs
+
+* Correction des concurrents supprimés qui s’attardaient à la visibilité de l’IA. Ils disparaissent désormais immédiatement des comparaisons de marché et des comparaisons historiques, avec une superposition de chargement pendant l’actualisation des mesures.
+* Correction de l’obsolescence des tableaux de bord de trafic et de Trafic de recommandation d’agents, qui revenaient à des semaines obsolètes et sélectionnaient de manière inattendue les semaines personnalisées au lieu d’utiliser les données actuellement disponibles.
+* Correction du blocage complet de la stratégie d’invite lorsqu’un domaine concurrent était manquant.
+* Correction de l’échec des aperçus diffus de contenu Workspace d’opportunité sur les liens de téléchargement obsolètes. Ils signalent désormais les fichiers sources manquants.
+* Correction du libellé des optimisations déployées « Non optimisées » lorsque leur contenu source était modifié ou que les en-têtes Dernière modification étaient manquants ; elles restent désormais « Optimisées » avec un avertissement explicatif.
+* Plusieurs correctifs de localisation
 
 ## 2026-09-26
 
