@@ -2,9 +2,9 @@
 title: Affirmations sur la marque
 description: Découvrez comment les affirmations sur la marque dans Adobe Brand Visibility révèlent ce que les systèmes d’IA disent de votre marque, afin que vous puissiez identifier les perceptions, hiérarchiser les affirmations et agir.
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1236'
-ht-degree: 97%
+ht-degree: 100%
 ---
 
 # Affirmations sur la marque {#brand-claims}
@@ -126,4 +126,4 @@ Les perceptions générées par l’IA peuvent être influencées par du contenu
 
 ![Liste des affirmations sur la marque filtrée par le paramètre prédéfini Avec des opportunités, présentant une affirmation influencée par les vidéos YouTube citées](/help/dashboards/assets/brand-claims-offsite-opportunities.png)
 
-Par exemple, une allégation influencée par un contenu YouTube de grande portée peut conduire à une **Analyse de la visibilité et de la réputation de YouTube citée**, où vous pouvez examiner les suggestions hiérarchisées, les preuves à l’appui et les actions recommandées pour répondre à la perception.
+Par exemple, une affirmation influencée par du contenu YouTube de grande portée peut conduire à une **analyse de la visibilité et de la réputation du contenu YouTube cité**, où vous pouvez consulter les suggestions hiérarchisées, les preuves à l’appui et les actions recommandées pour traiter la perception.
