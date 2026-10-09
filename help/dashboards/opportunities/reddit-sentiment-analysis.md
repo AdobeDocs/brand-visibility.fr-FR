@@ -1,5 +1,5 @@
 ---
-title: Cité par Reddit Visibility & Reputation Analysis
+title: Analyse de la visibilité et de la réputation du contenu Reddit cité
 description: Découvrez comment Adobe Brand Visibility analyse les fils de discussion Reddit pour générer des recommandations qui améliorent la perception et la visibilité de votre marque dans les résultats de recherche optimisée par l’IA.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
@@ -20,16 +20,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1138'
-ht-degree: 84%
+ht-degree: 100%
 ---
 
-# Cité par Reddit Visibility &amp; Reputation Analysis
+# Analyse de la visibilité et de la réputation du contenu Reddit cité
 
 Reddit constitue une source de données essentielle pour les grands modèles de langage. Lorsque les utilisateurs et utilisatrices interrogent les assistants IA à propos de votre marque, les réponses sont influencées par les sentiments du contenu de Reddit. La manière dont on parle de votre marque dans les subreddits détermine directement la manière dont les systèmes d’IA la comprennent et la représentent dans les réponses générées.
 
-L’opportunité d’analyse de la visibilité et de la réputation Reddit citée apparaît lorsque des threads Reddit sont détectés comme citations pour les invites dans votre ensemble d’invites de tableau de bord de Présence des marques. Elle analyse les sentiments, la part de voix et les rubriques récurrentes dans ces fils de discussion cités et leurs commentaires. Elle affiche ensuite les recommandations prioritaires afin d’améliorer la manière dont votre marque est perçue et citée par les systèmes d’IA.
+L’opportunité d’analyse de la visibilité et de la réputation du contenu Reddit cité s’affiche lorsque des threads de discussion Reddit sont détectés comme citations pour les prompts présents dans votre ensemble de prompts de votre tableau de bord de présence de la marque. Elle analyse les sentiments, la part de voix et les rubriques récurrentes dans ces fils de discussion cités et leurs commentaires. Elle affiche ensuite les recommandations prioritaires afin d’améliorer la manière dont votre marque est perçue et citée par les systèmes d’IA.
 
 Elle analyse votre marque selon quatre critères :
 
@@ -38,11 +38,11 @@ Elle analyse votre marque selon quatre critères :
 - **Mentions de marque (fils de discussion)** : la fréquence à laquelle votre marque est mentionnée dans les fils de discussion analysés.
 - **Sentiment général (fils de discussion)** : sentiment global envers votre marque dans les fils de discussion analysés.
 
-![Tableau de bord Reddit de l&#39;analyse de la visibilité et de la réputation](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
+![Tableau de bord Analyse de la visibilité et de la réputation du contenu Reddit cité](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
 
 ## Fonctionnement
 
-Adobe Brand Visibility surveille les fils de discussion Reddit cités par les systèmes d’IA lorsqu’ils correspondent à des prompts inclus dans votre ensemble de prompts du tableau de bord de présence de la marque. Lorsque des fils de discussion cités sont détectées, il analyse ces fils et leurs commentaires afin d’identifier les mentions de marque, le sentiment, la part de voix et les citations d’IA. Il compare les performances de la marque à celles d&#39;autres marques sur le sentiment et identifie les moteurs du marché.
+Adobe Brand Visibility surveille les fils de discussion Reddit cités par les systèmes d’IA lorsqu’ils correspondent à des prompts inclus dans votre ensemble de prompts du tableau de bord de présence de la marque. Lorsque des fils de discussion cités sont détectés, il analyse ces fils et leurs commentaires afin d’identifier les mentions de marque, le sentiment, la part de voix et les citations d’IA.Il compare les performances de la marque avec d’autres sur le marché et identifie les moteurs du sentiment.
 
 Si aucun fil de discussion Reddit cité n’est détecté pour les prompts de votre ensemble de prompts, cette opportunité n’apparaîtra pas dans votre tableau de bord.
 
@@ -83,14 +83,14 @@ L’onglet **Performances** offre une analyse détaillée des performances de vo
 
 ### Paysage du marché
 
-Paysage du marché : compare les mentions de marque avec d&#39;autres marques sur le marché
+Paysage du marché : compare les mentions de la marque avec d’autres sur le marché
 
 ![Panorama du marché](/help/dashboards/opportunities/assets/reddit-sentiment-landscape.png)
 
 Vous y trouverez ce qui suit :
 
-- **Mentions de marque dans les threads** — Votre part de voix par rapport aux marques associées et aux autres marques du marché.
-- **Suivi du marché** — Graphique filtrable dans lequel vous pouvez sélectionner jusqu’à cinq autres marques pour comparer la part de voix entre les threads.
+- **Mentions de marque dans les threads** : votre part de voix par rapport aux marques associées et à d’autres sur le marché.
+- **Suivi du marché** : graphique filtrable dans lequel vous pouvez sélectionner jusqu’à cinq autres marques pour comparer la part de voix entre les threads.
 
 ### Analyse des sentiments des utilisateurs et utilisatrices
 
@@ -125,9 +125,9 @@ Cliquez sur **Détails** sur n’importe quel sujet pour ouvrir un panneau d’a
 
 ## Tester l’opportunité avec la démo
 
-Consultez l’opportunité Reddit Visibility &amp; Reputation Analysis en action en utilisant l’environnement de démonstration Frescopa.
+Découvrez l’opportunité d’analyse de la visibilité et de la réputation du contenu Reddit cité dans l’environnement de démo Frescopa.
 
-[Voir l&#39;analyse de visibilité et de réputation Reddit citée dans la démonstration de Frescopa](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
+[Voir l’analyse de la visibilité et de la réputation du contenu Reddit cité dans la démonstration de Frescopa](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
 
 ## Questions fréquentes
 
@@ -145,13 +145,13 @@ Le sentiment général fait référence au ton employé pour mentionner votre ma
 
 **Qu’est-ce que la part de voix ?**
 
-Le pourcentage de votre marque par rapport au total des mentions de marque dans un thread par rapport aux autres marques du marché.
+Le pourcentage de mentions de votre marque sur le total des mentions de marques dans un thread, par rapport à d’autres marques sur le marché.
 
 **Que sont les citations d’IA ?**
 
 Les citations d’IA indiquent combien de réponses d’IA ont cité un thread donné. Un nombre élevé de citations d’IA indique que le thread est activement utilisé par les systèmes d’IA pour générer des réponses sur des sujets associés. Dans ce cas, le sentiment exprimé dans ces threads particulièrement important pour la représentation de votre marque par l’IA.
 
-**Comment les autres marques du marché sont-elles identifiées ?**
+**Comment les autres marques présentes sur le marché sont-elles identifiées ?**
 
 Les autres marques du marché sont identifiées automatiquement en fonction du secteur de votre marque et des marques les plus fréquemment co-mentionnées dans les threads analysés. Vous pouvez sélectionner manuellement jusqu’à cinq marques pour les comparer dans le graphique de suivi du marché.
 

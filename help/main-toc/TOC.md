@@ -4,9 +4,9 @@ breadcrumb-title: Adobe Brand Visibility
 user-guide-description: 'Dynamisez votre marque avec Adobe Brand Visibility. Suivez des mentions, découvrez des informations et imposez-vous dans la recherche optimisée par l’IA. Prenez le contrôle de votre visibilité : commencez à l’optimiser dès maintenant !'
 color: red
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '232'
-ht-degree: 95%
+ht-degree: 100%
 ---
 
 # Adobe Brand Visibility {#using}
@@ -43,8 +43,8 @@ ht-degree: 95%
     + [Ajouter une table des matières](/help/dashboards/opportunities/add-table-of-contents.md)
     + [Simplifier les contenus complexes](/help/dashboards/opportunities/simplify-complex-content.md)
     + [Analyse Wikipédia](/help/dashboards/opportunities/wikipedia-analysis.md)
-    + [Analyse de la visibilité et de la réputation de YouTube citée](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
-    + [Cité par Reddit Visibility &amp; Reputation Analysis](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
+    + [Analyse de la visibilité et de la réputation du contenu YouTube cité](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
+    + [Analyse de la visibilité et de la réputation du contenu Reddit cité](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
     + [Analyse de la visibilité et de la réputation des sources web citées](/help/dashboards/opportunities/cited-sentiment-analysis.md)
     + [Enrichissement du catalogue de produits](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [Enrichissement des pages de détails du produit](/help/dashboards/opportunities/enrich-product-detail-pages.md)
