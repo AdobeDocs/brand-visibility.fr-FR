@@ -26,15 +26,30 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 99bb63d46a9547ddca48f1c90ccf47b02cf2dcbe
-workflow-type: ht
-source-wordcount: '3195'
-ht-degree: 100%
+source-git-commit: 949dd9469d14fc81a231996fbec702a42bca5a18
+workflow-type: tm+mt
+source-wordcount: '3369'
+ht-degree: 95%
 ---
 
 # Notes de mise à jour
 
 Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonctionnalités, des améliorations et des correctifs. Consultez les notes de mise à jour ci-dessous pour découvrir les modifications apportées à chaque version.
+
+## 2026-10-09
+
+**Nouveautés :**
+
+* **Affirmations sur la marque**
+  * **Rechercher dans toutes les revendications** - Dans les revendications de marque, recherchez le texte de la revendication dans la liste Toutes les revendications, avec des nombres, des filtres et une pagination synchronisés, afin de pouvoir accéder directement à une revendication spécifique.
+* **Visibilité IA**
+  * **Sélection des invites avant le suivi** - Lorsque vous effectuez le suivi d’une rubrique dans la visibilité de l’IA, vous pouvez désormais sélectionner les invites individuelles à ajouter au lieu d’ajouter automatiquement chaque invite. De ce fait, le suivi ne couvre que les invites souhaitées.
+* **Stratégie de prompts**
+  * **Actions de suggestion plus sûres** - Sur les cartes de suggestion de stratégie d’invite, le Suivi de toutes les suggestions apparaît désormais avant l’Ignorer, de sorte que vous êtes moins susceptible d’ignorer une suggestion par accident.
+* **Bibliothèque de prompts**
+  * **Progression plus claire en arrière-plan** - Les imports, écritures et suppressions d&#39;invite affichent désormais un statut plus fiable tandis que le travail se poursuit en arrière-plan, vous permettant de déterminer si vos modifications sont toujours en cours de traitement ou si elles sont terminées.
+  * **Suppression plus sûre des invites** - La confirmation de suppression vous avertit désormais que les données historiques seront définitivement supprimées et une carte de commentaires repensée vous permet éventuellement d&#39;expliquer pourquoi vous supprimez, afin que vous sachiez ce que vous abandonnez avant de confirmer
+
 
 ## 2026-10-03
 
