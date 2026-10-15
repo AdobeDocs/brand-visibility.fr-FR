@@ -2,7 +2,7 @@
 title: Affirmations sur la marque
 description: Découvrez comment les affirmations sur la marque dans Adobe Brand Visibility révèlent ce que les systèmes d’IA disent de votre marque, afin que vous puissiez identifier les perceptions, hiérarchiser les affirmations et agir.
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1236'
 ht-degree: 100%
 ---

@@ -6,33 +6,42 @@ autotag-review: '2026-07-15T17:48:20.742Z'
 TQID: 'https://experienceleague.adobe.com/BvaFF-pMzojy1TNZvCQQRbcT5c5AQ75OqjclmDi14Z0'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: c898dfb2-0885-42fb-b2af-b2d756752646
+    internal-label: Best practices
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
 subfeature_v2:
   - id: e69d5a42-0217-4ca5-9396-a9a826a170da
+    internal-label: Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+    internal-label: Content strategy
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 3966
+workflow-type: tm+mt
+source-wordcount: '3966'
 ht-degree: 100%
-
 ---
-
 
 # Configuration cliente {#customer-configuration}
 
 >[!WARNING]
 >
->Cette page est conservée uniquement à titre de référence pour les anciennes versions.La configuration se trouve désormais dans le tableau de bord [Gestion des marques](/help/dashboards/brands-management.md).
+>Cette page est conservée uniquement à titre de référence pour les anciennes versions. La configuration se trouve désormais dans le tableau de bord [Gestion des marques](/help/dashboards/brands-management.md).
 
 Le tableau de bord de la configuration cliente est un outil puissant qui fournit des informations sur la visibilité de votre marque dans les LLM. En configurant correctement des catégories, des rubriques et des prompts, vous pouvez vous assurer que votre marque est bien positionnée pour apparaître dans les réponses générées par les LLM. Cette configuration garantit que la plateforme adapte les informations à votre contexte commercial, ce qui permet une visibilité, un trafic et une analyse des opportunités précis.
 
@@ -46,7 +55,7 @@ Pour configurer la manière dont Adobe Brand Visibility surveille et analyse l
 * [Catégories](#categories)
 * [Autres marques](#other-brands)
 * [Alias de marque](#brand-aliases)
-* [Configuration du réseau CDN](#agentic-cdn)
+* [Configuration du CDN](#agentic-cdn)
 * [Google Search Console](#google-console)
 * [Suggestions de prompts basées sur les tentatives de citation et le trafic de recommandation](#prompt-suggestions)
 
@@ -129,9 +138,9 @@ L’utilisation d’alias de marque vous permet de configurer d’autres noms et
 
 Pour supprimer un alias de marque, cliquez sur l’icône de **suppression** dans la liste des alias.
 
-## Configuration du réseau CDN {#cdn-configuration}
+## Configuration du CDN {#cdn-configuration}
 
-Dans cet onglet, vous pouvez configurer vos flux CDN pour permettre à Adobe Brand Visibility d’analyser vos données CDN.Ces données seront utilisées pour alimenter les tableaux de bord (comme le trafic généré par l’IA agentique), fournissant des informations sur les modèles de trafic, les mesures de performances et les opportunités d’optimisation. Pour intégrer votre fournisseur de CDN, cliquez sur **Intégrer le CDN**.
+Dans cet onglet, vous pouvez configurer vos flux CDN pour permettre à Adobe Brand Visibility d’analyser vos données CDN. Ces données seront utilisées pour alimenter les tableaux de bord (comme le trafic généré par l’IA agentique), fournissant des informations sur les modèles de trafic, les mesures de performances et les opportunités d’optimisation. Pour intégrer votre fournisseur de CDN, cliquez sur **Intégrer le CDN**.
 
 ![Configuration cliente du CDN](/help/overview/assets/cc-cdn.png)
 
@@ -144,11 +153,11 @@ Si vous sélectionnez **Autre**, vous devrez contacter llmo-now@adobe.com pour o
 
 ## Google Search Console {#google-console}
 
-Adobe Brand Visibility vous permet d’intégrer votre compte Google Search Console pour importer des requêtes de recherche réelles directement dans l’interface.En affichant les requêtes réelles de la Google Search Console, vous pouvez créer des jeux de prompts basés sur le comportement réel de la recherche et les modèles de découverte à haute intention. Cela vous permet de hiérarchiser les prompts en fonction de la demande éprouvée et d’aligner les efforts d’optimisation LLM sur la manière dont les recherches sont effectuées. De plus, vous conservez le contrôle total, car les requêtes ne sont jamais ajoutées automatiquement et doivent être explicitement sélectionnées avant de devenir des prompts actifs.
+Adobe Brand Visibility vous permet d’intégrer votre compte Google Search Console pour importer des requêtes de recherche réelles directement dans l’interface. En affichant les requêtes réelles de la Google Search Console, vous pouvez créer des jeux de prompts basés sur le comportement réel de la recherche et les modèles de découverte à haute intention. Cela vous permet de hiérarchiser les prompts en fonction de la demande éprouvée et d’aligner les efforts d’optimisation LLM sur la manière dont les recherches sont effectuées. De plus, vous conservez le contrôle total, car les requêtes ne sont jamais ajoutées automatiquement et doivent être explicitement sélectionnées avant de devenir des prompts actifs.
 
 ### Fonctionnement {#how-it-works}
 
-Ce qu’il faut retenir à propos de l’intégration entre Adobe Brand Visibility et la Google Search Console : au lieu de deviner manuellement ce que la clientèle pourrait demander à un assistant d’IA, nous analysons ce qu’elle **recherche déjà** et transformons ces requêtes réelles en prompts conversationnels naturels.Ce processus de transfert des requêtes de recherche vers les prompts d’IA est illustré dans le diagramme ci-dessous.
+Ce qu’il faut retenir à propos de l’intégration entre Adobe Brand Visibility et la Google Search Console : au lieu de deviner manuellement ce que la clientèle pourrait demander à un assistant d’IA, nous analysons ce qu’elle **recherche déjà** et transformons ces requêtes réelles en prompts conversationnels naturels. Ce processus de transfert des requêtes de recherche vers les prompts d’IA est illustré dans le diagramme ci-dessous.
 
 ![Flux de processus](/help/dashboards/assets/diagram-flow.png)
 
@@ -164,7 +173,7 @@ Chaque requête est analysée pour sa signification sémantique (ce sur quoi la 
 
 #### Étape 3 — Regrouper en catégories et rubriques {#gsc-three}
 
-Les requêtes associées sont automatiquement regroupées en **catégories** (thèmes commerciaux généraux) et **rubriques** (sous-rubriques ciblées dans chaque catégorie). Le système donne la priorité aux catégories déjà configurées dans votre configuration d’Adobe Brand Visibility.De plus, il peut également faire émerger de nouvelles catégories révélées par vos données de recherche, mais non encore surveillées. Le diagramme suivant donne un exemple de catégories et de thèmes pour une marque de meubles :
+Les requêtes associées sont automatiquement regroupées en **catégories** (thèmes commerciaux généraux) et **rubriques** (sous-rubriques ciblées dans chaque catégorie). Le système donne la priorité aux catégories déjà configurées dans votre configuration d’Adobe Brand Visibility. De plus, il peut également faire émerger de nouvelles catégories révélées par vos données de recherche, mais non encore surveillées. Le diagramme suivant donne un exemple de catégories et de thèmes pour une marque de meubles :
 
 ![Marque de meubles](/help/dashboards/assets/diagram-example.png)
 
@@ -281,7 +290,7 @@ Les données de présence de la marque des nouveaux prompts ajoutés apparaîtro
 
 Au lieu de deviner les prompts importants, les **suggestions de prompts** commencent par savoir à quoi les agents IA et les personnes accèdent déjà sur votre site, ou sur ce vers quoi ils sont redirigés.
 
-Adobe Brand Visibility analyse les données de votre CDN pour identifier les pages que les assistants IA consultent déjà régulièrement (tentatives de citation) et celles vers lesquelles ils redirigent les utilisateurs et utilisatrices (trafic de recommandation provenant des LLM).Ensuite, il génère automatiquement des suggestions rapides en fonction des lacunes de votre couverture de prompts actuelle. Au lieu de deviner les URL à prioriser et les prompts à créer, le workflow commence par de vrais signaux de trafic : les pages que les agents atteignent déjà, puis les types de prompts auxquels ces pages devraient répondre.
+Adobe Brand Visibility analyse les données de votre CDN pour identifier les pages que les assistants IA consultent déjà régulièrement (tentatives de citation) et celles vers lesquelles ils redirigent les utilisateurs et utilisatrices (trafic de recommandation provenant des LLM). Ensuite, il génère automatiquement des suggestions rapides en fonction des lacunes de votre couverture de prompts actuelle. Au lieu de deviner les URL à prioriser et les prompts à créer, le workflow commence par de vrais signaux de trafic : les pages que les agents atteignent déjà, puis les types de prompts auxquels ces pages devraient répondre.
 
 Lorsqu’une page est déjà accessible de manière cohérente par les agents d’IA, la question n’est pas de savoir comment les agents doivent la connaître, mais à quelles questions le contenu de la page peut répondre. Sans prompts configurés pour ces pages, vous n’avez aucune visibilité sur la façon dont votre marque apparaît dans les réponses d’IA sur les sujets qui comptent le plus. Les suggestions de prompts du trafic généré par l’IA agentique comble cet écart afin que vous puissiez commencer à effectuer le suivi et à améliorer la visibilité de la marque des pages sur lesquelles les agents sont déjà les plus actifs.
 

@@ -6,33 +6,40 @@ autotag-review: '2026-07-15T18:07:16.514Z'
 TQID: 'https://experienceleague.adobe.com/Hp5j1st4fkfiBVKTTL-eHQX6Ovmw61-2hX2g1T8Ui8Y'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+    internal-label: Getting started
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+    internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1234
+workflow-type: tm+mt
+source-wordcount: '1234'
 ht-degree: 100%
-
 ---
-
 
 # Démarrage rapide
 
-Pour commencer à utiliser Adobe Brand Visibility, suivez le processus d’intégration.Ensuite, personnalisez les catégories, les rubriques et les prompts, configurez le transfert du journal CDN et ouvrez les [tableaux de bord](/help/dashboards/dashboards-overview.md) pour obtenir des informations plus complètes.
+Pour commencer à utiliser Adobe Brand Visibility, suivez le processus d’intégration. Ensuite, personnalisez les catégories, les rubriques et les prompts, configurez le transfert du journal CDN et ouvrez les [tableaux de bord](/help/dashboards/dashboards-overview.md) pour obtenir des informations plus complètes.
 
 >[!NOTE]
 >
->LLM Optimizer est désormais Adobe Brand Visibility, qui associe les fonctionnalités d’optimisation d’Adobe à l’intelligence du marché de Semrush dans un seul workflow.Les clientes et clients peuvent désormais passer facilement de la compréhension des lacunes de visibilité de l’IA à la hiérarchisation des opportunités et au déploiement d’optimisations qui améliorent la visibilité de la marque.
+>LLM Optimizer est désormais Adobe Brand Visibility, qui associe les fonctionnalités d’optimisation d’Adobe à l’intelligence du marché de Semrush dans un seul workflow. Les clientes et clients peuvent désormais passer facilement de la compréhension des lacunes de visibilité de l’IA à la hiérarchisation des opportunités et au déploiement d’optimisations qui améliorent la visibilité de la marque.
 
 
 ## Expérience axée sur la marque {#brand-centric-experience}
@@ -45,7 +52,7 @@ Le processus d’intégration commence par votre domaine et le nom de votre marq
 
 ### Autoriser Adobe Brand Visibility à accéder aux pages publiques
 
-Pour fournir un contenu précis et des recommandations techniques, Adobe Brand Visibility doit pouvoir accéder à vos pages destinées au public.Pour ce faire, un robot d’exploration interne sécurisé (agent utilisateur Spacecat/1.0) est utilisé.
+Pour fournir un contenu précis et des recommandations techniques, Adobe Brand Visibility doit pouvoir accéder à vos pages destinées au public. Pour ce faire, un robot d’exploration interne sécurisé (agent utilisateur Spacecat/1.0) est utilisé.
 
 Configuration requise :
 
@@ -66,7 +73,7 @@ Le flux d’activation diffère en fonction de votre produit Adobe.
 
 Pour activer votre version d’essai, en tant que membre de la clientèle AEM Cloud, vous pouvez effectuer l’une des opérations suivantes :
 
-* Accédez à [Experience Hub](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/experience-hub/experience-hub) et utilisez la carte Annonce de produit pour activer Adobe Brand Visibility.Après avoir sélectionné **Essayer Adobe Brand Visibility**, vous accédez à [https://abv.adobe.com](https://abv.adobe.com).Connectez-vous via IMS, puis saisissez un domaine et un nom de marque pour démarrer le processus d’intégration.
+* Accédez à [Experience Hub](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/experience-hub/experience-hub) et utilisez la carte Annonce de produit pour activer Adobe Brand Visibility. Après avoir sélectionné **Essayer Adobe Brand Visibility**, vous accédez à [https://abv.adobe.com](https://abv.adobe.com). Connectez-vous via IMS, puis saisissez un domaine et un nom de marque pour démarrer le processus d’intégration.
 * Ou accédez directement à [https://abv.adobe.com](https://abv.adobe.com) et connectez-vous.
 
 ![Version d’essai d’Adobe Brand Visibility](/help/overview/assets/llm-trial.png)
@@ -118,7 +125,7 @@ Configurez ensuite le [transfert du journal CDN](#step-4) pour l’analyse du tr
 
 ### Clientèle non AEM Cloud
 
-Une fois que votre organisation aura finalisé l’accord commercial, l’intégration à Adobe Brand Visibility est effective, avec le domaine sélectionné par votre organisation.Une fois l’intégration terminée, connectez-vous à [https://abv.adobe.com](https://abv.adobe.com).
+Une fois que votre organisation aura finalisé l’accord commercial, l’intégration à Adobe Brand Visibility est effective, avec le domaine sélectionné par votre organisation. Une fois l’intégration terminée, connectez-vous à [https://abv.adobe.com](https://abv.adobe.com).
 
 ## Étape 2 : personnalisation des catégories, des rubriques et des prompts {#step-2-customize-categories-topics-and-prompts}
 
@@ -128,7 +135,7 @@ Une fois votre site intégré, vous pouvez afficher l’analyse de présence de 
 
 Vous pouvez ajouter des catégories, des rubriques et des prompts comme suit :
 
-* **Catégories** — Accédez à **Gestion des marques** et cliquez sur **Catégories**.Les catégories sont définies au niveau global et s’appliquent à toutes les marques gérées par Gestion des marques.
+* **Catégories** — Accédez à **Gestion des marques** et cliquez sur **Catégories**. Les catégories sont définies au niveau global et s’appliquent à toutes les marques gérées par Gestion des marques.
 
   ![Gestion des marques avec catégories dans la navigation](/help/assets/brand-centric-experience/llmo-app-shell.png)
 

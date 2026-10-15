@@ -6,23 +6,28 @@ autotag-review: '2026-07-15T16:47:24.291Z'
 TQID: 'https://experienceleague.adobe.com/ObmJKEvR9-ovzugCtAsRkcUBemcsMw6cNwizkuKYPcc'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+    internal-label: Content optimization
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 746
+workflow-type: tm+mt
+source-wordcount: '746'
 ht-degree: 100%
-
 ---
-
 
 # Ajouter des questions fréquentes pertinentes
 
@@ -42,7 +47,7 @@ Les correctifs sont appliqués à l’aide de [Optimize at Edge](/help/dashboard
 
 ## Fonctionnement
 
-Adobe Brand Visibility identifie les pages à trafic élevé où le contenu des questions/réponses est manquant ou insuffisant, en fonction du prompt de votre marque défini.Les URL concernées apparaissent dans le tableau **URL avec suggestions** de l’onglet **Suggestions actuelles**, où vous pouvez développer une ligne pour examiner chaque recommandation.
+Adobe Brand Visibility identifie les pages à trafic élevé où le contenu des questions/réponses est manquant ou insuffisant, en fonction du prompt de votre marque défini. Les URL concernées apparaissent dans le tableau **URL avec suggestions** de l’onglet **Suggestions actuelles**, où vous pouvez développer une ligne pour examiner chaque recommandation.
 
 ![URL avec suggestions dans Suggestions actuelles, ligne développée avec des prompts de FAQ et des réponses générées par l’IA](/help/dashboards/opportunities/assets/add-relevant-faqs-expand.png)
 
@@ -50,7 +55,7 @@ Le tableau **URL avec suggestions** répertorie les pages où des FAQ aideraient
 
 - **Développer la ligne** pour afficher le contenu de FAQ proposé pour cette page.
 - **Afficher un aperçu** de la comparaison avant et après pour le trafic généré par l’IA agentique.
-- **Marquez comme résolu** si vous avez traité l’opportunité en dehors d’Adobe Brand Visibility.
+- **Marquer comme résolu** si vous avez traité l’opportunité en dehors d’Adobe Brand Visibility.
 - **Ignorez** les suggestions qui ne sont pas pertinentes.
 
 Chaque entrée développée répertorie les **prompts** de FAQ, les réponses suggérées **générées par l’IA**, un bref **raisonnement** et les **sources** liées à la page. Le tableau indique également le nombre de FAQ suggérées par URL et le **trafic généré par l’IA agentique (4 semaines)** pour vous aider à définir des priorités.

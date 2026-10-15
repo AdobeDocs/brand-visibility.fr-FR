@@ -1,27 +1,33 @@
 ---
 title: Vue d’ensemble d’Adobe Brand Visibility
-description: Découvrez comment Adobe Brand Visibility améliore la visibilité de la marque dans la recherche optimisée par l’IA.Effectuez le suivi des mentions, des citations et des informations. Commencez dès aujourd’hui à optimiser votre engagement et votre influence.
+description: Découvrez comment Adobe Brand Visibility améliore la visibilité de la marque dans la recherche optimisée par l’IA. Effectuez le suivi des mentions, des citations et des informations. Commencez dès aujourd’hui à optimiser votre engagement et votre influence.
 autotag-review: '2026-07-15T18:01:55.084Z'
 TQID: 'https://experienceleague.adobe.com/CLacB5dkUfEGpogS6f79CflqoSXpUtJmYLHmj53M2bs'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+    internal-label: Getting started
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+    internal-label: Leader
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+    internal-label: Content strategy
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 512
+workflow-type: tm+mt
+source-wordcount: '512'
 ht-degree: 100%
-
 ---
-
 
 # Vue d’ensemble d’Adobe Brand Visibility
 
@@ -35,7 +41,7 @@ Cette page contient les éléments suivants :
 
 ## Qu’est-ce qu’Adobe Brand Visibility ?
 
-Adobe Brand Visibility est une application axée sur l’IA générative dédiée à la GEO (optimisation de moteurs génératifs), conçue pour aider les marques à améliorer leur visibilité, l’exactitude des informations les concernant et leur influence dans les environnements de recherche optimisée par l’IA.Elle fournit des informations sur la présence de la marque dans les réponses générées par l’IA, propose des recommandations concrètes pour améliorer le contenu et automatise les correctifs d’optimisation.
+Adobe Brand Visibility est une application axée sur l’IA générative dédiée à la GEO (optimisation de moteurs génératifs), conçue pour aider les marques à améliorer leur visibilité, l’exactitude des informations les concernant et leur influence dans les environnements de recherche optimisée par l’IA. Elle fournit des informations sur la présence de la marque dans les réponses générées par l’IA, propose des recommandations concrètes pour améliorer le contenu et automatise les correctifs d’optimisation.
 
 ## Quelles sont les fonctionnalités d’Adobe Brand Visibility ?
 
@@ -56,7 +62,7 @@ Adobe Brand Visibility propose une suite d’outils conçus pour la GEO (optim
 
 ## À qui s’adresse Adobe Brand Visibility ?
 
-La GEO (optimisation des moteurs génératifs) est transversale par nature.Adobe Brand Visibility est conçu dans cette optique pour les différents rôles répertoriés ci-dessous :
+La GEO (optimisation des moteurs génératifs) est transversale par nature. Adobe Brand Visibility est conçu dans cette optique pour les différents rôles répertoriés ci-dessous :
 
 * Les **responsables marketing** mesurent la visibilité de la marque et l’efficacité des campagnes dans la recherche optimisée par l’IA.
 * Les **analystes SEO** effectuent le suivi des mentions de la marque, des références et d’autres informations pour orienter la stratégie de contenu.
@@ -67,7 +73,7 @@ La GEO (optimisation des moteurs génératifs) est transversale par nature.Adobe
 Avec Adobe Brand Visibility, vous pouvez effectuer les opérations suivantes :
 
 **Mesurer la visibilité de la marque** : suivez quand, où et à quelle fréquence votre marque est mentionnée dans les résultats de recherche optimisée par l’IA. Allez au-delà des conjonctures grâce à un score de visibilité clair que vous pouvez utiliser comme base d’évaluation sur la durée.
-**Évaluer vos concurrents** : découvrez comment votre marque se positionne par rapport à vos concurrents dans les moteurs génératifs.Identifiez les lacunes en matière de part de voix et découvrez les avantages concurrentiels.
+**Évaluer vos concurrents** : découvrez comment votre marque se positionne par rapport à vos concurrents dans les moteurs génératifs. Identifiez les lacunes en matière de part de voix et découvrez les avantages concurrentiels.
 **Découvrir les opportunités exploitables** : identifiez les opportunités de contenu (par exemple, les FAQ, les résumés, les schémas) et les opportunités techniques (explorabilité, problèmes d’indexation) qui augmentent directement les mentions et les références.
 **Suivre l’impact du trafic provenant de l’IA** : surveillez le trafic généré par l’IA agentique (provenant des assistants IA) et le trafic de recommandation (clics des utilisateurs et des utilisatrices à partir des références) vers vos propriétés. Reliez la visibilité GEO à un engagement réel.
 **Favoriser la collaboration entre équipes** : partagez des tableaux de bord, attribuez des propriétaires pour les prompts ou les catégories et assurez le suivi des objectifs de visibilité au sein des équipes marketing, SEO et de communication.

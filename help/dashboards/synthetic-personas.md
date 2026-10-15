@@ -2,18 +2,16 @@
 title: Personas synthétiques
 description: Découvrez comment les suggestions de personas synthétiques vous aident à développer votre bibliothèque de prompts avec des prompts qui reflètent l’interaction des différents segments d’audience avec la recherche optimisée par l’IA.
 source-git-commit: bef16c314ff90f929b2510f781d186bcc24299fe
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '434'
 ht-degree: 100%
-
 ---
-
 
 # Personas synthétiques
 
 Les suggestions de personas synthétiques vous permettent de développer votre bibliothèque de prompts en générant des prompts qui reflètent l’interaction des différents segments d’audience avec la recherche optimisée par l’IA.
 
-Au lieu de vous fier à des personas prédéfinis, Adobe Brand Visibility analyse votre audience de recherche afin d’identifier les types d’utilisateurs et d’utilisatrices qui découvrent déjà votre site web.Il génère ensuite des prompts réalistes de la recherche optimisée par l’IA que chaque audience est susceptible de formuler, ce qui vous permet de mesurer la présence de la marque sur un plus large éventail de parcours client.
+Au lieu de vous fier à des personas prédéfinis, Adobe Brand Visibility analyse votre audience de recherche afin d’identifier les types d’utilisateurs et d’utilisatrices qui découvrent déjà votre site web. Il génère ensuite des prompts réalistes de la recherche optimisée par l’IA que chaque audience est susceptible de formuler, ce qui vous permet de mesurer la présence de la marque sur un plus large éventail de parcours client.
 
 ## Fonctionnement des suggestions des personas synthétiques {#how-it-works}
 
@@ -23,7 +21,7 @@ Adobe Brand Visibility génère des suggestions de personas synthétiques à l
 
 Adobe Brand Visibility analyse vos données de recherche existantes pour identifier les segments d’audience en fonction des types de requêtes qui amènent les utilisateurs et utilisatrices sur votre site web.
 
-Plutôt que d’utiliser des personas prédéfinis, la taxonomie de l’audience est établie à partir de vos propres données de recherche, ce qui rend chaque ensemble de personas unique à votre marque.Les segments d’audience associés sont regroupés en personas stratégiques plus larges qui représentent les audiences principales de votre entreprise.
+Plutôt que d’utiliser des personas prédéfinis, la taxonomie de l’audience est établie à partir de vos propres données de recherche, ce qui rend chaque ensemble de personas unique à votre marque. Les segments d’audience associés sont regroupés en personas stratégiques plus larges qui représentent les audiences principales de votre entreprise.
 
 ### Générer des suggestions de prompt {#generate-prompt-suggestions}
 
