@@ -2,12 +2,10 @@
 title: Gestion des prompts
 description: Dans Adobe Brand Visibility (anciennement LLM Optimizer), apprenez à utiliser la gestion des prompts pour définir, organiser et gérer les prompts utilisés pour mesurer la visibilité de votre marque sur les plateformes d’IA.
 source-git-commit: 63b6d18ba7584e9a822aabeabe6f3f21c2c7a4fe
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1249'
 ht-degree: 100%
-
 ---
-
 
 # Gestion des prompts {#prompt-management}
 
@@ -15,7 +13,7 @@ La gestion des prompts vous permet de définir, d’organiser et de gérer les p
 
 La gestion des prompts permet de créer une stratégie de prompts complète, de découvrir de nouvelles opportunités de visibilité et de gérer la bibliothèque de prompts utilisée pour surveiller la présence de la marque.
 
-C’est là que vous passez de la découverte d’opportunités au suivi actif : vous passez en revue les prompts et les rubriques suggérés, puis vous ajoutez ceux qui comptent dans la bibliothèque de prompts que LLM Optimizer exécute de manière récurrente afin de mesurer la visibilité de votre marque au fil du temps.Contrairement à la visibilité de l’IA (qui fournit des informations immédiates à partir de la base de données de prompts IA partagée de Semrush Enterprise AIO), la gestion des prompts concerne le jeu de prompts traité que votre entreprise surveille activement.
+C’est là que vous passez de la découverte d’opportunités au suivi actif : vous passez en revue les prompts et les rubriques suggérés, puis vous ajoutez ceux qui comptent dans la bibliothèque de prompts que LLM Optimizer exécute de manière récurrente afin de mesurer la visibilité de votre marque au fil du temps. Contrairement à la visibilité de l’IA (qui fournit des informations immédiates à partir de la base de données de prompts IA partagée de Semrush Enterprise AIO), la gestion des prompts concerne le jeu de prompts traité que votre entreprise surveille activement.
 
 Utiliser la gestion des prompts pour : {#use-prompt-management-to}
 
@@ -36,7 +34,7 @@ La gestion des prompts comprend deux fonctionnalités :
 
 La stratégie de prompts vous aide à identifier les conversations qui comptent le plus pour votre entreprise et à découvrir de nouvelles opportunités pour étendre la couverture de visibilité.
 
-Optimisée par les recommandations de Semrush, de Google Search Console, des personas synthétiques et de la tentative de citation, la stratégie de prompts recense les sujets pour lesquels votre marque a la possibilité d’améliorer sa visibilité, ainsi que les sujets pour lesquels votre marque est déjà performante.C’est là que vous passez en revue les prompts et les rubriques suggérés avant de les ajouter aux prompts que vous suivez activement dans votre bibliothèque de prompts.
+Optimisée par les recommandations de Semrush, de Google Search Console, des personas synthétiques et de la tentative de citation, la stratégie de prompts recense les sujets pour lesquels votre marque a la possibilité d’améliorer sa visibilité, ainsi que les sujets pour lesquels votre marque est déjà performante. C’est là que vous passez en revue les prompts et les rubriques suggérés avant de les ajouter aux prompts que vous suivez activement dans votre bibliothèque de prompts.
 
 Utiliser la stratégie de prompts pour :
 
@@ -50,9 +48,9 @@ Utiliser la stratégie de prompts pour :
 
 ### Fonctionnement {#prompt-strategy-how-it-works}
 
-La stratégie de prompts présente une file d’attente de prompts et de rubriques suggérés, sélectionnés à partir de plusieurs sources de données fiables.Vous pouvez filtrer la file d’attente par source pour qu’elle se concentre sur un type de suggestion à la fois, examiner les prompts de chaque recommandation, puis **suivre** ceux que vous souhaitez : en les ajoutant à votre bibliothèque de prompts pour une surveillance continue.
+La stratégie de prompts présente une file d’attente de prompts et de rubriques suggérés, sélectionnés à partir de plusieurs sources de données fiables. Vous pouvez filtrer la file d’attente par source pour qu’elle se concentre sur un type de suggestion à la fois, examiner les prompts de chaque recommandation, puis **suivre** ceux que vous souhaitez : en les ajoutant à votre bibliothèque de prompts pour une surveillance continue.
 
-Les suggestions sont regroupées selon leur source.Les suggestions de Semrush sont également organisées en catégories stratégiques (par exemple, les rubriques sur lesquelles votre position est déjà bonne par rapport aux opportunités de croissance).
+Les suggestions sont regroupées selon leur source. Les suggestions de Semrush sont également organisées en catégories stratégiques (par exemple, les rubriques sur lesquelles votre position est déjà bonne par rapport aux opportunités de croissance).
 
 ### Sources des suggestions {#suggestion-sources}
 
@@ -67,13 +65,13 @@ La stratégie de prompts s’appuie sur quatre sources de suggestions (cliquez s
 
 ### Ajouter des suggestions de prompts à votre bibliothèque {#adding-suggestions}
 
-Pour agir sur une suggestion, passez en revue les prompts ou les rubriques d’une recommandation et choisissez **Suivre**.Vous pouvez sélectionner des prompts spécifiques pour ajouter ou suivre l’ensemble de la recommandation en une seule fois.Une boîte de dialogue de confirmation ajoute ensuite les prompts sélectionnés à votre bibliothèque de prompts.
+Pour agir sur une suggestion, passez en revue les prompts ou les rubriques d’une recommandation et choisissez **Suivre**. Vous pouvez sélectionner des prompts spécifiques pour ajouter ou suivre l’ensemble de la recommandation en une seule fois. Une boîte de dialogue de confirmation ajoute ensuite les prompts sélectionnés à votre bibliothèque de prompts.
 
 Les nouveaux prompts ajoutés doivent être traités avant de commencer à contribuer à la présence de la marque : consultez [Bibliothèque de prompts](#prompt-library) pour plus d’informations.
 
 ## Bibliothèque de prompts {#prompt-library}
 
-La bibliothèque de prompts est l’espace de travail central pour gérer les prompts utilisés pour mesurer la présence de la marque de votre organisation.Il contient l’ensemble des prompts que votre organisation surveille activement. Il s’agit de prompts exécutés de manière récurrente pour mesurer la visibilité de votre marque sur les plateformes d’IA prises en charge et pour suivre les modifications au fil du temps.
+La bibliothèque de prompts est l’espace de travail central pour gérer les prompts utilisés pour mesurer la présence de la marque de votre organisation. Il contient l’ensemble des prompts que votre organisation surveille activement. Il s’agit de prompts exécutés de manière récurrente pour mesurer la visibilité de votre marque sur les plateformes d’IA prises en charge et pour suivre les modifications au fil du temps.
 
 Une bibliothèque de prompts bien conçue permet de s’assurer que la présence de la marque reflète précisément les sujets, les parcours clients et les marchés les plus importants pour votre entreprise.
 
@@ -85,7 +83,7 @@ Utilisez la bibliothèque de prompts pour :
 * surveillez l’intégrité et la couverture de votre bibliothèque de prompts ;
 * élargir votre couverture de prompts à mesure que vos priorités d’entreprise évoluent.
 
-La bibliothèque de prompts est plus efficace lorsqu’elle est utilisée avec la visibilité IA et la stratégie de prompts.Lorsque vous identifiez de nouvelles rubriques et ajoutez des prompts, la bibliothèque de prompts fournit une couverture de plus en plus complète des conversations qui comptent le plus pour votre entreprise.
+La bibliothèque de prompts est plus efficace lorsqu’elle est utilisée avec la visibilité IA et la stratégie de prompts. Lorsque vous identifiez de nouvelles rubriques et ajoutez des prompts, la bibliothèque de prompts fournit une couverture de plus en plus complète des conversations qui comptent le plus pour votre entreprise.
 
 Pour des résultats optimaux, procédez comme suit :
 
@@ -96,7 +94,7 @@ Pour des résultats optimaux, procédez comme suit :
 
 >[!NOTE]
 >
->Les prompts nouvellement ajoutés doivent être traités avant de commencer à contribuer aux mesures de présence de la marque.Selon la taille de votre bibliothèque de prompts, cette opération peut prendre jusqu’à 24 heures.
+>Les prompts nouvellement ajoutés doivent être traités avant de commencer à contribuer aux mesures de présence de la marque. Selon la taille de votre bibliothèque de prompts, cette opération peut prendre jusqu’à 24 heures.
 
 ## Expériences de bibliothèque de prompts {#prompt-library-experiences}
 
@@ -115,10 +113,10 @@ Les prompts sont affichés sous forme de liste simple et organisés selon les é
 
 La bibliothèque de prompts comprend des indicateurs d’intégrité intégrés pour vous aider à évaluer ce qui suit :
 
-* **Avec marque/Sans marque** : équilibre entre les prompts qui mentionnent votre marque ou vos produits (qui protègent la notoriété existante) et les prompts qui ne le font pas (qui étendent la portée aux audiences qui ne connaissent pas encore votre marque).La vignette signale lorsque la part avec marque n’est plus dans la plage recommandée.
+* **Avec marque/Sans marque** : équilibre entre les prompts qui mentionnent votre marque ou vos produits (qui protègent la notoriété existante) et les prompts qui ne le font pas (qui étendent la portée aux audiences qui ne connaissent pas encore votre marque). La vignette signale lorsque la part avec marque n’est plus dans la plage recommandée.
 * **Couverture des intentions** : mesure dans laquelle vos prompts représentent les différentes intentions des clientes et clients pertinentes pour votre entreprise, de sorte que la présence de votre marque reflète le parcours client complet plutôt qu’une seule étape.
-* **Couverture d’URL agentique** : mesure dans laquelle vos prompts couvrent les pages de votre site que les robots IA visitent le plus.Si ces pages ne sont représentées par aucun prompt, vous ne pouvez pas mesurer la manière dont l’IA représente votre marque sur ces pages.
-* **Recommandations stratégiques** : lorsque des recommandations sont disponibles, un raccourci vers des opportunités qui peut renforcer votre bibliothèque.Son ouverture vous conduit à la stratégie de prompts pour vérifier et ajouter des prompts recommandés.
+* **Couverture d’URL agentique** : mesure dans laquelle vos prompts couvrent les pages de votre site que les robots IA visitent le plus. Si ces pages ne sont représentées par aucun prompt, vous ne pouvez pas mesurer la manière dont l’IA représente votre marque sur ces pages.
+* **Recommandations stratégiques** : lorsque des recommandations sont disponibles, un raccourci vers des opportunités qui peut renforcer votre bibliothèque. Son ouverture vous conduit à la stratégie de prompts pour vérifier et ajouter des prompts recommandés.
 
 Vous pouvez également :
 
@@ -145,7 +143,7 @@ Les autres fonctionnalités de la bibliothèque de prompts, notamment les indica
 
 ## Passage de la version d’essai à l’expérience améliorée {#transitioning-trial-to-paid}
 
-Lorsque vous effectuez une mise à niveau à partir de l’expérience d’essai vers un compte Adobe Brand Visibility payant, le workflow de base de la bibliothèque de prompts reste le même.Vous continuez à gérer les prompts qui mesurent votre la présence de votre marque, tout en bénéficiant d’un modèle d’organisation mis à jour et optimisé par Semrush Enterprise AIO.
+Lorsque vous effectuez une mise à niveau à partir de l’expérience d’essai vers un compte Adobe Brand Visibility payant, le workflow de base de la bibliothèque de prompts reste le même. Vous continuez à gérer les prompts qui mesurent votre la présence de votre marque, tout en bénéficiant d’un modèle d’organisation mis à jour et optimisé par Semrush Enterprise AIO.
 
 Les principales différences sont résumées ci-dessous.
 

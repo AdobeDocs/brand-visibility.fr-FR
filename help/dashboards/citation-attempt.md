@@ -2,18 +2,16 @@
 title: Tentative de citation
 description: Découvrez comment les suggestions de tentative de citation vous aident à identifier les lacunes de la bibliothèque de prompts en recommandant des prompts pour les pages que les systèmes d’IA citent déjà.
 source-git-commit: ec95f76ba93fe891f748a03772e2bda206c3fd6a
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '433'
 ht-degree: 100%
-
 ---
-
 
 # Tentative de citation
 
 Les suggestions de tentative de citation vous aident à identifier les lacunes de votre bibliothèque de prompts en recommandant des prompts pour les pages auxquelles les systèmes d’IA accèdent déjà en tant que sources de citation potentielles.
 
-Au lieu de décider manuellement des prompts à suivre, Adobe Brand Visibility analyse l’activité de tentative de citation à partir du tableau de bord du trafic généré par l’IA agentique afin d’identifier les pages qui sont déjà pertinentes pour les systèmes d’IA.Il génère ensuite des suggestions rapides basées sur le contenu de ces pages, ce qui vous permet d’étendre votre couverture rapide là où cela importe le plus.
+Au lieu de décider manuellement des prompts à suivre, Adobe Brand Visibility analyse l’activité de tentative de citation à partir du tableau de bord du trafic généré par l’IA agentique afin d’identifier les pages qui sont déjà pertinentes pour les systèmes d’IA. Il génère ensuite des suggestions rapides basées sur le contenu de ces pages, ce qui vous permet d’étendre votre couverture rapide là où cela importe le plus.
 
 ## Fonctionnement des suggestions de tentative de citation {#how-it-works}
 
@@ -39,7 +37,7 @@ Ces informations permettent de générer des prompts qui reflètent précisémen
 
 Avant de générer de nouvelles suggestions, Adobe Brand Visibility compare chaque page à votre bibliothèque de prompts existante.
 
-Si la page est déjà correctement représentée par un ou plusieurs prompts configurés, aucune nouvelle suggestion n’est générée.Les pages qui ne sont pas suffisamment couvertes sont identifiées comme des lacunes de couverture et deviennent des candidates pour de nouvelles suggestions rapides.
+Si la page est déjà correctement représentée par un ou plusieurs prompts configurés, aucune nouvelle suggestion n’est générée. Les pages qui ne sont pas suffisamment couvertes sont identifiées comme des lacunes de couverture et deviennent des candidates pour de nouvelles suggestions rapides.
 
 ### Générer des suggestions de prompt {#generate-prompt-suggestions}
 

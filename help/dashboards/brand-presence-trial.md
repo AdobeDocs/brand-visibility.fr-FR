@@ -6,23 +6,28 @@ autotag-review: '2026-07-15T17:44:10.254Z'
 TQID: 'https://experienceleague.adobe.com/XBRLNcs-1flf9qdYI93NAwqusTP8i8-1ulTfz-iLD-4'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+    internal-label: Brand intelligence
 subfeature_v2:
   - id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
+    internal-label: Brand presence
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1364
+workflow-type: tm+mt
+source-wordcount: '1364'
 ht-degree: 100%
-
 ---
-
 
 # Présence de la marque {#brand-presence}
 
@@ -80,7 +85,7 @@ Les indicateurs de tendance pour chaque mesure clé montrent l’évolution de c
 
 ## Suivi du marché {#market-tracking}
 
-Dans la section Suivi du marché, vous pouvez sélectionner jusqu’à cinq autres marques et comparer leurs mentions et citations par rapport à votre marque.Vous pouvez ainsi afficher et comparer vos performances par rapport à celles d’autres marques.
+Dans la section Suivi du marché, vous pouvez sélectionner jusqu’à cinq autres marques et comparer leurs mentions et citations par rapport à votre marque. Vous pouvez ainsi afficher et comparer vos performances par rapport à celles d’autres marques.
 
 ![Suivi du marché](/help/dashboards/assets/other-comparison.png)
 
@@ -88,7 +93,7 @@ La sélection des autres marques s’effectue dans la liste déroulante et les g
 
 ## Analyse des sentiments des utilisateurs et utilisatrices {#sentiment-analysis}
 
-Dans la section Analyse des sentiments des utilisateurs et utilisatrices, vous pouvez suivre la manière dont votre marque est perçue dans les réponses échantillonnées de l’IA.La mesure du sentiment peut être positive, neutre ou négative.Par exemple, elle peut être positive si les réponses mettent en évidence la qualité du produit, ou négative si elles mentionnent un service de mauvaise qualité. Le graphique des tendances montre les changements dans la perception de la marque d’une semaine à l’autre. Cette section n’est renseignée qu’une fois votre marque mentionnée.
+Dans la section Analyse des sentiments des utilisateurs et utilisatrices, vous pouvez suivre la manière dont votre marque est perçue dans les réponses échantillonnées de l’IA. La mesure du sentiment peut être positive, neutre ou négative. Par exemple, elle peut être positive si les réponses mettent en évidence la qualité du produit, ou négative si elles mentionnent un service de mauvaise qualité. Le graphique des tendances montre les changements dans la perception de la marque d’une semaine à l’autre. Cette section n’est renseignée qu’une fois votre marque mentionnée.
 
 ![Analyse des sentiments des utilisateurs et utilisatrices](/help/dashboards/assets/sentiment-trend.png)
 

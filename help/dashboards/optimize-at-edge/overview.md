@@ -6,31 +6,44 @@ autotag-review: '2026-07-15T18:10:00.249Z'
 TQID: 'https://experienceleague.adobe.com/nRq5punuSnNb4XXIJzkO1NGF66tsyN1rdt-O9dd8tmU'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+    internal-label: Content optimization
   - id: a6256a78-8814-462c-9627-86699b39cee1
+    internal-label: Commerce
   - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
+    internal-label: Technical GEO
   - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+    internal-label: Offsite
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+    internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
+    internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
-workflow-type: ht
-source-wordcount: 3288
+workflow-type: tm+mt
+source-wordcount: '3288'
 ht-degree: 100%
-
 ---
-
 
 # Optimize at Edge
 
@@ -42,7 +55,7 @@ Optimize at Edge est une fonctionnalité de déploiement basée sur le réseau E
 
 Optimize at Edge est une alternative plus rapide et plus épurée aux correctifs traditionnels qui nécessitent des efforts d’ingénierie complexes. Comme mentionné, une fois une configuration unique terminée, aucune modification de plateforme ni aucun long cycle de développement ne sont nécessaires pour appliquer les modifications. Vous pouvez publier des améliorations en quelques minutes sans nécessiter l’engagement de l’équipe de développement. Il s’agit d’une méthode sans code permettant d’optimiser votre site web pour les agents d’IA.
 
-Optimize at Edge est conçu pour les utilisateurs et les utilisatrices des équipes marketing, SEO, de contenu et de stratégie numérique. Cette fonctionnalité permet aux utilisateurs et aux utilisatrices d’effectuer l’ensemble du parcours dans Adobe Brand Visibility : identifier des opportunités, comprendre des suggestions et déployer facilement des correctifs. Avec Optimize at Edge, les utilisateurs et utilisatrices peuvent prévisualiser les modifications, les déployer rapidement à l’extrémité du CDN et vérifier que les optimisations sont actives.Vous pouvez suivre les performances dans l’écosystème Adobe Brand Visibility.
+Optimize at Edge est conçu pour les utilisateurs et les utilisatrices des équipes marketing, SEO, de contenu et de stratégie numérique. Cette fonctionnalité permet aux utilisateurs et aux utilisatrices d’effectuer l’ensemble du parcours dans Adobe Brand Visibility : identifier des opportunités, comprendre des suggestions et déployer facilement des correctifs. Avec Optimize at Edge, les utilisateurs et utilisatrices peuvent prévisualiser les modifications, les déployer rapidement à l’extrémité du CDN et vérifier que les optimisations sont actives. Vous pouvez suivre les performances dans l’écosystème Adobe Brand Visibility.
 
 ### Principaux avantages
 
@@ -125,7 +138,7 @@ Le tableau suivant présente les opportunités qui peuvent améliorer l’expér
 
 L’extension de navigateur [AI Content Visibility Checker](https://chromewebstore.google.com/detail/ai-content-visibility-che/jbjngahjjdgonbeinjlepfamjdmdcbcc) indique quelle part du contenu de votre page web est accessible aux LLM et ce qui reste masqué. Conçue comme un outil de diagnostic autonome et gratuit, elle ne nécessite aucune licence de produit ni configuration.
 
-En un seul clic, vous pouvez évaluer la lisibilité de n’importe quel site. Vous pouvez comparer côte à côte ce que voient les agents IA et ce que voient les utilisateurs et utilisatrices, et estimer la quantité de contenu pouvant être récupérée à l’aide d’Adobe Brand Visibility. Consultez la page [L’IA peut-elle lire votre site web ?](https://business.adobe.com/fr/blog/introducing-the-llm-optimizer-chrome-extension) pour avoir plus d’informations.
+En un seul clic, vous pouvez évaluer la lisibilité de n’importe quel site. Vous pouvez comparer côte à côte ce que voient les agents IA et ce que voient les utilisateurs et utilisatrices, et estimer la quantité de contenu pouvant être récupérée à l’aide d’Adobe Brand Visibility. Consultez la page [L’IA peut-elle lire votre site web ?](https://business.adobe.com/blog/introducing-the-llm-optimizer-chrome-extension) pour avoir plus d’informations.
 
 ## Opportunités détaillées
 
@@ -181,7 +194,7 @@ Consultez la section [Ajouter des résumés de transcription multimédia](/help/
 
 Pour chaque opportunité, vous pouvez prévisualiser, modifier, déployer, afficher en direct et restaurer les optimisations en périphérie.
 
->[!VIDEO](https://video.tv.adobe.com/v/3477986/?captions=fre_fr&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3477983/?learn=on&enablevpops)
 
 ### Prévisualiser
 
@@ -243,16 +256,16 @@ Si vous cliquez sur **Déployer les optimisations** avant d’avoir terminé la 
 
 Q : Que se passe-t-il lorsque le contenu est mis à jour à la source ?
 
-Nous diffusons la version optimisée de votre page à partir du cache tant que la page source sous-jacente n’a pas changé. Cependant, lorsque la source change pour la **restauration de la visibilité du contenu**, notre système s’actualise automatiquement afin que les agents IA reçoivent toujours le contenu le plus récent. En effet, nous utilisons les paramètres de durée de vie (TTL) du cache réduits (par ordre de minutes) afin que toute mise à jour de contenu sur votre site déclenche une nouvelle optimisation dans cette fenêtre. Pour les opportunités de contenu comme **Ajouter des résumés LLM**, Adobe Brand Visibility surveille les modifications apportées à la page source. Si une modification est détectée, nous suspendons l’optimisation et la signalons pour révision humaine afin d’éviter toute dérive du contenu entre la page visible par l’agent et la page visible par les personnes.Pour détecter les mises à jour, Adobe Brand Visibility s’appuie sur l’en-tête de réponse HTTP `Last-Modified` de la page source.À chaque optimisation d’une page, cet en-tête est vérifié afin de déterminer si le contenu source a changé depuis le déploiement de la suggestion.Si l’en-tête `Last-Modified` est absent, l’optimisation est ignorée, car il n’existe aucun signal fiable permettant de détecter que la page a été mise à jour.
+Nous diffusons la version optimisée de votre page à partir du cache tant que la page source sous-jacente n’a pas changé. Cependant, lorsque la source change pour la **restauration de la visibilité du contenu**, notre système s’actualise automatiquement afin que les agents IA reçoivent toujours le contenu le plus récent. En effet, nous utilisons les paramètres de durée de vie (TTL) du cache réduits (par ordre de minutes) afin que toute mise à jour de contenu sur votre site déclenche une nouvelle optimisation dans cette fenêtre. Pour les opportunités de contenu comme **Ajouter des résumés LLM**, Adobe Brand Visibility surveille les modifications apportées à la page source. Si une modification est détectée, nous suspendons l’optimisation et la signalons pour révision humaine afin d’éviter toute dérive du contenu entre la page visible par l’agent et la page visible par les personnes. Pour détecter les mises à jour, Adobe Brand Visibility s’appuie sur l’en-tête de réponse HTTP `Last-Modified` de la page source. À chaque optimisation d’une page, cet en-tête est vérifié afin de déterminer si le contenu source a changé depuis le déploiement de la suggestion. Si l’en-tête `Last-Modified` est absent, l’optimisation est ignorée, car il n’existe aucun signal fiable permettant de détecter que la page a été mise à jour.
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
 Q : Dois-je vider le cache mon CDN pour permettre les optimisations ?
 
-En général, non.La purge n’est nécessaire que si une politique de cache au niveau de votre CDN force la diffusion de contenu obsolète, contournant ainsi le service Optimize at Edge.Dans ce cas, une fois la suggestion déployée, videz le cache du CDN uniquement pour le trafic LLM.
+En général, non. La purge n’est nécessaire que si une politique de cache au niveau de votre CDN force la diffusion de contenu obsolète, contournant ainsi le service Optimize at Edge. Dans ce cas, une fois la suggestion déployée, videz le cache du CDN uniquement pour le trafic LLM.
 
 Q : La fonctionnalité Optimize at Edge est-elle réservée aux sites qui utilisent Adobe Edge Delivery Service (EDS) ?
 
-Non.Le service Optimize at Edge est indépendant du réseau CDN et fonctionne avec n’importe quelle architecture front-end, et pas seulement avec celles déployées sur la pile Adobe EDS.
+Non. Le service Optimize at Edge est indépendant du réseau CDN et fonctionne avec n’importe quelle architecture front-end, et pas seulement avec celles déployées sur la pile Adobe EDS.
 
 Q : En quoi le pré-rendu d’Optimize at Edge diffère-t-il du rendu côté serveur (SSR) traditionnel ?
 
@@ -260,11 +273,11 @@ Les deux résolvent différents problèmes et peuvent fonctionner ensemble. Le r
 
 Q. La fonctionnalité Restaurer la visibilité du contenu (c’est-à-dire le pré-rendu) est-elle considérée comme du cloaking ? Il semble qu’une version différente de la page soit diffusée aux agents d’IA.
 
-Non.Le pré-rendu permet aux agents d’IA de voir le même contenu que celui déjà visible par les personnes et les robots d’optimisation du moteur de recherche. De nombreux sites chargent du contenu significatif avec JavaScript, que les agents d’IA classiques n’exécutent pas, de sorte qu’ils peuvent ignorer de grandes parties de la page. Le pré-rendu produit un instantané statique qui capture le texte complet afin que les agents reçoivent les mêmes informations que les humains et les moteurs de recherche. Il **restaure** la parité de contenu pour les LLM ; il n’ajoute ni ne modifie le contenu factuel.
+Non. Le pré-rendu permet aux agents d’IA de voir le même contenu que celui déjà visible par les personnes et les robots d’optimisation du moteur de recherche. De nombreux sites chargent du contenu significatif avec JavaScript, que les agents d’IA classiques n’exécutent pas, de sorte qu’ils peuvent ignorer de grandes parties de la page. Le pré-rendu produit un instantané statique qui capture le texte complet afin que les agents reçoivent les mêmes informations que les humains et les moteurs de recherche. Il **restaure** la parité de contenu pour les LLM ; il n’ajoute ni ne modifie le contenu factuel.
 
 Q. Qu’en est-il des autres possibilités de contenu, telles que l’ajout de résumés compatibles avec LLM, où une nouvelle copie apparaît sur la page diffusée aux agents ? Est-ce du cloaking ?
 
-Non.Optimize at Edge n’introduit pas d’informations auxquelles les personnes et les robots d’exploration SEO ne peuvent pas accéder. Le service réorganise ou résume le contenu déjà existant sur la page afin que les agents d’IA puissent l’interpréter plus facilement. Lorsqu’une personne suit un lien à partir d’une réponse de l’IA vers votre site, elle peut toujours trouver les mêmes informations sous-jacentes sur la page active.
+Non. Optimize at Edge n’introduit pas d’informations auxquelles les personnes et les robots d’exploration SEO ne peuvent pas accéder. Le service réorganise ou résume le contenu déjà existant sur la page afin que les agents d’IA puissent l’interpréter plus facilement. Lorsqu’une personne suit un lien à partir d’une réponse de l’IA vers votre site, elle peut toujours trouver les mêmes informations sous-jacentes sur la page active.
 
 Q. Que se passe-t-il si je déploie des optimisations pour certaines URL de mon domaine, mais pas toutes ?
 

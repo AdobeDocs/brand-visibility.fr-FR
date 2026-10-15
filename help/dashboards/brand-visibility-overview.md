@@ -2,12 +2,10 @@
 title: Présentation de Brand Visibility
 description: Découvrez comment Brand Visibility mesure la visibilité de votre organisation dans les résultats de l’IA en fonction de la stratégie de prompts que vous avez configurée.
 source-git-commit: 996d3f49558b5955667946722be051805039634f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 100%
-
 ---
-
 
 # Présentation de Brand Visibility
 
@@ -72,7 +70,7 @@ Si vous passez à l’expérience améliorée vous remarquerez des mises à jour
 
 Le tableau suivant résume les modifications apportées aux mesures dans l’expérience améliorée de Présence de la marque.
 
-| Version d’essai | Expérience améliorée | Notes |
+| Version d’essai | Expérience améliorée | Remarques |
 |---|---|---|
 | **Score de visibilité** | **Visibilité de la marque** | Renommée. Visibilité de la marque mesure le pourcentage de prompts dans lesquels votre marque est mentionnée. |
 | **Mentions de la marque** | **Mentions** | Renommée. Calculée selon la même méthodologie que dans la version d’essai : chaque réponse est comptabilisée une fois si votre marque est mentionnée. |
@@ -86,7 +84,7 @@ Le tableau suivant résume les modifications apportées aux mesures dans l’exp
 
 L’organisation des prompts a également été mise à jour dans l’expérience améliorée.
 
-| Version d’essai | Expérience améliorée | Notes |
+| Version d’essai | Expérience améliorée | Remarques |
 |---|---|---|
 | **Catégories** | **Catégories** | Votre bibliothèque de prompts est toujours organisée selon des catégories. |
 | **Sujets** | **Sous-catégories** | Les sujets existants créés par les utilisateurs ou les utilisatrices deviennent des sous-catégories de leur catégorie. |

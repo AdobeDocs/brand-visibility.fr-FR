@@ -1,15 +1,14 @@
 ---
 source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '159'
 ht-degree: 100%
-
 ---
 # Fragments de code
 
 ## Vérifier le statut du routage dans Adobe Brand Visibility {#verify-routing-status-in-ui}
 
-Le statut du routage du trafic peut également être vérifié dans l’interface d’utilisation d’Adobe Brand Visibility.Accédez à **Configuration cliente** et sélectionnez l’onglet **Configuration du CDN**.
+Le statut du routage du trafic peut également être vérifié dans l’interface d’utilisation d’Adobe Brand Visibility. Accédez à **Configuration cliente** et sélectionnez l’onglet **Configuration du CDN**.
 
 ![Déployer des optimisations vers les agents IA — Terminé](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick.png)
 

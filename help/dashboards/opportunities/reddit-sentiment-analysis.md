@@ -20,7 +20,7 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1138'
 ht-degree: 100%
 ---
@@ -42,7 +42,7 @@ Elle analyse votre marque selon quatre critères :
 
 ## Fonctionnement
 
-Adobe Brand Visibility surveille les fils de discussion Reddit cités par les systèmes d’IA lorsqu’ils correspondent à des prompts inclus dans votre ensemble de prompts du tableau de bord de présence de la marque. Lorsque des fils de discussion cités sont détectés, il analyse ces fils et leurs commentaires afin d’identifier les mentions de marque, le sentiment, la part de voix et les citations d’IA.Il compare les performances de la marque avec d’autres sur le marché et identifie les moteurs du sentiment.
+Adobe Brand Visibility surveille les fils de discussion Reddit cités par les systèmes d’IA lorsqu’ils correspondent à des prompts inclus dans votre ensemble de prompts du tableau de bord de présence de la marque. Lorsque des fils de discussion cités sont détectés, il analyse ces fils et leurs commentaires afin d’identifier les mentions de marque, le sentiment, la part de voix et les citations d’IA. Il compare les performances de la marque avec d’autres sur le marché et identifie les moteurs du sentiment.
 
 Si aucun fil de discussion Reddit cité n’est détecté pour les prompts de votre ensemble de prompts, cette opportunité n’apparaîtra pas dans votre tableau de bord.
 

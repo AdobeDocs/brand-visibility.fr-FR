@@ -6,35 +6,42 @@ autotag-review: '2026-07-15T17:45:52.167Z'
 TQID: 'https://experienceleague.adobe.com/6D7Xe-ysQOSsNMONyart2HaTfdyQR64l0r3AeFNsOpI'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 388
+workflow-type: tm+mt
+source-wordcount: '388'
 ht-degree: 100%
-
 ---
-
 
 # Transfert de journaux : Cloudflare {#log-forwarding-cloudflare}
 
-Cette page explique comment transférer les journaux CDN de Cloudflare vers le compartiment S3 d’Adobe pour la collecte de données du trafic généré par l’IA agentique. Vous utiliserez la page de configuration du réseau CDN d’Adobe Brand Visibility pour l’intégration à Adobe Brand Visibility.Une fois le processus d’intégration terminé, suivez les étapes indiquées sur cette page pour configurer le transfert des journaux dans la console du tableau de bord Cloudflare.
+Cette page explique comment transférer les journaux CDN de Cloudflare vers le compartiment S3 d’Adobe pour la collecte de données du trafic généré par l’IA agentique. Vous utiliserez la page de configuration du réseau CDN d’Adobe Brand Visibility pour l’intégration à Adobe Brand Visibility. Une fois le processus d’intégration terminé, suivez les étapes indiquées sur cette page pour configurer le transfert des journaux dans la console du tableau de bord Cloudflare.
 
 ## Étape 1 : intégration dans Adobe Brand Visibility {#step-1}
 
-Sur la page Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/) :
+Sur la page Adobe Brand Visibility [https://abv.adobe.com/](https://abv.adobe.com/) :
 
-1. Accédez à la **Gestion des marques**.
+1. Accédez à **Gestion des marques**.
 
 1. Cliquez sur le libellé **CDN**.
 
@@ -85,7 +92,7 @@ Dans le tableau de bord [Cloudflare](https://dash.cloudflare.com/login), procéd
 
    Une fois les étapes ci-dessus terminées, sélectionnez **Continuer**.
 
-1. Pour prouver la propriété, Cloudflare enverra un fichier à la destination que vous avez désignée. Pour trouver le jeton, cliquez sur le bouton **Ouvrir** dans l’onglet **Vue d’ensemble** du fichier de vérification de la propriété. Copiez le jeton de propriété à partir de la page de configuration du CDN d’Adobe Brand Visibility, puis collez-le dans le tableau de bord Cloudflare pour vérifier votre accès au compartiment.Saisissez le jeton de propriété et sélectionnez **Continuer**.
+1. Pour prouver la propriété, Cloudflare enverra un fichier à la destination que vous avez désignée. Pour trouver le jeton, cliquez sur le bouton **Ouvrir** dans l’onglet **Vue d’ensemble** du fichier de vérification de la propriété. Copiez le jeton de propriété à partir de la page de configuration du CDN d’Adobe Brand Visibility, puis collez-le dans le tableau de bord Cloudflare pour vérifier votre accès au compartiment. Saisissez le jeton de propriété et sélectionnez **Continuer**.
 
    <!--![Ownership token](/help/overview/assets/log-forwarding/cloudflare/cloudflare-ownership-token.png)-->
 

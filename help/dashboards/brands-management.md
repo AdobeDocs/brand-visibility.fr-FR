@@ -2,16 +2,14 @@
 title: Gestion des marques
 description: Découvrez comment utiliser Gestion des marques pour créer des marques, configurer des marchés, gérer les URL et les connexions et organiser les prompts.
 source-git-commit: 298beffb28570abcd06cc760fa624826d8a6809d
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1121'
 ht-degree: 100%
-
 ---
-
 
 # Gestion des marques
 
-Gestion des marques vous permet de configurer et de gérer les marques que vous surveillez dans Adobe Brand Visibility.Sur cette page, vous pouvez créer des marques, configurer les marchés sur lesquels vous surveillez votre marque, gérer les sites web et les alias, organiser les prompts et suivre d’autres marques sur votre marché.
+Gestion des marques vous permet de configurer et de gérer les marques que vous surveillez dans Adobe Brand Visibility. Sur cette page, vous pouvez créer des marques, configurer les marchés sur lesquels vous surveillez votre marque, gérer les sites web et les alias, organiser les prompts et suivre d’autres marques sur votre marché.
 
 Chaque section Présence de la marque, Stratégie de prompts, Bibliothèque de prompts et Opportunité dans Adobe Brand Visibility est associée à une marque.
 
@@ -21,7 +19,7 @@ Chaque section Présence de la marque, Stratégie de prompts, Bibliothèque de p
 
 Une marque représente l’entreprise, le produit ou l’organisation que vous souhaitez surveiller dans les réponses générées par l’IA.
 
-Dans la version d’essai, vous allez créer une marque dans le cadre de l’intégration.Les éditions améliorées prennent en charge la création et la gestion de plusieurs marques à partir de Gestion des marques.
+Dans la version d’essai, vous allez créer une marque dans le cadre de l’intégration. Les éditions améliorées prennent en charge la création et la gestion de plusieurs marques à partir de Gestion des marques.
 
 Pour créer une marque :
 
@@ -63,14 +61,14 @@ Chaque URL possède l’un des états suivants :
 
 | Statut | Description |
 |---|---|
-| **Intégrée** | Le domaine a été enregistré auprès d’Adobe Brand Visibility.Adobe Brand Visibility peut analyser le contenu du site, générer des opportunités d’optimisation sur le site et connecter les fonctionnalités basées sur le réseau CDN telles que le trafic généré par l’IA agentique et le trafic de recommandation. |
-| **Site non enregistré** | L’URL est associée à la marque à des fins de suivi des citations uniquement.Adobe Brand Visibility n’analyse pas le contenu du site et ne génère pas d’opportunités sur le site tant que le domaine n’a pas été intégré. |
+| **Intégrée** | Le domaine a été enregistré auprès d’Adobe Brand Visibility. Adobe Brand Visibility peut analyser le contenu du site, générer des opportunités d’optimisation sur le site et connecter les fonctionnalités basées sur le réseau CDN telles que le trafic généré par l’IA agentique et le trafic de recommandation. |
+| **Site non enregistré** | L’URL est associée à la marque à des fins de suivi des citations uniquement. Adobe Brand Visibility n’analyse pas le contenu du site et ne génère pas d’opportunités sur le site tant que le domaine n’a pas été intégré. |
 
 ### Ajout d’une URL {#add-a-url}
 
 Ajoutez une URL pour associer un site web supplémentaire à votre marque.
 
-L’ajout d’une URL permet à Adobe Brand Visibility de reconnaître les citations et les mentions de ce site web dans le cadre de votre Présence de la marque.Cependant, l’ajout d’une URL ne suffit **pas** pour ajouter le domaine à l’analyse de contenu.
+L’ajout d’une URL permet à Adobe Brand Visibility de reconnaître les citations et les mentions de ce site web dans le cadre de votre Présence de la marque. Cependant, l’ajout d’une URL ne suffit **pas** pour ajouter le domaine à l’analyse de contenu.
 
 Voici quelques exemples :
 
@@ -92,13 +90,13 @@ Lorsqu’un domaine est intégré, Adobe Brand Visibility peut effectuer les op�
 * Identifier le trafic généré par l’IA agentique et le trafic de recommandation.
 * Mesurer l’impact des optimisations déployées.
 
-Avec la **version d’essai**, vous intégrez **un domaine** dans le cadre du processus d’activation et d’intégration.Ce domaine devient le principal site web utilisé pour l’analyse de contenu dans la version d’essai.
+Avec la **version d’essai**, vous intégrez **un domaine** dans le cadre du processus d’activation et d’intégration. Ce domaine devient le principal site web utilisé pour l’analyse de contenu dans la version d’essai.
 
-Dans l’**expérience améliorée**, vous pouvez intégrer des domaines supplémentaires à partir de l’onglet **URL**.Si une URL indique **Site non enregistré**, vous devez intégrer le domaine pour déverrouiller les fonctionnalités d’analyse sur site et d’optimisation.
+Dans l’**expérience améliorée**, vous pouvez intégrer des domaines supplémentaires à partir de l’onglet **URL**. Si une URL indique **Site non enregistré**, vous devez intégrer le domaine pour déverrouiller les fonctionnalités d’analyse sur site et d’optimisation.
 
 >[!NOTE]
 >
->Une URL peut être associée à une marque sans être intégrée.Dans cet état, Adobe Brand Visibility utilise l’URL pour le suivi des citations, mais l’analyse sur site, les opportunités d’optimisation et les fonctionnalités basées sur le CDN ne sont pas disponibles tant que le domaine n’a pas été intégré.
+>Une URL peut être associée à une marque sans être intégrée. Dans cet état, Adobe Brand Visibility utilise l’URL pour le suivi des citations, mais l’analyse sur site, les opportunités d’optimisation et les fonctionnalités basées sur le CDN ne sont pas disponibles tant que le domaine n’a pas été intégré.
 
 ## Gérer des connexions {#manage-connections}
 
@@ -118,7 +116,7 @@ Les connexions disponibles dépendent de l’URL sélectionnée.
 
 ![Boîte de dialogue Gérer les connexions avec les onglets Configuration du réseau CDN, Google Search Console et Analyse](/help/dashboards/assets/brands-management-manage-connections-modal.png)
 
-### Configuration du réseau CDN {#cdn-configuration}
+### Configuration du CDN {#cdn-configuration}
 
 Configurez votre CDN pour activer les fonctionnalités d’analyse du site web et de trafic d’IA.
 
@@ -126,15 +124,15 @@ Configurez votre CDN pour activer les fonctionnalités d’analyse du site web e
 
 * Vérifier qu’Adobe Brand Visibility peut accéder à vos pages publiques.
 * Configurer le transfert des journaux CDN pour activer les informations sur le trafic généré par l’IA agentique et le trafic de recommandation.
-* Configurer le routage pour prendre en charge les déploiements d’optimisation basée sur le réseau Edge.Pour plus d’informations, consultez la page [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md).
+* Configurer le routage pour prendre en charge les déploiements d’optimisation basée sur le réseau Edge. Pour plus d’informations, consultez la page [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md).
 
-Le statut de la connexion et la progression de la configuration s’affichent pour chaque fonctionnalité.Pour plus d’informations, consultez [Transfert du journal BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md).
+Le statut de la connexion et la progression de la configuration s’affichent pour chaque fonctionnalité. Pour plus d’informations, consultez [Transfert du journal BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md).
 
 ### Google Search Console {#google-search-console}
 
 Connectez la Google Search Console pour enrichir Adobe Brand Visibility avec les données de performances de recherche.
 
-Une fois votre compte connecté, Adobe Brand Visibility peut utiliser les mesures de la Google Search Console pour fournir un contexte supplémentaire pour les opportunités d’optimisation et les performances de recherche.Pour plus d’informations, consultez la section [Google Search Console](/help/dashboards/customer-configuration.md#google-console).
+Une fois votre compte connecté, Adobe Brand Visibility peut utiliser les mesures de la Google Search Console pour fournir un contexte supplémentaire pour les opportunités d’optimisation et les performances de recherche. Pour plus d’informations, consultez la section [Google Search Console](/help/dashboards/customer-configuration.md#google-console).
 
 ### Analytics {#analytics}
 
@@ -151,13 +149,13 @@ Les intégrations de fournisseurs d’analyse permettent de créer des rapports 
 
 Les alias représentent d’autres noms de marque qui peuvent apparaître dans les réponses générées par l’IA.
 
-Par exemple, vous pouvez configurer des abréviations, des noms de produits ou des variations de marque couramment utilisées comme alias.Les mentions de ces alias sont attribuées à la marque parent lors du calcul de la présence de la marque.
+Par exemple, vous pouvez configurer des abréviations, des noms de produits ou des variations de marque couramment utilisées comme alias. Les mentions de ces alias sont attribuées à la marque parent lors du calcul de la présence de la marque.
 
 ![Onglet Alias de marque n’affichant aucun alias configuré](/help/dashboards/assets/brands-management-aliases.png)
 
 ## Gérer les catégories {#manage-categories}
 
-Les catégories organisent les prompts d’une marque sur ses marchés.Elles fournissent un moyen cohérent d’organiser, de filtrer et de générer des rapports sur les prompts associés, quel que soit le marché sur lequel ils sont suivis.
+Les catégories organisent les prompts d’une marque sur ses marchés. Elles fournissent un moyen cohérent d’organiser, de filtrer et de générer des rapports sur les prompts associés, quel que soit le marché sur lequel ils sont suivis.
 
 Chaque catégorie contient un ensemble de prompts regroupés par un thème commun.
 
@@ -184,7 +182,7 @@ Pour créer une catégorie :
 
 >[!NOTE]
 >
->Les catégories sont disponibles dans les expériences d’essai et améliorées.Dans l’expérience améliorée, les **rubriques** sont renommées **sous-catégories**.Les rubriques existantes sont conservées et apparaissent sous forme de sous-catégories dans leur catégorie correspondante après la mise à niveau.
+>Les catégories sont disponibles dans les expériences d’essai et améliorées. Dans l’expérience améliorée, les **rubriques** sont renommées **sous-catégories**. Les rubriques existantes sont conservées et apparaissent sous forme de sous-catégories dans leur catégorie correspondante après la mise à niveau.
 
 ![Onglet Gérer vos catégories avec une liste de catégories, des nombres de prompts et des marchés](/help/dashboards/assets/brands-management-categories.png)
 

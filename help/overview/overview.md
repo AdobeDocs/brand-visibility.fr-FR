@@ -1,31 +1,36 @@
 ---
 title: Vue d’ensemble d’Adobe Brand Visibility
-description: Découvrez comment Adobe Brand Visibility (anciennement LLM Optimizer) améliore la visibilité de la marque dans la recherche optimisée par l’IA.Effectuez le suivi des mentions, des citations et des informations. Commencez dès aujourd’hui à optimiser votre engagement et votre influence.
+description: Découvrez comment Adobe Brand Visibility (anciennement LLM Optimizer) améliore la visibilité de la marque dans la recherche optimisée par l’IA. Effectuez le suivi des mentions, des citations et des informations. Commencez dès aujourd’hui à optimiser votre engagement et votre influence.
 feature: Onboarding
 autotag-review: '2026-07-15T18:10:25.350Z'
 TQID: 'https://experienceleague.adobe.com/C-54mDBaDgmIWPOrLhkeUHlK1cXMbX0kRNrJZTC--4c'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: c898dfb2-0885-42fb-b2af-b2d756752646
+    internal-label: Best practices
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+    internal-label: Getting started
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+    internal-label: Content strategy
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 671
+workflow-type: tm+mt
+source-wordcount: '681'
 ht-degree: 100%
-
 ---
-
 
 # Vue d’ensemble d’Adobe Brand Visibility
 
 <!--
->[!VIDEO](https://video.tv.adobe.com/v/3492473/?captions=fre_fr&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492471/?learn=on){transcript=true}
 
 -->
 
@@ -39,11 +44,11 @@ Cette page présente tout ce que vous devez savoir sur Adobe Brand Visibility av
 
 >[!NOTE]
 >
-> LLM Optimizer est désormais Adobe Brand Visibility, qui associe les fonctionnalités d’optimisation d’Adobe à l’intelligence du marché de Semrush dans un seul workflow.Les clientes et clients peuvent désormais passer facilement de la compréhension des lacunes de visibilité de l’IA à la hiérarchisation des opportunités et au déploiement d’optimisations qui améliorent la visibilité de la marque.
+> LLM Optimizer est désormais Adobe Brand Visibility, qui associe les fonctionnalités d’optimisation d’Adobe à l’intelligence du marché de Semrush dans un seul workflow. Les clientes et clients peuvent désormais passer facilement de la compréhension des lacunes de visibilité de l’IA à la hiérarchisation des opportunités et au déploiement d’optimisations qui améliorent la visibilité de la marque.
 
 ## Qu’est-ce qu’Adobe Brand Visibility ?
 
-Adobe Brand Visibility est une application axée sur l’IA générative dédiée à la GEO (optimisation de moteurs génératifs), conçue pour aider les marques à améliorer leur visibilité, l’exactitude des informations les concernant et leur influence dans les environnements de recherche optimisée par l’IA.Elle fournit des informations sur la présence de la marque dans les réponses générées par l’IA, propose des recommandations concrètes pour améliorer le contenu et automatise les correctifs d’optimisation.
+Adobe Brand Visibility est une application axée sur l’IA générative dédiée à la GEO (optimisation de moteurs génératifs), conçue pour aider les marques à améliorer leur visibilité, l’exactitude des informations les concernant et leur influence dans les environnements de recherche optimisée par l’IA. Elle fournit des informations sur la présence de la marque dans les réponses générées par l’IA, propose des recommandations concrètes pour améliorer le contenu et automatise les correctifs d’optimisation.
 
 ## Quelles sont les fonctionnalités d’Adobe Brand Visibility ?
 
@@ -66,7 +71,7 @@ L’optimisation des LLM devient de plus en plus importante :
 
 ## À qui s’adresse Adobe Brand Visibility ?
 
-La GEO (optimisation des moteurs génératifs) est transversale par nature.Adobe Brand Visibility est conçu dans cet objectif pour les différents personas mentionnés ci-après :
+La GEO (optimisation des moteurs génératifs) est transversale par nature. Adobe Brand Visibility est conçu dans cet objectif pour les différents personas mentionnés ci-après :
 
 * Les **responsables marketing** mesurent la visibilité de la marque et l’efficacité des campagnes dans la recherche optimisée par l’IA.
 * Les **analystes SEO** effectuent le suivi des mentions de la marque, des références et d’autres informations pour orienter la stratégie de contenu.

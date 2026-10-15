@@ -22,7 +22,7 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1041'
 ht-degree: 100%
 ---
@@ -44,7 +44,7 @@ Elle présente quatre mesures clés :
 
 ## Fonctionnement
 
-Adobe Brand Visibility identifie les URL les plus citées apparaissant dans les réponses générées par l’IA pour les prompts de l’ensemble de prompts de votre tableau de bord de présence de la marque. Il analyse ces pages en fonction des mentions de marque, du sentiment, de la part de voix et des citations de l’IA.Il compare les performances de votre marque par rapport à d’autres sur le marché, identifie les rubriques récurrentes et génère des recommandations pour combler les lacunes de perception sur les pages qui comptent le plus pour les systèmes d’IA.
+Adobe Brand Visibility identifie les URL les plus citées apparaissant dans les réponses générées par l’IA pour les prompts de l’ensemble de prompts de votre tableau de bord de présence de la marque. Il analyse ces pages en fonction des mentions de marque, du sentiment, de la part de voix et des citations de l’IA. Il compare les performances de votre marque par rapport à d’autres sur le marché, identifie les rubriques récurrentes et génère des recommandations pour combler les lacunes de perception sur les pages qui comptent le plus pour les systèmes d’IA.
 
 Si aucune URL citée n’est détectée pour les prompts de votre ensemble de prompts, cette opportunité n’apparaîtra pas dans votre tableau de bord.
 

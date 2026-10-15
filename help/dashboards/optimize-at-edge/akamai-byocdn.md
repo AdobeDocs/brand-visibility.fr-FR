@@ -6,25 +6,32 @@ autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
-workflow-type: ht
-source-wordcount: 1252
+workflow-type: tm+mt
+source-wordcount: '1252'
 ht-degree: 100%
-
 ---
-
 
 # Akamai (BYOCDN)
 
@@ -47,7 +54,7 @@ Il existe deux façons de configurer Akamai pour Optimize at Edge :
 
 ## Option 1 : configuration guidée dans Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3497589/?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
 
 La configuration guidée nécessite un client d’API Akamai EdgeGrid dans votre propre compte Akamai, avec un accès **Property Manager (PAPI) — READ-WRITE** au groupe et au contrat de la propriété cible et l’autorisation d’activer les versions de propriété sur les environnements d’évaluation et de production Akamai. Adobe Brand Visibility utilise ces informations d’identification uniquement pour la configuration et ne les stocke pas.
 
@@ -90,7 +97,7 @@ Suivez les étapes ci-après pour configurer manuellement les règles d’Akamai
 
 La règle Akamai Property Manager suivante redirige le trafic des pages HTML agentiques vers Edge Optimize. La configuration contient les étapes suivantes :
 
-### 1.Définir les critères de routage (correspondance de l’agent utilisateur et du trafic HTML)
+### &#x200B;1. Définir les critères de routage (correspondance de l’agent utilisateur et du trafic HTML)
 
 Définir le routage pour les agents utilisateurs suivants :
 
@@ -112,7 +119,7 @@ Définir le routage pour les agents utilisateurs suivants :
 
 ![Définir les critères de routage](/help/assets/optimize-at-edge/akamai-step1-routing.png)
 
-### 2.Définir l’origine et le comportement SSL
+### &#x200B;2. Définir l’origine et le comportement SSL
 
 Définir l’origine comme `live.edgeoptimize.net` et faire correspondre le SAN à `*.edgeoptimize.net`
 
@@ -122,17 +129,17 @@ Définir l’origine comme `live.edgeoptimize.net` et faire correspondre le SAN 
 
 ![Définir l’origine et le comportement SSL](/help/assets/optimize-at-edge/akamai-step2-origin.png)
 
-### 3.Définir la variable de clé de cache
+### &#x200B;3. Définir la variable de clé de cache
 
 Définir la variable de clé de cache `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` sur `LLMCLIENT=TRUE;X_FORWARDED_HOST={{builtin.AK_HOST}}`
 
 ![Définir la variable de clé de cache](/help/assets/optimize-at-edge/akamai-step3-cachekey.png)
 
-### 4.Règles de mise en cache
+### &#x200B;4. Règles de mise en cache
 
 ![Règles de mise en cache](/help/assets/optimize-at-edge/akamai-step4-rules.png)
 
-### 5.Modifier les en-têtes des requêtes entrantes
+### &#x200B;5. Modifier les en-têtes des requêtes entrantes
 
 Définissez les en-têtes de requête entrante suivants :
 `x-edgeoptimize-api-key` à la clé API récupérée depuis Adobe Brand Visibility
@@ -151,25 +158,25 @@ Définissez les en-têtes de requête entrante suivants :
 >
 >Placez également sur la liste autorisée l’agent utilisateur `*AdobeEdgeOptimize/1.0*` et l’en-tête `x-edgeoptimize-fetcher-key` dans Akamai Bot Manager.
 
-### 6.Modifier les en-têtes des réponses entrantes
+### &#x200B;6. Modifier les en-têtes des réponses entrantes
 
 ![Modifier les en-têtes de réponse entrante](/help/assets/optimize-at-edge/akamai-step6-response.png)
 
-### 7.Modification de l’ID de cache
+### &#x200B;7. Modification de l’ID de cache
 
 ![Modification de l’ID de cache](/help/assets/optimize-at-edge/akamai-step7-cacheid.png)
 
-### 8.Modifier les en-têtes des requêtes sortantes
+### &#x200B;8. Modifier les en-têtes des requêtes sortantes
 
 Définir l’en-tête `x-forwarded-host` sur `{{builtin.AK_HOST}}`
 
 ![Modifier les en-têtes des requêtes entrantes](/help/assets/optimize-at-edge/akamai-step8-outgoing-request.png)
 
-### 9.Basculement du site
+### &#x200B;9. Basculement du site
 
 La configuration de basculement de site comporte deux parties : le comportement de basculement (configuré dans la règle principale de routage Optimisation à la périphérie) et une règle d’en-tête de test de basculement distincte.
 
-#### 9a.Comportement de basculement de site (dans la règle de transmission principale d’Optimize at Edge)
+#### 9a. Comportement de basculement de site (dans la règle de transmission principale d’Optimize at Edge)
 
 Dans la règle de routage Optimize at Edge principale, créez une règle enfant nommée **Comportement de basculement de site**. Définissez-la sur **Ne correspond à aucun** et ajoutez les critères suivants :
 
@@ -198,7 +205,7 @@ Ajoutez l’en-tête de requête `x-edgeoptimize-request` avec la valeur `fo` vi
 
 ![Comportements de basculement](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
 
-#### 9b.Règle d’en-tête de test de basculement (règle apparentée)
+#### 9b. Règle d’en-tête de test de basculement (règle apparentée)
 
 >[!IMPORTANT]
 >
@@ -230,7 +237,7 @@ Le basculement de site garantit que si Edge Optimize renvoie une erreur `4XX` ou
 
 Une fois la configuration terminée, vérifiez que le trafic des robots est acheminé vers Edge Optimize et que le trafic humain n’est pas affecté.
 
-**1.Tester le trafic de robots (doit être optimisé)**
+**1. Tester le trafic de robots (doit être optimisé)**
 
 Simulez une requête de robot d’IA à l’aide d’une chaîne utilisateur-agent :
 
@@ -246,7 +253,7 @@ Une réponse réussie inclut l’en-tête `x-edgeoptimize-request-id`, confirman
 < x-edgeoptimize-request-id: 50fce12d-0519-4fc6-af78-d928785c1b85
 ```
 
-**2.Tester le trafic humain (ne devrait PAS être affecté)**
+**2. Tester le trafic humain (ne devrait PAS être affecté)**
 
 Simulez une requête régulière de navigateur humain :
 
@@ -257,7 +264,7 @@ curl -svo /dev/null https://www.example.com/page.html \
 
 La réponse ne doit **pas** contenir l’en-tête `x-edgeoptimize-request-id`. Le contenu de la page et le temps de réponse doivent rester identiques à avant l’activation de l’option Optimize at Edge.
 
-**3.Comment différencier les deux scénarios**
+**3. Comment différencier les deux scénarios**
 
 | En-tête | Trafic de robots (optimisé) | Trafic humain (non affecté) |
 |---|---|---|

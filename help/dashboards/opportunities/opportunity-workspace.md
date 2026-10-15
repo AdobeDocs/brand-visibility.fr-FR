@@ -2,18 +2,16 @@
 title: Espace de travail des opportunités
 description: Découvrez comment utiliser Espace de travail des opportunités pour planifier, exécuter et suivre les initiatives d’optimisation de la visibilité dans les réponses de l’IA et mesurer les résultats avec le moteur de mesure de l’impact.
 source-git-commit: d06acac997675bce05c7e314f9a5a3916343f065
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '492'
 ht-degree: 100%
-
 ---
-
 
 # Espace de travail des opportunités
 
 Espace de travail des opportunités est l’interface à partir de laquelle vous pouvez planifier, exécuter et suivre des initiatives d’optimisation de la visibilité dans les réponses de l’IA.
 
-Une initiative d’optimisation est représentée sous la forme d’une **stratégie**, qui regroupe les opportunités associées autour d’un objectif d’optimisation commun.Les stratégies fournissent un espace de travail unique pour organiser le travail, attribuer les responsabilités, suivre la progression et mesurer les résultats.
+Une initiative d’optimisation est représentée sous la forme d’une **stratégie**, qui regroupe les opportunités associées autour d’un objectif d’optimisation commun. Les stratégies fournissent un espace de travail unique pour organiser le travail, attribuer les responsabilités, suivre la progression et mesurer les résultats.
 
 Espace de travail des opportunités prend en charge les workflows d’optimisation automatisés et manuels, ce qui permet aux équipes de gérer les efforts d’optimisation des opportunités sur site et hors site.
 
@@ -50,7 +48,7 @@ Espace de travail des opportunités prend en charge trois workflows d’optimisa
 
 Pour les types d’opportunité pris en charge, tels que **Récupérer la visibilité du contenu (RVC)**, Espace de travail des opportunités fournit un workflow d’optimisation entièrement automatisé.
 
-Lorsque vous déployez une opportunité RVC à partir de la page **Opportunités**, Adobe Brand Visibility crée automatiquement une stratégie dans Espace de travail des opportunités.La stratégie inclut l’objectif d’optimisation, les URL associées, les prompts surveillés, l’objectif d’optimisation et les mesures de base.
+Lorsque vous déployez une opportunité RVC à partir de la page **Opportunités**, Adobe Brand Visibility crée automatiquement une stratégie dans Espace de travail des opportunités. La stratégie inclut l’objectif d’optimisation, les URL associées, les prompts surveillés, l’objectif d’optimisation et les mesures de base.
 
 À mesure que l’optimisation progresse, Espace de travail des opportunités met automatiquement à jour la stratégie et suit chaque étape du cycle de vie de l’optimisation :
 
@@ -59,7 +57,7 @@ Lorsque vous déployez une opportunité RVC à partir de la page **Opportunités
 * Mesure de l’impact
 * Expérience terminée
 
-Une fois que suffisamment de données post-déploiement ont été collectées, le moteur de mesure de l’impact mesure les résultats de l’optimisation et affiche les principaux résultats directement dans la stratégie, y compris les améliorations apportées aux mesures telles que la visibilité du contenu et le taux de citation.Consultez la section [Moteur de mesure de l’impact](/help/dashboards/opportunities/impact-measurement-engine.md) pour plus d’informations sur le fonctionnement de cette mesure.
+Une fois que suffisamment de données post-déploiement ont été collectées, le moteur de mesure de l’impact mesure les résultats de l’optimisation et affiche les principaux résultats directement dans la stratégie, y compris les améliorations apportées aux mesures telles que la visibilité du contenu et le taux de citation. Consultez la section [Moteur de mesure de l’impact](/help/dashboards/opportunities/impact-measurement-engine.md) pour plus d’informations sur le fonctionnement de cette mesure.
 
 ### Création et gestion manuelles des stratégies
 
@@ -82,4 +80,4 @@ Espace de travail des opportunités peut également servir à coordonner les eff
 
 Créez une stratégie autour d’une affirmation ou d’une recommandation spécifique et utilisez Espace de travail des opportunités pour organiser le travail, attribuer les responsabilités et surveiller la progression des tâches des différentes équipes.
 
-Comme ces optimisations se produisent en dehors de vos propriétés numériques, Adobe Brand Visibility ne mesure pas automatiquement les résultats de l’optimisation.Espace de travail des opportunités fournit un emplacement centralisé pour coordonner l’exécution et suivre manuellement la progression.
+Comme ces optimisations se produisent en dehors de vos propriétés numériques, Adobe Brand Visibility ne mesure pas automatiquement les résultats de l’optimisation. Espace de travail des opportunités fournit un emplacement centralisé pour coordonner l’exécution et suivre manuellement la progression.

@@ -22,7 +22,7 @@ topic_v2:
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
     internal-label: Content strategy
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1251'
 ht-degree: 100%
 ---
@@ -46,7 +46,7 @@ Elle analyse votre marque selon six critères :
 
 ## Fonctionnement
 
-Adobe Brand Visibility surveille les vidéos YouTube citées par les systèmes d’IA pour les prompts de l’ensemble des prompts du tableau de bord Présence de la marque. Lorsque des vidéos citées sont détectées, il analyse ces vidéos et leurs commentaires afin d’identifier les mentions de marque, le sentiment, la part de voix et les citations d’IA.Il compare la performance de votre marque par rapport à celle d’autres marques sur me marché et des marques associées, identifie les sujets récurrents qui alimentent le sentiment et génère des recommandations pour améliorer la perception.
+Adobe Brand Visibility surveille les vidéos YouTube citées par les systèmes d’IA pour les prompts de l’ensemble des prompts du tableau de bord Présence de la marque. Lorsque des vidéos citées sont détectées, il analyse ces vidéos et leurs commentaires afin d’identifier les mentions de marque, le sentiment, la part de voix et les citations d’IA. Il compare la performance de votre marque par rapport à celle d’autres marques sur me marché et des marques associées, identifie les sujets récurrents qui alimentent le sentiment et génère des recommandations pour améliorer la perception.
 
 Si aucune vidéo YouTube n’est citée en réponse aux invites de référence, cette opportunité n’apparaîtra pas dans votre tableau de bord.
 
@@ -163,7 +163,7 @@ Les citations d’IA indiquent combien de réponses d’IA ont cité une vidéo 
 
 **Comment les autres marques présentes sur le marché sont-elles identifiées ?**
 
-Les autres marques du marché sont identifiées automatiquement en fonction du secteur de votre marque et des marques les plus fréquemment co-mentionnées dans le contenu analysé.Vous pouvez sélectionner manuellement jusqu’à cinq marques pour les comparer dans le graphique de suivi du marché.
+Les autres marques du marché sont identifiées automatiquement en fonction du secteur de votre marque et des marques les plus fréquemment co-mentionnées dans le contenu analysé. Vous pouvez sélectionner manuellement jusqu’à cinq marques pour les comparer dans le graphique de suivi du marché.
 
 **À quelle fréquence l’analyse est-elle mise à jour ?**
 
