@@ -27,9 +27,9 @@ topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
 source-git-commit: 949dd9469d14fc81a231996fbec702a42bca5a18
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '3369'
-ht-degree: 95%
+ht-degree: 100%
 ---
 
 # Notes de mise à jour
@@ -41,14 +41,14 @@ Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonct
 **Nouveautés :**
 
 * **Affirmations sur la marque**
-  * **Rechercher dans toutes les revendications** - Dans les revendications de marque, recherchez le texte de la revendication dans la liste Toutes les revendications, avec des nombres, des filtres et une pagination synchronisés, afin de pouvoir accéder directement à une revendication spécifique.
+  * **Rechercher dans toutes les allégations** : dans les allégations de marque, recherchez le texte de l’allégation dans la liste Toutes les allégations, avec des nombres, des filtres et une pagination synchronisés, afin de pouvoir accéder directement à une allégation spécifique.
 * **Visibilité IA**
-  * **Sélection des invites avant le suivi** - Lorsque vous effectuez le suivi d’une rubrique dans la visibilité de l’IA, vous pouvez désormais sélectionner les invites individuelles à ajouter au lieu d’ajouter automatiquement chaque invite. De ce fait, le suivi ne couvre que les invites souhaitées.
+  * **Sélectionner les prompts avant le suivi** : lorsque vous effectuez le suivi d’une rubrique dans la visibilité de l’IA, vous pouvez désormais sélectionner les prompts individuels à ajouter au lieu d’ajouter automatiquement chaque prompt. Le suivi ne couvre donc que les prompts de votre choix.
 * **Stratégie de prompts**
-  * **Actions de suggestion plus sûres** - Sur les cartes de suggestion de stratégie d’invite, le Suivi de toutes les suggestions apparaît désormais avant l’Ignorer, de sorte que vous êtes moins susceptible d’ignorer une suggestion par accident.
+  * **Actions de suggestion plus sécurisées** : sur les cartes de suggestion de stratégie de prompts, l’option Tout suivre apparaît désormais avant Ignorer. Vous êtes donc moins susceptible d’ignorer une suggestion par accident.
 * **Bibliothèque de prompts**
-  * **Progression plus claire en arrière-plan** - Les imports, écritures et suppressions d&#39;invite affichent désormais un statut plus fiable tandis que le travail se poursuit en arrière-plan, vous permettant de déterminer si vos modifications sont toujours en cours de traitement ou si elles sont terminées.
-  * **Suppression plus sûre des invites** - La confirmation de suppression vous avertit désormais que les données historiques seront définitivement supprimées et une carte de commentaires repensée vous permet éventuellement d&#39;expliquer pourquoi vous supprimez, afin que vous sachiez ce que vous abandonnez avant de confirmer
+  * **Progression plus claire en arrière-plan** : les imports, écritures et suppressions de prompts affichent désormais un statut plus fiable tandis que le travail se poursuit en arrière-plan, vous permettant de déterminer si vos modifications sont toujours en cours de traitement ou si elles sont terminées.
+  * **Suppression plus sécurisée des prompts** : La confirmation de suppression vous avertit désormais que les données historiques seront définitivement supprimées et une carte de commentaires repensée vous permet éventuellement d’expliquer votre suppression, afin que vous sachiez ce que vous perdez avant de confirmer.
 
 
 ## 2026-10-03
@@ -237,7 +237,7 @@ Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonct
 **Nouveautés :**
 
 * **Expérience axée sur la marque - Désormais en disponibilité générale** : les nouvelles clientes et les nouveaux clients disposent par défaut de l’interface d’utilisation axée sur la marque avec une configuration axée sur l’intégration. Consultez [Expérience axée sur la marque](/help/overview/quick-start.md#brand-centric-experience).
-* **[Intégration d’Adobe Analytics &#x200B;](/help/dashboards/adobe-analytics-integration.md) - Désormais en disponibilité générale** : les clientes et clients payants peuvent connecter Adobe Analytics pour mesurer le trafic de recommandation et l’impact commercial.
+* **[Intégration d’Adobe Analytics ](/help/dashboards/adobe-analytics-integration.md) - Désormais en disponibilité générale** : les clientes et clients payants peuvent connecter Adobe Analytics pour mesurer le trafic de recommandation et l’impact commercial.
 * **Expérience d’essai mise à jour** : un chemin guidé pour déployer des optimisations sur 10 URL pour un type d’opportunité ; les autres opportunités sont floutées pour les clientes et clients payants. Consultez [Démarrage rapide](/help/overview/quick-start.md).
 * **Notifications** : une notification sous forme de cloche in-app vous avertit lorsque les optimisations sont mises en ligne.
 
@@ -304,7 +304,7 @@ Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonct
 * **Mise à jour de la terminologie de l&#39;interface d’utilisation : « Région » devient « Marché »** : terminologie mise à jour dans l’ensemble de l’interface d’utilisation.
 * **Vérifications automatiques de la configuration CDN** : vérification du blocage de l’accès aux pages, avec des recommandations guidées. Consultez [Vue d’ensemble du transfert de journaux avec BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md).
 * **Filtrage plus intelligent du type d’appareil pour le trafic de recommandation LLM** : les filtres s&#39;ajustent désormais dynamiquement en fonction des données disponibles. Consultez [Trafic de recommandation](/help/dashboards/referral-traffic.md).
-* **Info-bulles d’aide contextuelle pour[&#x200B; Trafic de recommandation](/help/dashboards/referral-traffic.md)** : info-bulles d’aide intégrées ajoutées pour des explications rapides.
+* **Info-bulles d’aide contextuelle pour[ Trafic de recommandation](/help/dashboards/referral-traffic.md)** : info-bulles d’aide intégrées ajoutées pour des explications rapides.
 * **Nouvelle expérience d’analyse Wikipédia (optimisation hors site)** : une interface d’utilisation dédiée pour améliorer la présence sur Wikipédia, avec des onglets Détails de l’article, Comparaison du marché et Suggestions. Consultez [Analyse Wikipédia](/help/dashboards/opportunities/wikipedia-analysis.md).
 * **Contrôle d’accès de base (clientes et clients payants uniquement)** : contrôle d’accès utilisant les profils d’utilisateur et d’utilisatrice IMS, disponible pour les clientes et clients payants sur demande. Consultez [Contrôle d’accès](/help/dashboards/access-control.md).
 
