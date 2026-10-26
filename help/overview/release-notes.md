@@ -26,15 +26,33 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 949dd9469d14fc81a231996fbec702a42bca5a18
-workflow-type: ht
-source-wordcount: '3369'
-ht-degree: 100%
+source-git-commit: 8e3bbe89acd73a3ae67b81b39c44d53e326222ec
+workflow-type: tm+mt
+source-wordcount: '3516'
+ht-degree: 96%
 ---
 
 # Notes de mise à jour
 
 Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonctionnalités, des améliorations et des correctifs. Consultez les notes de mise à jour ci-dessous pour découvrir les modifications apportées à chaque version.
+
+## 2026-10-23
+
+**Nouveautés :**
+
+* **Bibliothèque de prompts**
+  * **Balises personnalisées pour les clients payants** - Les balises personnalisées de la bibliothèque d’invites sont désormais disponibles pour tous les clients Adobe Brand Visibility payants. Vous pouvez ainsi baliser les invites pour organiser les bibliothèques d’invites volumineuses autour de votre propre taxonomie.
+* **Opportunités et espace de travail des opportunités**
+  * **Notifications de fin d’expérience** - Dans Opportunity Workspace, vous êtes maintenant averti(e) de la fin d’une expérience, avec un lien menant directement à ses résultats, vous n’avez pas à vérifier constamment.
+
+## Correctifs
+
+* Correction de l’altération des hiérarchies de balises imbriquées dans les fichiers CSV de bibliothèque d’invites par le codage de feuille de calcul.
+* Correction de l’utilisation de l’Inspecteur d’URL avec une marque incorrecte pour les requêtes provenant de sites régionaux qui partagent un nom d’hôte.
+* Correction des opportunités de synthèse qui affichaient un filtrage et un comptage d’URL à potentiel élevé incorrects, et suppression de la limite d’affichage sur la liste. Les limites de déploiement et de restauration comptent désormais les URL uniques.
+* Correction des suggestions restaurées dans le Workspace d’opportunités qui revenaient incorrectement au statut Fixe.
+* Plusieurs correctifs de localisation.
+
 
 ## 2026-10-09
 
