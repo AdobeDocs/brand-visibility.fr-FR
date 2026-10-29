@@ -359,7 +359,7 @@ Une fois la mise à jour terminée, la boîte de dialogue indique le nombre d’
 
 ![Boîte de dialogue Attribuer des balises avec une balise sélectionnée pour 4 invites](/help/dashboards/assets/brands-management-tags-assign-tags.png)
 
-![ Boîte de dialogue Balises mises à jour indiquant le nombre d’invites mises à jour, inchangées et ayant échoué](/help/dashboards/assets/brands-management-tags-assign-tags-result.png)
+![&#x200B; Boîte de dialogue Balises mises à jour indiquant le nombre d’invites mises à jour, inchangées et ayant échoué](/help/dashboards/assets/brands-management-tags-assign-tags-result.png)
 
 #### Filtrer les invites par balise {#filter-prompts-by-tag}
 
