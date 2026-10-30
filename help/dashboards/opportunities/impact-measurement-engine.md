@@ -19,7 +19,7 @@ Pour les types d’opportunité pris en charge, tels que **Récupérer la Visibi
 1. Compare les résultats avant et après l’optimisation.
 1. Génère une analyse d’impact dans l’espace de travail des opportunités.
 
-Ce workflow fournit une expérience d’optimisation de bout en bout, depuis la recommandation jusqu’à l’impact mesurable, avec un effort manuel minimal. [Voir la présentation de la démonstration](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work).
+Ce workflow fournit une expérience d’optimisation de bout en bout, depuis la recommandation jusqu’à l’impact mesurable, avec un effort manuel minimal. [Voir la présentation de la démonstration](https://experienceleague.adobe.com/fr/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work).
 
 ![Carte de stratégie dans l’espace de travail des opportunités présentant les résultats clés et le processus d’optimisation pour une stratégie de récupération de visibilité du contenu terminée](/help/dashboards/opportunities/assets/impact-measurement-engine-overview.png)
 
