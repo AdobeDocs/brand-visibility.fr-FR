@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 84fb5f9c8c30ef1d8f781350e8891b17b62c46bf
 workflow-type: tm+mt
-source-wordcount: '1234'
-ht-degree: 100%
+source-wordcount: '1365'
+ht-degree: 83%
 ---
 
 # Démarrage rapide
@@ -52,14 +52,50 @@ Le processus d’intégration commence par votre domaine et le nom de votre marq
 
 ### Autoriser Adobe Brand Visibility à accéder aux pages publiques
 
-Pour fournir un contenu précis et des recommandations techniques, Adobe Brand Visibility doit pouvoir accéder à vos pages destinées au public. Pour ce faire, un robot d’exploration interne sécurisé (agent utilisateur Spacecat/1.0) est utilisé.
+Pour fournir un contenu précis et des recommandations techniques, Adobe Brand Visibility doit pouvoir accéder à vos pages destinées au public. Pour ce faire, un robot d&#39;exploration interne sécurisé (agent utilisateur Spacecat/1.0) et le service d’IA dédiée au contenu permettent d’y parvenir.
 
-Configuration requise :
+Le service IA dédiée au contenu analyse le contenu accessible au public afin de créer une base de connaissances qui alimente des fonctionnalités telles que les opportunités de FAQ, la vérification des allégations de marque et les recommandations de contenu.
 
-* Ajoutez l’agent utilisateur Spacecat/1.0 à la liste autorisée dans le fichier robots.txt de votre site ou dans les règles de gestion du trafic de robots.
-* Assurez-vous que les pages ne sont pas bloquées au niveau du domaine ou du réseau CDN. Les pages bloquées ne peuvent pas être indexées, ce qui signifie que les tâches d’optimisation et les informations ne peuvent pas être générées pour elles.
+#### Exigences de configuration
 
-Si la visibilité du contenu semble faible dans le tableau de bord, vérifiez que le robot d’exploration a accès à vos domaines. L’accès restreint est une cause courante d’indexation incomplète.
+* Ajoutez l’agent utilisateur `Spacecat/1.0` à la liste autorisée dans le fichier robots.txt de votre site ou dans les règles de gestion du trafic de robots.
+* Placez sur la liste autorisée les adresses IP et plages CIDR répertoriées ci-dessous dans votre configuration de réseau CDN, de pare-feu ou de gestion du trafic de robots pour permettre aux services Adobe Brand Visibility d’accéder à vos pages accessibles au public.
+* Assurez-vous que les pages destinées au public ne sont pas bloquées au niveau du domaine ou du réseau CDN. L’accès restreint peut empêcher Adobe Brand Visibility d’analyser le contenu et de générer des informations et des recommandations d’optimisation.
+
+#### Adresses IP à placer sur la liste autorisée
+
+Pour que Adobe Brand Visibility puisse accéder à votre contenu destiné au public, placez sur la liste autorisée les adresses IP et plages CIDR suivantes :
+
+* `20.14.237.169`
+* `20.14.237.68`
+* `20.14.237.145`
+* `20.14.237.180`
+* `52.138.118.227`
+* `4.152.82.80/28`
+* `4.153.64.32/28`
+* `4.152.81.16/28`
+* `4.152.81.32/28`
+* `4.152.81.48/28`
+* `4.152.81.64/28`
+* `4.152.81.80/28`
+* `4.152.81.96/28`
+* `4.152.81.112/28`
+* `4.152.81.128/28`
+* `4.152.81.144/28`
+* `4.152.81.160/28`
+* `4.152.81.176/28`
+* `4.152.81.192/28`
+* `4.152.81.208/28`
+* `4.152.81.224/28`
+* `4.152.81.240/28`
+
+#### Résolution des problèmes d’accès
+
+Si la visibilité du contenu apparaît faible dans le tableau de bord ou si les recommandations attendues sont manquantes, vérifiez que Adobe Brand Visibility a accès à vos pages accessibles au public.
+
+L’accès restreint est une cause courante d’indexation incomplète et peut affecter des fonctionnalités telles que les opportunités de FAQ, la vérification des allégations de marque et les recommandations de contenu.
+
+Assurez-vous que l’agent utilisateur `Spacecat/1.0` et les adresses IP répertoriées ci-dessus sont autorisés par les configurations de contrôle d’accès applicables de votre site.
 
 ## Étape 1 : Intégrer votre nom de marque et votre domaine {#step-1-onboard-your-domain}
 
