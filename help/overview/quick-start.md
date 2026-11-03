@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 84fb5f9c8c30ef1d8f781350e8891b17b62c46bf
+source-git-commit: ba8633ee723c87e2a36d0f6e25f9ff47fc425353
 workflow-type: tm+mt
-source-wordcount: '1365'
+source-wordcount: '1366'
 ht-degree: 83%
 ---
 
@@ -59,7 +59,7 @@ Le service IA dédiée au contenu analyse le contenu accessible au public afin d
 #### Exigences de configuration
 
 * Ajoutez l’agent utilisateur `Spacecat/1.0` à la liste autorisée dans le fichier robots.txt de votre site ou dans les règles de gestion du trafic de robots.
-* Placez sur la liste autorisée les adresses IP et plages CIDR répertoriées ci-dessous dans votre configuration de réseau CDN, de pare-feu ou de gestion du trafic de robots pour permettre aux services Adobe Brand Visibility d’accéder à vos pages accessibles au public.
+* Placez sur la liste autorisée les adresses IP et plages CIDR répertoriées ci-dessous dans la configuration de gestion du trafic de votre réseau CDN, de votre pare-feu ou de votre trafic de robots pour permettre aux services Adobe Brand Visibility d’accéder à vos pages accessibles au public.
 * Assurez-vous que les pages destinées au public ne sont pas bloquées au niveau du domaine ou du réseau CDN. L’accès restreint peut empêcher Adobe Brand Visibility d’analyser le contenu et de générer des informations et des recommandations d’optimisation.
 
 #### Adresses IP à placer sur la liste autorisée
@@ -91,11 +91,9 @@ Pour que Adobe Brand Visibility puisse accéder à votre contenu destiné au pub
 
 #### Résolution des problèmes d’accès
 
-Si la visibilité du contenu apparaît faible dans le tableau de bord ou si les recommandations attendues sont manquantes, vérifiez que Adobe Brand Visibility a accès à vos pages accessibles au public.
+Si la visibilité du contenu apparaît faible dans le tableau de bord ou si les recommandations attendues sont manquantes, vérifiez que Adobe Brand Visibility a accès à vos pages accessibles au public.L’accès restreint est une cause courante d’indexation incomplète et peut affecter des fonctionnalités telles que les opportunités de FAQ, la vérification des allégations de marque et les recommandations de contenu.
 
-L’accès restreint est une cause courante d’indexation incomplète et peut affecter des fonctionnalités telles que les opportunités de FAQ, la vérification des allégations de marque et les recommandations de contenu.
-
-Assurez-vous que l’agent utilisateur `Spacecat/1.0` et les adresses IP répertoriées ci-dessus sont autorisés par les configurations de contrôle d’accès applicables de votre site.
+Assurez-vous également que l’agent utilisateur `Spacecat/1.0` et les adresses IP répertoriées ci-dessus sont autorisés par les configurations de contrôle d’accès applicables de votre site.
 
 ## Étape 1 : Intégrer votre nom de marque et votre domaine {#step-1-onboard-your-domain}
 
