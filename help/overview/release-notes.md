@@ -47,7 +47,7 @@ Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonct
   * **Catégories facultatives** - Les catégories sont désormais facultatives lors de l’ajout, de la modification et de l’importation d’invites, ce qui vous permet d’ajouter des invites sans en affecter d’abord une.
 * **Stratégie de prompts**
   * **Carte d’alignement de l’intention du topic repensée** - La carte affiche désormais les exigences minimales en matière de données et des évaluations d’écart plus exploitables, avec des analyses en profondeur des invites derrière chaque résultat, afin que vous puissiez voir pourquoi un sujet obtient un bon score et ce qu’il faut ajouter.
-* Workspace de l’opportunité&#x200B;****
+* Workspace de l’opportunité&#x200B;**&#x200B;**
   * **Compte rendu des performances d’expérience étendu** - Les rapports d’expérience affichent désormais la progression des extensions de mesure automatiques, avec des rapports sélectionnables, des résultats spécifiques à une fenêtre et l’exportation PDF.
   * **CSV d’invites améliorées** - Vous pouvez désormais télécharger toutes les invites améliorées sous forme de CSV à partir des rapports de performances, afin de les examiner ou de les réutiliser en dehors de l&#39;application.
   * **Mesure de l’impact pour la table des matières et les résumés** - Dans le Workspace d’opportunités, le moteur de mesure de l’impact mesure désormais les optimisations de la table des matières et des résumés, en suivant les modifications du taux de citation après déploiement, afin que vous puissiez voir si ces optimisations améliorent votre visibilité sur l’IA.
@@ -277,7 +277,7 @@ Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonct
 **Nouveautés :**
 
 * **Expérience axée sur la marque - Désormais en disponibilité générale** : les nouvelles clientes et les nouveaux clients disposent par défaut de l’interface d’utilisation axée sur la marque avec une configuration axée sur l’intégration. Consultez [Expérience axée sur la marque](/help/overview/quick-start.md#brand-centric-experience).
-* **[Intégration d’Adobe Analytics ](/help/dashboards/adobe-analytics-integration.md) - Désormais en disponibilité générale** : les clientes et clients payants peuvent connecter Adobe Analytics pour mesurer le trafic de recommandation et l’impact commercial.
+* **[Intégration d’Adobe Analytics &#x200B;](/help/dashboards/adobe-analytics-integration.md) - Désormais en disponibilité générale** : les clientes et clients payants peuvent connecter Adobe Analytics pour mesurer le trafic de recommandation et l’impact commercial.
 * **Expérience d’essai mise à jour** : un chemin guidé pour déployer des optimisations sur 10 URL pour un type d’opportunité ; les autres opportunités sont floutées pour les clientes et clients payants. Consultez [Démarrage rapide](/help/overview/quick-start.md).
 * **Notifications** : une notification sous forme de cloche in-app vous avertit lorsque les optimisations sont mises en ligne.
 
@@ -344,7 +344,7 @@ Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonct
 * **Mise à jour de la terminologie de l&#39;interface d’utilisation : « Région » devient « Marché »** : terminologie mise à jour dans l’ensemble de l’interface d’utilisation.
 * **Vérifications automatiques de la configuration CDN** : vérification du blocage de l’accès aux pages, avec des recommandations guidées. Consultez [Vue d’ensemble du transfert de journaux avec BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md).
 * **Filtrage plus intelligent du type d’appareil pour le trafic de recommandation LLM** : les filtres s&#39;ajustent désormais dynamiquement en fonction des données disponibles. Consultez [Trafic de recommandation](/help/dashboards/referral-traffic.md).
-* **Info-bulles d’aide contextuelle pour[ Trafic de recommandation](/help/dashboards/referral-traffic.md)** : info-bulles d’aide intégrées ajoutées pour des explications rapides.
+* **Info-bulles d’aide contextuelle pour[&#x200B; Trafic de recommandation](/help/dashboards/referral-traffic.md)** : info-bulles d’aide intégrées ajoutées pour des explications rapides.
 * **Nouvelle expérience d’analyse Wikipédia (optimisation hors site)** : une interface d’utilisation dédiée pour améliorer la présence sur Wikipédia, avec des onglets Détails de l’article, Comparaison du marché et Suggestions. Consultez [Analyse Wikipédia](/help/dashboards/opportunities/wikipedia-analysis.md).
 * **Contrôle d’accès de base (clientes et clients payants uniquement)** : contrôle d’accès utilisant les profils d’utilisateur et d’utilisatrice IMS, disponible pour les clientes et clients payants sur demande. Consultez [Contrôle d’accès](/help/dashboards/access-control.md).
 
