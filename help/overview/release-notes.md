@@ -26,15 +26,37 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 8e3bbe89acd73a3ae67b81b39c44d53e326222ec
-workflow-type: ht
-source-wordcount: '3516'
-ht-degree: 100%
+source-git-commit: fa5546de3f373966eb0ec4086c2abaa2637b4974
+workflow-type: tm+mt
+source-wordcount: '3779'
+ht-degree: 93%
 ---
 
 # Notes de mise à jour
 
 Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonctionnalités, des améliorations et des correctifs. Consultez les notes de mise à jour ci-dessous pour découvrir les modifications apportées à chaque version.
+
+## 2026-10-30
+
+**Nouveautés :**
+
+* **Vue d’ensemble**
+  * Une page de prise en main dédiée associe désormais la progression de la configuration et la bibliothèque de tutoriels, en remplaçant la bannière de configuration dans Présentation , afin que vous puissiez effectuer le suivi de la configuration et trouver des tutoriels à un seul endroit.
+* **Bibliothèque de prompts**
+  * **Imports CSV suivis** - Les imports CSV d&#39;invites s&#39;exécutent désormais en tant que tâche en arrière-plan suivie pour chaque organisation et les imports acceptés précédemment peuvent être récupérés, de sorte que les imports acceptés ne soient pas perdus à mi-parcours.
+  * **Catégories facultatives** - Les catégories sont désormais facultatives lors de l’ajout, de la modification et de l’importation d’invites, ce qui vous permet d’ajouter des invites sans en affecter d’abord une.
+* **Stratégie de prompts**
+  * **Carte d’alignement de l’intention du topic repensée** - La carte affiche désormais les exigences minimales en matière de données et des évaluations d’écart plus exploitables, avec des analyses en profondeur des invites derrière chaque résultat, afin que vous puissiez voir pourquoi un sujet obtient un bon score et ce qu’il faut ajouter.
+* Workspace de l’opportunité&#x200B;****
+  * **Compte rendu des performances d’expérience étendu** - Les rapports d’expérience affichent désormais la progression des extensions de mesure automatiques, avec des rapports sélectionnables, des résultats spécifiques à une fenêtre et l’exportation PDF.
+  * **CSV d’invites améliorées** - Vous pouvez désormais télécharger toutes les invites améliorées sous forme de CSV à partir des rapports de performances, afin de les examiner ou de les réutiliser en dehors de l&#39;application.
+  * **Mesure de l’impact pour la table des matières et les résumés** - Dans le Workspace d’opportunités, le moteur de mesure de l’impact mesure désormais les optimisations de la table des matières et des résumés, en suivant les modifications du taux de citation après déploiement, afin que vous puissiez voir si ces optimisations améliorent votre visibilité sur l’IA.
+
+## Correctifs
+
+* Correction de la visibilité de l’IA qui s’affichait sous la forme d’un pourcentage ou d’une part des scores des autres modèles. Elle s’affiche désormais sous la forme d’un score compris entre 0 et 100 avec des modifications de points.
+* Correction d’un blocage lors de la création d’une balise dans Ajouter des invites dans la bibliothèque d’invites.
+* Plusieurs correctifs de localisation.
 
 ## 2026-10-23
 
