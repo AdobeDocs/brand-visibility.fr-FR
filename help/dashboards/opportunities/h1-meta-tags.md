@@ -19,19 +19,19 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 61c004b4f63f393b2946294d218d9fca5f7979bd
+source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
 workflow-type: tm+mt
-source-wordcount: '1604'
+source-wordcount: '1630'
 ht-degree: 0%
 ---
 
 # Balises H1 et Meta
 
-## Importance des balises H1 et des métadonnées
+Votre en-tête H1, votre titre de page et votre méta-description font partie des premières choses que les moteurs de recherche lisent pour comprendre ce qu&#39;est une page. Des balises claires et bien ciblées aident vos pages à se classer pour les recherches qui comptent et à gagner plus de clics à partir des résultats de recherche. Les classements peuvent également être importants pour les réponses de l’IA : pour certaines invites, les moteurs de réponses de l’IA exécutent leurs propres recherches web pour trouver les sources, de sorte que les pages qui se classent bien lors de ces recherches sont plus faciles à trouver. Lorsque ces balises sont manquantes ou trop longues et vagues, même les pages les plus importantes peuvent être ignorées. Les balises H1 et Meta identifient les pages qui présentent le plus de possibilités d’amélioration et suggèrent des réécritures pour les balises. Il prend en charge à la fois le SEO (classement dans la recherche traditionnelle) et le GEO (optimisation générative des moteurs : être découvert par les moteurs de réponses de l’IA lorsqu’ils recherchent sur le web).
 
-Votre en-tête H1, votre titre de page et votre méta-description font partie des premières choses que les moteurs de recherche lisent pour comprendre ce qu’est une page. Des balises claires et bien ciblées aident vos pages à se classer pour les recherches qui comptent et à gagner plus de clics à partir des résultats de recherche. Les classements peuvent également être importants pour les réponses de l’IA : pour certaines invites, les moteurs de réponses de l’IA exécutent leurs propres recherches web pour trouver les sources, de sorte que les pages qui se classent bien lors de ces recherches sont plus faciles à trouver. Lorsque ces balises sont manquantes, des pages trop longues ou vagues, voire même de valeur, peuvent être ignorées. H1 &amp; Meta Tags identifie les pages qui ont le plus de marge d’amélioration et suggère une réécriture des trois balises. Il prend en charge à la fois le SEO (classement dans la recherche traditionnelle) et le GEO (optimisation générative des moteurs : être trouvé par les moteurs de réponses de l’IA lorsqu’ils recherchent sur le web).
-
-Cette opportunité est actuellement en version bêta. Dans ABV, il apparaît sous la forme **[bêta] Optimiser H1 et les balises de métadonnées**.
+>[!NOTE]
+>
+>Cette opportunité est actuellement en version bêta. Dans Adobe Brand Visibility, il apparaît sous la forme **[Beta] Optimiser H1 et les balises de métadonnées**.
 
 ## Conditions requises pour l’utilisation des balises H1 et Meta
 
@@ -40,21 +40,21 @@ Les balises H1 et Meta sont actuellement disponibles pour les clients qui répon
 - **Taille du site web :** Votre site web comporte moins de 10 000 pages.
 - **Type d&#39;entreprise :** Votre entreprise n&#39;est pas une entreprise de commerce électronique.
 
-## Les pages sur lesquelles nous mettons l’accent
+## Les pages qui sont la cible principale
 
-ABV classe les pages de votre site par intention de recherche : conversion, commercial (comparaison et évaluation) et informationnel. Les balises H1 et Meta couvrent les trois et adaptent chaque réécriture à l’intention de la page. Les pages de navigation et les types de page exclus, tels que les pages utilitaires, ne sont pas inclus.
+Adobe Brand Visibility classe les pages de votre site par intention de recherche : conversion, commercial (comparaison et évaluation) et informationnel. Les balises H1 et Meta couvrent les trois et adaptent chaque réécriture à l’intention de la page. Les pages de navigation et les types de page exclus (tels que les pages utilitaires) ne sont pas inclus.
 
-## Choix des pages à optimiser
+## Comment les pages sont-elles sélectionnées pour l’optimisation ?
 
-1. **Associez chaque page à un cluster de mots-clés.** ABV regroupe vos pages en groupes de sujets en fonction des recherches qu’elles proposent, à l’aide des données de recherche de Semrush. Le cluster fournit le mot-clé principal de la page. Les noms de marque (les vôtres ou ceux de vos concurrents) sont exclus. Une page qui n’appartient pas à un cluster approprié est ignorée plutôt qu’un mot-clé conjecturé lui est attribué.
+1. **Associez chaque page à un cluster de mots-clés.** Adobe Brand Visibility regroupe vos pages en clusters de rubriques en fonction des recherches qu’elles proposent, à l’aide des données de recherche de Semrush. Le cluster fournit le mot-clé principal de la page. Les noms de marque (les vôtres ou ceux de vos concurrents) sont exclus. Une page qui n’appartient pas à un cluster approprié est ignorée plutôt qu’un mot-clé conjecturé lui est attribué.
 2. **Choisissez la meilleure page par mot-clé.** Lorsque plusieurs de vos pages ciblent le même cluster, seul le candidat le plus puissant est optimisé, de sorte que vos propres pages ne se font pas concurrence pour la même recherche.
-3. **Vérifiez le classement actuel.** ABV examine les pages qui se classent entre les positions 4 et 100 pour leur mot-clé, et les pages qui ne le font pas encore. Les pages des positions 4 à 20 sont prioritaires, car de petites améliorations peuvent y déplacer une page sur la première page de résultats ou plus haut. Les pages qui ne sont pas encore classées sont incluses en priorité inférieure. Les pages qui se trouvent déjà dans les 3 premiers rangs sont laissées seules.
-4. **Vérifiez que la page peut être indexée.** Avant qu’une suggestion ne soit générée, ABV confirme le chargement de la page, n’est pas marqué comme noindex, n’est pas bloqué par robots.txt et ne redirige pas vers un autre site. Une réécriture ne peut pas aider une page que les moteurs de recherche et les moteurs de réponses de l’IA ne peuvent pas voir.
+3. **Vérifiez le classement actuel.** Adobe Brand Visibility examine les pages qui se classent entre les positions 4 et 100 pour leur mot-clé, ainsi que les pages qui ne le sont pas encore. Les pages des positions 4 à 20 sont prioritaires, car de petites améliorations peuvent y déplacer une page sur la première page de résultats ou plus haut. Les pages qui ne sont pas encore classées sont incluses en priorité inférieure. Les pages qui se trouvent déjà dans les 3 premiers rangs sont laissées seules.
+4. **Vérifiez que la page peut être indexée.** Avant qu’une suggestion ne soit générée, Adobe Brand Visibility confirme le chargement de la page, qu’elle n’est pas marquée comme noindex, qu’elle n’est pas bloquée par robots.txt et qu’elle n’est pas redirigée vers un autre site. Une réécriture ne peut pas aider une page que les moteurs de recherche et les moteurs de réponses de l’IA ne peuvent pas voir.
 5. **Hiérarchiser par opportunité.** Les pages sont classées par volume de recherche multiplié par l’écart entre le taux de clic publicitaire que la page pourrait gagner à un meilleur emplacement et le taux qu’elle gagne aujourd’hui. Vos plus grandes opportunités apparaissent en premier.
 
-## Ce qu’il vérifie
+## Éléments vérifiés une fois qu’une page est sélectionnée en vue de l’optimisation
 
-Pour chaque page sélectionnée, ABV examine le H1, le titre et la méta-description par rapport à ces cibles :
+Pour chaque page sélectionnée, Adobe Brand Visibility examine le H1, le titre et la méta-description par rapport à ces cibles :
 
 | Balise | Longueur idéale | Longueur maximale |
 |---|---|---|
@@ -80,24 +80,26 @@ Lorsqu’une balise ne pose aucun problème, mais que la réécriture constitue 
 - **Intention de recherche : les pages de conversion** obtiennent un cadre commercial qui encourage l’action, tandis que les pages d’information restent informatives.
 - **Type de page :** La longueur H1 est adaptée au type de page (par exemple, plus courte pour une page d’accueil). Les suggestions sont actuellement générées en anglais.
 
-## Ce que vous obtenez
+## Éléments livrés
 
-Une suggestion de H1, de titre et de méta-description pour chaque page, chacune avec une brève justification expliquant le changement. Chaque suggestion est vérifiée automatiquement avant de s’afficher : les longueurs doivent être comprises dans les cibles, le mot-clé principal doit être présent là où prévu et les termes qui ne sont pas pris en charge par la page sont marqués. Une suggestion qui ne respecte pas les cibles de longueur fait l’objet d’une tentative supplémentaire. Si une balise ne peut pas être améliorée en toute sécurité, sa valeur actuelle est conservée.
+H1, titre et méta-description suggérés pour chaque page, chacun avec une brève justification expliquant le changement. Chaque suggestion est vérifiée automatiquement avant de s’afficher : les longueurs doivent être comprises dans les cibles, le mot-clé principal doit être présent là où prévu et les termes qui ne sont pas pris en charge par la page sont marqués. Une suggestion qui ne respecte pas les cibles de longueur fait l’objet d’une tentative supplémentaire. Si une balise ne peut pas être améliorée en toute sécurité, sa valeur actuelle est conservée.
 
-Pour chaque page, le tableau de suggestions affiche la **page**, ses **problèmes** et son **trafic agentic (4 semaines)**. Développez une ligne pour afficher, pour chaque balise :
+Pour chaque page, le tableau de suggestions affiche la **page**, les **problèmes** et le **trafic d’agent (4 semaines)**. Développez une ligne pour afficher, pour chaque balise :
 
-- Le **mot-clé de Principal**, le **classement actuel** de la page et son **volume de recherche**.
+- Le **mot-clé de Principal**, le **classement actuel** de la page et le **volume de recherche**.
 - La **valeur actuelle** et la **valeur suggérée**, marquée **AI générée**.
 
 ## Vérifier et déployer
 
+Pour chaque suggestion, vous pouvez :
+
 - **Modifier avant de déployer :** utiliser **Modifier la suggestion** pour ajuster toute valeur suggérée. Vous pouvez également utiliser **Ouvrir dans l’éditeur AEM** pour afficher ou modifier la page dans votre instance d’auteur.
-- **Déployer à la source :** sélectionnez les suggestions souhaitées et choisissez **Déployer les optimisations**. ABV écrit la modification dans votre source de contenu. Sous AEM as a Cloud Service, le H1, le titre et la méta-description peuvent tous être mis à jour. Sous Edge Delivery Services, le titre et la méta-description peuvent être mis à jour, mais pas le H1. Chaque modification est testée avant d’être appliquée à votre site actif et les suggestions déployées sont déplacées vers l’onglet Fixe . Si votre site n’est pas connecté à une instance d’auteur AEM ou à une source de contenu Edge Delivery Services, le choix de Déployer les optimisations vous permet de contacter Adobe pour la configurer.
+- **Déployer à la source :** sélectionnez les suggestions souhaitées et choisissez **Déployer les optimisations**. Adobe Brand Visibility écrit la modification dans votre source de contenu. Sur AEM as a Cloud Service, le H1, le titre et la méta-description peuvent tous être mis à jour. Sous Edge Delivery Services, le titre et la méta-description peuvent être mis à jour, mais pas le H1. Chaque modification est testée avant d’être appliquée à votre site actif et les suggestions déployées sont déplacées vers l’onglet Fixe . Si votre site n’est pas connecté à une instance d’auteur AEM ou à une source de contenu Edge Delivery Services, le choix de Déployer les optimisations vous permet de contacter Adobe pour la configurer.
 - **Gérer les suggestions :** choisissez **Marquer comme corrigé** si vous avez effectué la modification vous-même, ou **Ignorer les suggestions** pour mettre les suggestions de côté. Les suggestions ignorées sont conservées dans l’onglet **Suggestions ignorées**.
 
 ## Déploiement de l’optimisation
 
-Les balises H1 et Meta appliquent les mises à jour d’en-tête et de métadonnées approuvées directement à votre source de contenu. Les modifications font partie de votre contenu créé plutôt que d’une version distincte de la page diffusée en périphérie.
+L’opportunité Balises H1 et Meta applique les mises à jour d’en-tête et de métadonnées approuvées directement à votre source de contenu. Les modifications font partie de votre contenu créé plutôt que d’une version distincte de la page diffusée en périphérie.
 
 Le déploiement n’est disponible que pour les suggestions éligibles sur les sites disposant d’une source de contenu connectée et prise en charge. Vous devez disposer des autorisations requises pour mettre à jour le contenu affecté.
 
@@ -111,17 +113,21 @@ Le déploiement n’est disponible que pour les suggestions éligibles sur les s
 3. Passez en revue les mises à jour sélectionnées dans la boîte de dialogue de révision du déploiement .
 4. Sélectionnez **Déployer à la source** pour envoyer les mises à jour.
 
-**Remarque :** Le déploiement d’une optimisation met à jour la source de contenu. Les modifications ne sont pas automatiquement publiées sur votre site en ligne.
+>[!NOTE]
+>
+>Le déploiement d’une optimisation met à jour la source de contenu. Les modifications ne sont pas automatiquement publiées sur votre site en ligne.
 
 ### Révision des modifications de la source
 
-Vérifiez le résultat du déploiement pour chaque suggestion sélectionnée. Si une suggestion n’a pas pu être appliquée, passez en revue la raison signalée avant de réessayer. La sélection de plusieurs suggestions ne signifie pas que chaque mise à jour a été déployée avec succès.
+Vérifiez le résultat du déploiement pour chaque suggestion sélectionnée. Si une suggestion n’a pas pu être appliquée, passez en revue la raison signalée avant de réessayer. Gardez à l’esprit que la sélection de plusieurs suggestions ne signifie pas que chaque mise à jour a été déployée avec succès.
 
 Pour AEM as a Cloud Service, ouvrez la page concernée dans l’auteur AEM et passez en revue l’en-tête et les métadonnées mis à jour.
 
 Pour les sites Edge Delivery Services basés sur Google Docs pris en charge, passez en revue le titre et la description dans le bloc Métadonnées du document source. Générez ou actualisez l’aperçu de la page par le biais de votre workflow habituel, puis vérifiez les valeurs mises à jour avant de publier.
 
-**Remarque :** certains modèles AEM utilisent le même champ source pour l’en-tête H1 et le titre de la page. Changer l’un peut aussi changer l’autre. Passez en revue les informations de champ partagé dans la suggestion et vérifiez les deux valeurs lors de la révision de la mise à jour.
+>[!NOTE]
+>
+>Certains modèles AEM utilisent le même champ source pour l’en-tête H1 et le titre de la page. Changer l’un peut aussi changer l’autre. Passez en revue les informations de champ partagé dans la suggestion et vérifiez les deux valeurs lors de la révision de la mise à jour.
 
 ### Publier le contenu mis à jour
 
