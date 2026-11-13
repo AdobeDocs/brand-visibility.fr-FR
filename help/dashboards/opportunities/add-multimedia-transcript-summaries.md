@@ -25,17 +25,13 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3ac176f6fb8f593a826b2bc721f8c3b0fadee327
 workflow-type: tm+mt
-source-wordcount: '779'
+source-wordcount: '744'
 ht-degree: 100%
 ---
 
 # Ajouter des résumés de transcription multimédia
-
->[!NOTE]
->
-> **Accès anticipé** : Ajouter des résumés de transcription multimédia est disponible en accès anticipé. La disponibilité, l’éligibilité et certaines parties du workflow peuvent changer au fur et à mesure que la fonctionnalité est développée. Pour toute question sur l’accès, contactez votre équipe Adobe en charge des comptes.
 
 L’opportunité Ajouter des résumés de transcription multimédia identifie les pages où des informations importantes se trouvent dans des vidéos ou d’autres médias, sans transcriptions ni courts résumés textuels que les agents IA peuvent lire. Elle présente des **résumés de transcription générés par l’IA** fondés sur les médias et le contexte de la page environnante. Elle permet de récupérer des informations de marque clés qui auraient autrement été manquées en rendant le contenu multimédia compréhensible pour les agents IA.
 
