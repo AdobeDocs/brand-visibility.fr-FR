@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
+source-git-commit: 0e3a16897948407a2b9c5a2a9f96b56cb5fc8c88
 workflow-type: tm+mt
-source-wordcount: '1431'
-ht-degree: 93%
+source-wordcount: '1503'
+ht-degree: 89%
 ---
 
 # Opportunités d’optimisation
@@ -70,6 +70,7 @@ Vous trouverez ci-dessous un tableau des opportunités actuellement prises en ch
 | [Enrichissement du catalogue de produits (Bêta)](/help/dashboards/opportunities/enrich-product-catalog.md) | Contenu (sur site), Adobe Commerce | Identifie les produits du catalogue Commerce dont les noms ou descriptions sont trop génériques, techniquement denses ou ambigus pour que les LLM puissent les interpréter. Affiche les PDP évalués, le contexte de trafic généré par l&#39;IA agentique et les enrichissements narratifs générés par l’IA. | Passez en revue et modifiez les noms et descriptions de produits proposés, puis déployez des optimisations pour publier des mises à jour directement dans votre catalogue Adobe Commerce (avec restauration à partir de suggestions fixes). |
 | [Enrichissement des pages de détails des produits](/help/dashboards/opportunities/enrich-product-detail-pages.md) | GEO technique, Adobe Commerce | Pour les points de vente numériques Adobe Commerce, elle compare la totalité des données de catalogue aux données auxquelles les assistants IA peuvent accéder sur chaque page de détails du produit, identifie les PDP où les variantes, les spécifications, les attributs et les champs de catalogue associés sont absents de l’HTML visible par les assistants, avec une priorité basée sur le trafic généré par l’IA agentique. | Met en évidence les informations de catalogue récupérables manquantes dans la vue de l’agent et l’importance de celles-ci pour la découverte de produits pilotée par LLM ; déployez avec Optimize at Edge pour diffuser un instantané d’HTML entièrement prégénéré et convivial vers le trafic généré par l&#39;IA agentique à la périphérie du réseau CDN, afin que les agents reçoivent un contexte de produit riche de votre catalogue sans modifications du catalogue ou de CMS. |
 | [H1 et balises Meta (Beta)](/help/dashboards/opportunities/h1-meta-tags.md) | Contenu (sur site) | Identifie les pages qui présentent le plus de marge d’amélioration par rapport à leur en-tête H1. Il vérifie différents aspects, tels que : le titre de la page, la méta-description, les balises manquantes, les balises trop longues ou trop courtes, l’absence d’un mot-clé principal ou les pages contenant plusieurs valeurs H1. Affiche les URL affectées, les classements actuels et le trafic des agences. | Passez en revue et modifiez les réécritures H1, title et meta-description générées par l’IA, puis déployez-les à la source sur AEM as a Cloud Service ou Edge Delivery Services. |
+| [Actualisation Du Contenu](/help/dashboards/opportunities/content-freshness.md) | Contenu (sur site) | Identifie les articles de blog informatifs obsolètes dont la dernière mise à jour réelle date de plus de 90 jours, ce qui peut réduire leur classement dans les recherches et la fréquence à laquelle les moteurs de réponse de l’IA les citent. Affiche les URL affectées, les mots-clés primaires et les classements actuels. | Examinez et modifiez les actualisations générées par l’IA du paragraphe d’ouverture, y compris le mot-clé principal et un lien de produit approprié, puis déployez-les à la source sur AEM as a Cloud Service. |
 
 ## Espace de travail des opportunités
 
