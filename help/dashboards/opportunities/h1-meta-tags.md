@@ -19,19 +19,15 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
+source-git-commit: 88dec749b0c30e7f86b28209f865e5a327788033
 workflow-type: tm+mt
-source-wordcount: '1630'
+source-wordcount: '1613'
 ht-degree: 0%
 ---
 
 # Balises H1 et Meta
 
 Votre en-tête H1, votre titre de page et votre méta-description font partie des premières choses que les moteurs de recherche lisent pour comprendre ce qu&#39;est une page. Des balises claires et bien ciblées aident vos pages à se classer pour les recherches qui comptent et à gagner plus de clics à partir des résultats de recherche. Les classements peuvent également être importants pour les réponses de l’IA : pour certaines invites, les moteurs de réponses de l’IA exécutent leurs propres recherches web pour trouver les sources, de sorte que les pages qui se classent bien lors de ces recherches sont plus faciles à trouver. Lorsque ces balises sont manquantes ou trop longues et vagues, même les pages les plus importantes peuvent être ignorées. Les balises H1 et Meta identifient les pages qui présentent le plus de possibilités d’amélioration et suggèrent des réécritures pour les balises. Il prend en charge à la fois le SEO (classement dans la recherche traditionnelle) et le GEO (optimisation générative des moteurs : être découvert par les moteurs de réponses de l’IA lorsqu’ils recherchent sur le web).
-
->[!NOTE]
->
->Cette opportunité est actuellement en version bêta. Dans Adobe Brand Visibility, il apparaît sous la forme **[Beta] Optimiser H1 et les balises de métadonnées**.
 
 ## Conditions requises pour l’utilisation des balises H1 et Meta
 
