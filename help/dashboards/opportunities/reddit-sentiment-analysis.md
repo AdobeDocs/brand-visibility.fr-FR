@@ -181,7 +181,7 @@ Ouvrez le brief pour passer en revue sa spécification et le propriétaire sugg�
 
 Si vous avez accès à Coworker, vous pouvez fournir le résumé en tant que contexte dans une conversation. Sélectionnez **+** et **Joindre le fichier** pour charger le fichier Markdown téléchargé si ce format est pris en charge dans votre environnement ; sinon, collez le texte court copié. Demandez à un collègue de vous aider avec un produit livrable, par exemple : « Utilisez ce résumé pour rédiger une réponse utile à la discussion. » Examinez sa sortie et les règles de plateforme pertinentes avant d’agir.
 
-Les fonctionnalités et formats de fichiers disponibles dépendent de l’accès et de la configuration de votre entreprise. Il s’agit d’une remise manuelle : le téléchargement d’un brief n’effectue pas en lui-même le travail ou ne met pas à jour son statut dans Brand Visibility. Voir [Prise en main de la conversation avec un collègue](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide).
+Les fonctionnalités et formats de fichiers disponibles dépendent de l’accès et de la configuration de votre entreprise. Il s’agit d’une remise manuelle : le téléchargement d’un brief n’effectue pas en lui-même le travail ou ne met pas à jour son statut dans Brand Visibility. Voir [Prise en main de la conversation avec un collègue](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/ui-guide).
 
 **Pourquoi Reddit est-il important pour recherche optimisée par l’IA ?**
 
