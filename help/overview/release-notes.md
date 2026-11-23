@@ -26,15 +26,38 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fa5546de3f373966eb0ec4086c2abaa2637b4974
+source-git-commit: d0cf4452d13533465966189fc4593c63e7279357
 workflow-type: tm+mt
-source-wordcount: '3779'
-ht-degree: 93%
+source-wordcount: '4062'
+ht-degree: 87%
 ---
 
 # Notes de mise à jour
 
 Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonctionnalités, des améliorations et des correctifs. Consultez les notes de mise à jour ci-dessous pour découvrir les modifications apportées à chaque version.
+
+## 2026-11-20
+
+**Nouveautés :**
+
+* **Opportunités**
+  * **Notes d’exécution pour les opportunités hors site** - Les recommandations hors site pour Reddit, YouTube et les sources tierces citées sont désormais accompagnées de notes d’exécution expliquant ce qu’il faut faire et pourquoi cela est important, ainsi que de preuves à l’appui pour la communauté et l’équipe de relations publiques. Les mémoires peuvent être copiés ou téléchargés pour être partagés avec les équipes qui font le travail.
+  * **Opportunité d’actualisation du contenu** - Actualisez le contenu obsolète avec les mots-clés cibles et les liens vers les pages de produits appropriées, et déployez des mises à jour avec Optimize at Source.
+  * **Opportunité H1 et métadonnées** - Optimisez les H1, les méta-titres et les méta-descriptions autour des mots-clés cibles pour une découverte de contenu plus claire et déployez des mises à jour avec Optimize at Source.
+* **Trafic généré par l’IA agentique**
+  * **Suivi des agents personnels** - Les clients qui utilisent le réseau CDN géré par Adobe (Fastly) obtiennent désormais des informations sur le trafic des agents personnels, y compris l’agent ChatGPT et Meta Muse, ce qui leur permet de connaître les pages web auxquelles ces agents accèdent, les volumes de trafic et les taux de succès des demandes pour aider les marques à comprendre l’activité des agents.
+* **Intégrations**
+  * **Connexions d’analyse plus simples** - La console de recherche Google et les flux de connexion GA4 ouvrent les onglets de connexion de manière fiable et fournissent des erreurs de connexion plus claires.
+* **Bibliothèque d&#39;invites et stratégie d&#39;invite**
+  * **Recommandations spécifiques au marché** - La stratégie d’invite regroupe et filtre désormais les suggestions par marché de génération, conserve les décisions d’acceptation/de rejet spécifiques au marché lorsqu’elles sont prises en charge et aligne les vignettes d’intégrité de la bibliothèque d’invite sur le marché sélectionné.
+  * **Marchés par défaut** - Les utilisateurs disposant d’autorisations de configuration de marque peuvent lancer un marché par défaut, qui s’ouvre automatiquement, sauf si un autre marché est explicitement sélectionné.
+* **Visibilité IA**
+  * **Visibilité site uniquement** - Les domaines éligibles peuvent exclure des sous-domaines des analyses et des exportations de visibilité de l’IA prises en charge, avec des mesures de domaine racine uniquement clairement étiquetées et des portées non prises en charge expliquées.
+  * **Exportations de rubriques sélectives** - La visibilité de l’IA, la comparaison de marchés et la recherche sur invite vous permettent désormais de collecter des rubriques sur plusieurs pages et d’exporter uniquement les rubriques sélectionnées.
+
+## Correctifs
+
+* Plusieurs correctifs de localisation.
 
 ## 2026-10-30
 
@@ -43,14 +66,14 @@ Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonct
 * **Vue d’ensemble**
   * Une page de prise en main dédiée associe désormais la progression de la configuration et la bibliothèque de tutoriels, en remplaçant la bannière de configuration dans Présentation , afin que vous puissiez effectuer le suivi de la configuration et trouver des tutoriels à un seul endroit.
 * **Bibliothèque de prompts**
-  * **Imports CSV suivis** - Les imports CSV d&#39;invites s&#39;exécutent désormais en tant que tâche en arrière-plan suivie pour chaque organisation et les imports acceptés précédemment peuvent être récupérés, de sorte que les imports acceptés ne soient pas perdus à mi-parcours.
-  * **Catégories facultatives** - Les catégories sont désormais facultatives lors de l’ajout, de la modification et de l’importation d’invites, ce qui vous permet d’ajouter des invites sans en affecter d’abord une.
+  * **Imports de fichiers CSV suivis** - Les imports d&#39;invites de fichiers CSV s&#39;exécutent désormais en tant que tâche en arrière-plan suivie pour chaque organisation. Les imports acceptés précédemment peuvent être récupérés, de sorte que les imports acceptés ne sont pas perdus à mi-chemin.
+  * **Catégories facultatives** - Les catégories sont désormais facultatives lors de l&#39;ajout, de la modification et de l&#39;importation d&#39;invites, de sorte que vous pouvez ajouter des invites sans en affecter une au préalable.
 * **Stratégie de prompts**
-  * **Carte d’alignement de l’intention du topic repensée** - La carte affiche désormais les exigences minimales en matière de données et des évaluations d’écart plus exploitables, avec des analyses en profondeur des invites derrière chaque résultat, afin que vous puissiez voir pourquoi un sujet obtient un bon score et ce qu’il faut ajouter.
-* Workspace de l’opportunité&#x200B;**&#x200B;**
-  * **Compte rendu des performances d’expérience étendu** - Les rapports d’expérience affichent désormais la progression des extensions de mesure automatiques, avec des rapports sélectionnables, des résultats spécifiques à une fenêtre et l’exportation PDF.
-  * **CSV d’invites améliorées** - Vous pouvez désormais télécharger toutes les invites améliorées sous forme de CSV à partir des rapports de performances, afin de les examiner ou de les réutiliser en dehors de l&#39;application.
-  * **Mesure de l’impact pour la table des matières et les résumés** - Dans le Workspace d’opportunités, le moteur de mesure de l’impact mesure désormais les optimisations de la table des matières et des résumés, en suivant les modifications du taux de citation après déploiement, afin que vous puissiez voir si ces optimisations améliorent votre visibilité sur l’IA.
+  * **Carte d&#39;alignement de l&#39;intention du topic repensée** - La carte affiche désormais les exigences minimales en matière de données et des évaluations d&#39;écart plus exploitables, avec des analyses en profondeur des invites derrière chaque résultat, de sorte que vous puissiez voir pourquoi un topic donne un bon score et ce qu&#39;il faut ajouter.
+* **Workspace d’opportunité**
+  * **Rapports d’expérience étendus** - Les rapports d’expérience affichent désormais la progression des extensions de mesure automatiques, avec des rapports sélectionnables, des résultats spécifiques à la fenêtre et l’exportation de PDF.
+  * **Amélioration des invites CSV** - Vous pouvez désormais télécharger toutes les invites améliorées au format CSV à partir des rapports de performances, afin de les examiner ou de les réutiliser en dehors de l&#39;application.
+  * **Mesure de l’impact pour la table des matières et les résumés** - Dans Opportunity Workspace, le moteur de mesure de l’impact mesure désormais les optimisations de la table des matières et des résumés, en suivant les modifications du taux de citation après le déploiement, afin que vous puissiez voir si ces optimisations améliorent votre visibilité sur l’IA.
 
 ## Correctifs
 
@@ -277,7 +300,7 @@ Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonct
 **Nouveautés :**
 
 * **Expérience axée sur la marque - Désormais en disponibilité générale** : les nouvelles clientes et les nouveaux clients disposent par défaut de l’interface d’utilisation axée sur la marque avec une configuration axée sur l’intégration. Consultez [Expérience axée sur la marque](/help/overview/quick-start.md#brand-centric-experience).
-* **[Intégration d’Adobe Analytics &#x200B;](/help/dashboards/adobe-analytics-integration.md) - Désormais en disponibilité générale** : les clientes et clients payants peuvent connecter Adobe Analytics pour mesurer le trafic de recommandation et l’impact commercial.
+* **[Intégration d’Adobe Analytics ](/help/dashboards/adobe-analytics-integration.md) - Désormais en disponibilité générale** : les clientes et clients payants peuvent connecter Adobe Analytics pour mesurer le trafic de recommandation et l’impact commercial.
 * **Expérience d’essai mise à jour** : un chemin guidé pour déployer des optimisations sur 10 URL pour un type d’opportunité ; les autres opportunités sont floutées pour les clientes et clients payants. Consultez [Démarrage rapide](/help/overview/quick-start.md).
 * **Notifications** : une notification sous forme de cloche in-app vous avertit lorsque les optimisations sont mises en ligne.
 
@@ -344,7 +367,7 @@ Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonct
 * **Mise à jour de la terminologie de l&#39;interface d’utilisation : « Région » devient « Marché »** : terminologie mise à jour dans l’ensemble de l’interface d’utilisation.
 * **Vérifications automatiques de la configuration CDN** : vérification du blocage de l’accès aux pages, avec des recommandations guidées. Consultez [Vue d’ensemble du transfert de journaux avec BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md).
 * **Filtrage plus intelligent du type d’appareil pour le trafic de recommandation LLM** : les filtres s&#39;ajustent désormais dynamiquement en fonction des données disponibles. Consultez [Trafic de recommandation](/help/dashboards/referral-traffic.md).
-* **Info-bulles d’aide contextuelle pour[&#x200B; Trafic de recommandation](/help/dashboards/referral-traffic.md)** : info-bulles d’aide intégrées ajoutées pour des explications rapides.
+* **Info-bulles d’aide contextuelle pour[ Trafic de recommandation](/help/dashboards/referral-traffic.md)** : info-bulles d’aide intégrées ajoutées pour des explications rapides.
 * **Nouvelle expérience d’analyse Wikipédia (optimisation hors site)** : une interface d’utilisation dédiée pour améliorer la présence sur Wikipédia, avec des onglets Détails de l’article, Comparaison du marché et Suggestions. Consultez [Analyse Wikipédia](/help/dashboards/opportunities/wikipedia-analysis.md).
 * **Contrôle d’accès de base (clientes et clients payants uniquement)** : contrôle d’accès utilisant les profils d’utilisateur et d’utilisatrice IMS, disponible pour les clientes et clients payants sur demande. Consultez [Contrôle d’accès](/help/dashboards/access-control.md).
 
