@@ -1,7 +1,7 @@
 ---
 title: Affirmations sur la marque
 description: Découvrez comment les allégations de marque dans Adobe Brand Visibility révèlent ce que les systèmes d’IA disent de votre marque et comment elles vérifient les allégations par rapport aux preuves, afin que vous puissiez identifier les perceptions, hiérarchiser les allégations et agir.
-source-git-commit: 32edaa22039f2ef284f9ca010d3dc890f3c12231
+source-git-commit: 986d237443f7c1abc785db0c71624825d7277a18
 workflow-type: tm+mt
 source-wordcount: '3092'
 ht-degree: 11%
@@ -54,7 +54,7 @@ Les revendications peuvent être analysées en utilisant les signaux suivants :
 
 Ces signaux permettent de distinguer les déclarations individuelles des perceptions récurrentes qui peuvent nécessiter une attention particulière.
 
-### Fonctionnement de la vérification des faits {#how-fact-checking-works}
+## Fonctionnement de la vérification des faits {#how-fact-checking-works}
 
 La vérification des faits vous aide à comprendre si les affirmations des systèmes d’IA sur votre marque sont étayées par des preuves.
 
