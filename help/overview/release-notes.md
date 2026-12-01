@@ -26,15 +26,28 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: d0cf4452d13533465966189fc4593c63e7279357
+source-git-commit: 5395b0268b9387be29f2f5e0c047b1f448dcdcf3
 workflow-type: tm+mt
-source-wordcount: '4062'
-ht-degree: 87%
+source-wordcount: '4344'
+ht-degree: 81%
 ---
 
 # Notes de mise à jour
 
 Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonctionnalités, des améliorations et des correctifs. Consultez les notes de mise à jour ci-dessous pour découvrir les modifications apportées à chaque version.
+
+## 2026-11-30
+
+**Nouveautés :**
+* **MCP &amp; Ask ABV**
+  * **Serveur MCP ABV pour les clients payants** - Connectez Adobe Brand Visibility à des assistants d’IA externes tels que ChatGPT, Claude et Microsoft Copilot pour accéder aux informations sur les visibilités des marques, analyser les performances sur les plateformes d’IA, identifier les opportunités d’optimisation et agir directement au sein de l’assistant d’IA de votre choix.
+  * **Demander à ABV de payer les clients** - Présentation d’un assistant d’IA conversationnelle intégré au produit qui permet aux utilisateurs d’explorer les données de visibilité des marques, de découvrir des informations, de comprendre les facteurs de performance et d’identifier des recommandations exploitables à l’aide du langage naturel. Les utilisateurs peuvent également télécharger des documents, des PDF et des images pour fournir un contexte supplémentaire à leur analyse. Enregistrez les analyses fréquemment utilisées en tant que recettes privées réutilisables en demandant à l’assistant de les enregistrer et de les réexécuter par nom pour rationaliser les workflows d’analyse récurrents.
+* **Page Aperçu amélioré**
+  * Le tableau de bord de présentation remanié aide les clients à comprendre les performances de leur marque sur les plateformes d’IA, ce qui peut entraîner des modifications des performances et sur quoi se concentrer ensuite. Les clients peuvent explorer les tendances du trafic de recommandation ainsi que les déploiements d’optimisation et les événements d’IA externes, étudier les modifications de performances à l’aide de l’option Ask ABV et découvrir les actions recommandées en fonction de leur dernière stratégie d’invite, des revendications de marque et des opportunités d’optimisation.
+* **Tableaux De Bord Personnalisés**
+  * Les clients payants peuvent créer des tableaux de bord personnalisés qui rassemblent des mesures relatives à la présence des marques, au sentiment, aux performances concurrentielles, au trafic d’agents, au trafic de recommandation et aux opportunités d’optimisation. Les clients peuvent tirer parti de tableaux de bord préconfigurés ou créer leurs propres tableaux de bord avec des visualisations, des dimensions, des filtres et des annotations d’événement personnalisables pour répondre à leurs besoins uniques en matière d’analyse et de création de rapports.
+* **Vérification Des Faits Relatifs Aux Revendications De Marque**
+  * Identifiez les affirmations inexactes ou trompeuses faites par ChatGPT au sujet de votre marque. La vérification des faits valide automatiquement les revendications par rapport au contenu de la marque et aux sources tierces faisant autorité, fournit des preuves à l’appui et fait apparaître les recommandations d’optimisation sur site et hors site pour corriger les inexactitudes. Disponible pour les clients payants.
 
 ## 2026-11-20
 
