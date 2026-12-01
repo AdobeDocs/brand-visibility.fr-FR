@@ -26,15 +26,28 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: d0cf4452d13533465966189fc4593c63e7279357
+source-git-commit: 5395b0268b9387be29f2f5e0c047b1f448dcdcf3
 workflow-type: tm+mt
-source-wordcount: '4062'
-ht-degree: 87%
+source-wordcount: '4344'
+ht-degree: 81%
 ---
 
 # Notes de mise à jour
 
 Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonctionnalités, des améliorations et des correctifs. Consultez les notes de mise à jour ci-dessous pour découvrir les modifications apportées à chaque version.
+
+## 2026-11-30
+
+**Nouveautés :**
+* **MCP &amp; Ask ABV**
+  * **Serveur MCP ABV pour les clients payants** - Connectez Adobe Brand Visibility à des assistants d’IA externes tels que ChatGPT, Claude et Microsoft Copilot pour accéder aux informations sur les visibilités des marques, analyser les performances sur les plateformes d’IA, identifier les opportunités d’optimisation et agir directement au sein de l’assistant d’IA de votre choix.
+  * **Demander à ABV de payer les clients** - Présentation d’un assistant d’IA conversationnelle intégré au produit qui permet aux utilisateurs d’explorer les données de visibilité des marques, de découvrir des informations, de comprendre les facteurs de performance et d’identifier des recommandations exploitables à l’aide du langage naturel. Les utilisateurs peuvent également télécharger des documents, des PDF et des images pour fournir un contexte supplémentaire à leur analyse. Enregistrez les analyses fréquemment utilisées en tant que recettes privées réutilisables en demandant à l’assistant de les enregistrer et de les réexécuter par nom pour rationaliser les workflows d’analyse récurrents.
+* **Page Aperçu amélioré**
+  * Le tableau de bord de présentation remanié aide les clients à comprendre les performances de leur marque sur les plateformes d’IA, ce qui peut entraîner des modifications des performances et sur quoi se concentrer ensuite. Les clients peuvent explorer les tendances du trafic de recommandation ainsi que les déploiements d’optimisation et les événements d’IA externes, étudier les modifications de performances à l’aide de l’option Ask ABV et découvrir les actions recommandées en fonction de leur dernière stratégie d’invite, des revendications de marque et des opportunités d’optimisation.
+* **Tableaux De Bord Personnalisés**
+  * Les clients payants peuvent créer des tableaux de bord personnalisés qui rassemblent des mesures relatives à la présence des marques, au sentiment, aux performances concurrentielles, au trafic d’agents, au trafic de recommandation et aux opportunités d’optimisation. Les clients peuvent tirer parti de tableaux de bord préconfigurés ou créer leurs propres tableaux de bord avec des visualisations, des dimensions, des filtres et des annotations d’événement personnalisables pour répondre à leurs besoins uniques en matière d’analyse et de création de rapports.
+* **Vérification Des Faits Relatifs Aux Revendications De Marque**
+  * Identifiez les affirmations inexactes ou trompeuses faites par ChatGPT au sujet de votre marque. La vérification des faits valide automatiquement les revendications par rapport au contenu de la marque et aux sources tierces faisant autorité, fournit des preuves à l’appui et fait apparaître les recommandations d’optimisation sur site et hors site pour corriger les inexactitudes. Disponible pour les clients payants.
 
 ## 2026-11-20
 
@@ -300,7 +313,7 @@ Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonct
 **Nouveautés :**
 
 * **Expérience axée sur la marque - Désormais en disponibilité générale** : les nouvelles clientes et les nouveaux clients disposent par défaut de l’interface d’utilisation axée sur la marque avec une configuration axée sur l’intégration. Consultez [Expérience axée sur la marque](/help/overview/quick-start.md#brand-centric-experience).
-* **[Intégration d’Adobe Analytics &#x200B;](/help/dashboards/adobe-analytics-integration.md) - Désormais en disponibilité générale** : les clientes et clients payants peuvent connecter Adobe Analytics pour mesurer le trafic de recommandation et l’impact commercial.
+* **[Intégration d’Adobe Analytics ](/help/dashboards/adobe-analytics-integration.md) - Désormais en disponibilité générale** : les clientes et clients payants peuvent connecter Adobe Analytics pour mesurer le trafic de recommandation et l’impact commercial.
 * **Expérience d’essai mise à jour** : un chemin guidé pour déployer des optimisations sur 10 URL pour un type d’opportunité ; les autres opportunités sont floutées pour les clientes et clients payants. Consultez [Démarrage rapide](/help/overview/quick-start.md).
 * **Notifications** : une notification sous forme de cloche in-app vous avertit lorsque les optimisations sont mises en ligne.
 
@@ -367,7 +380,7 @@ Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonct
 * **Mise à jour de la terminologie de l&#39;interface d’utilisation : « Région » devient « Marché »** : terminologie mise à jour dans l’ensemble de l’interface d’utilisation.
 * **Vérifications automatiques de la configuration CDN** : vérification du blocage de l’accès aux pages, avec des recommandations guidées. Consultez [Vue d’ensemble du transfert de journaux avec BYOCDN](/help/overview/log-forwarding/log-forwarding-overview.md).
 * **Filtrage plus intelligent du type d’appareil pour le trafic de recommandation LLM** : les filtres s&#39;ajustent désormais dynamiquement en fonction des données disponibles. Consultez [Trafic de recommandation](/help/dashboards/referral-traffic.md).
-* **Info-bulles d’aide contextuelle pour[&#x200B; Trafic de recommandation](/help/dashboards/referral-traffic.md)** : info-bulles d’aide intégrées ajoutées pour des explications rapides.
+* **Info-bulles d’aide contextuelle pour[ Trafic de recommandation](/help/dashboards/referral-traffic.md)** : info-bulles d’aide intégrées ajoutées pour des explications rapides.
 * **Nouvelle expérience d’analyse Wikipédia (optimisation hors site)** : une interface d’utilisation dédiée pour améliorer la présence sur Wikipédia, avec des onglets Détails de l’article, Comparaison du marché et Suggestions. Consultez [Analyse Wikipédia](/help/dashboards/opportunities/wikipedia-analysis.md).
 * **Contrôle d’accès de base (clientes et clients payants uniquement)** : contrôle d’accès utilisant les profils d’utilisateur et d’utilisatrice IMS, disponible pour les clientes et clients payants sur demande. Consultez [Contrôle d’accès](/help/dashboards/access-control.md).
 
