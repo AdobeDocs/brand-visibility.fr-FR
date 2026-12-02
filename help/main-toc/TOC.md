@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: 'Dynamisez votre marque avec Adobe Brand Visibility. Suivez des mentions, découvrez des informations et imposez-vous dans la recherche optimisée par l’IA. Prenez le contrôle de votre visibilité : commencez à l’optimiser dès maintenant !'
 color: red
-source-git-commit: 2ca46fa9167d0a39c25f4f73915f33578efa831b
+source-git-commit: 03ca32f620fbd22315e3787cee33efba59a6280c
 workflow-type: tm+mt
-source-wordcount: '250'
-ht-degree: 94%
+source-wordcount: '253'
+ht-degree: 93%
 ---
 
 # Adobe Brand Visibility {#using}
@@ -31,7 +31,7 @@ ht-degree: 94%
     + [Présentation de Brand Visibility](/help/dashboards/brand-visibility-overview.md)
     + [Présence de la marque (avec Semrush)](/help/dashboards/brand-presence-semrush.md)
     + [Présence de la marque (version d’essai)](/help/dashboards/brand-presence-trial.md)
-    + [Affirmations sur la marque](/help/dashboards/brand-claims.md)
+    + [Allégations relatives à la marque](/help/dashboards/brand-claims.md)
   + [Trafic généré par l’IA agentique](/help/dashboards/agentic-traffic.md)
   + [Trafic de recommandation](/help/dashboards/referral-traffic.md)
   + [Inspecteur d’URL](/help/dashboards/url-inspector.md)
@@ -82,6 +82,7 @@ ht-degree: 94%
   + [Contrôle d’accès](/help/dashboards/access-control.md)
   + [Intégration d’Adobe Analytics](/help/dashboards/adobe-analytics-integration.md)
   + [Intégration de Google Analytics](/help/dashboards/google-analytics-integration.md)
+  + [Intégration d’Adobe Commerce](/help/dashboards/adobe-commerce-integration.md)
   + [Intégration de Customer Journey Analytics](/help/dashboards/customer-journey-analytics-integration.md)
   + [Suggestions Semrush](/help/dashboards/semrush-suggestions.md)
   + [Tentative de citation](/help/dashboards/citation-attempt.md)
