@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 4919b6b556b3357a054ae01a3f7c15cfa6821afc
 workflow-type: tm+mt
-source-wordcount: '1270'
-ht-degree: 100%
+source-wordcount: '1288'
+ht-degree: 96%
 ---
 
 # Enrichissement du catalogue de produits
@@ -39,10 +39,6 @@ Elle met en évidence deux mesures clés en un coup d’œil :
 - **Trafic généré par l’IA agentique** — Nombre total de visites et d’interactions sur un site qui sont initiées et dirigées par des agents d’IA autonomes (tels que des assistants ou des robots optimisés par LLM) agissant au nom des personnes pour découvrir et récupérer du contenu, ou bien interagir avec ce dernier.
 
 ![Tableau de bord d’enrichissement du catalogue de produits](/help/dashboards/opportunities/assets/enrich-product-catalog-overview.png)
-
->[!NOTE]
->
->Cette opportunité est actuellement dans Bêta et peut être activée par la clientèle Adobe Commerce. Contactez votre gestionnaire de compte pour accéder à la version bêta.
 
 ## Fonctionnement
 
@@ -77,11 +73,11 @@ Les suggestions sont organisées en trois vues : **Suggestions actuelles**, **S
 
 Une fois que vous avez révisé et éventuellement modifié les suggestions de vos produits sélectionnés, cliquez sur **Déployer les optimisations** pour publier le nom et la description du produit mis à jour dans votre catalogue Adobe Commerce. Une boîte de dialogue de confirmation affiche les produits sélectionnés et les modifications appliquées. Après confirmation, un écran de résultats confirme quels produits ont été correctement mis à jour.
 
-Les enrichissements étant directement appliqués au catalogue Adobe Commerce, les noms et descriptions de produits mis à jour sont immédiatement disponibles sur tous les canaux qui utilisent votre catalogue, y compris vos storefronts, vos flux de publicités et toutes les intégrations directes de produits LLM. Cela garantit que chaque surface sur laquelle apparaît votre produit communique des informations cohérentes et de haute qualité.
+Les enrichissements étant directement appliqués au catalogue Adobe Commerce, les noms et descriptions de produits mis à jour sont immédiatement disponibles sur tous les canaux qui utilisent votre catalogue, y compris vos storefronts, vos flux de publicités et toutes les intégrations directes de produits LLM. Cela garantit que chaque surface sur laquelle apparaît votre produit communique des informations cohérentes et de haute qualité. Consultez la [documentation Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/enrich-products/enrich-product-catalog) pour en savoir plus sur l’enrichissement du catalogue dans l’administration Commerce.
 
 >[!NOTE]
 >
->L’enrichissement du catalogue nécessite la connexion d’Adobe Brand Visibility à Adobe Commerce. Si votre instance Commerce n’est pas encore connectée à Adobe Brand Visibility, vous accédez à la configuration de la connexion avant que les enrichissements puissent être appliqués.
+>L’enrichissement du catalogue nécessite la connexion d’Adobe Brand Visibility à Adobe Commerce. Si votre instance Commerce n’est pas encore connectée à Adobe Brand Visibility, vous accédez à la configuration de la connexion avant que les enrichissements puissent être appliqués. [En savoir plus](../adobe-commerce-integration.md) sur la connexion d’Adobe Commerce on Cloud ou de Adobe Commerce Optimizer à Adobe Brand Visibility.
 
 ![Boîte de dialogue Appliquer les enrichissements](/help/dashboards/opportunities/assets/enrich-product-catalog-deploy.png)
 

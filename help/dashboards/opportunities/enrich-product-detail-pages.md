@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 2d7e602237eaca26edfca66190c0afac2302bcbe
 workflow-type: tm+mt
-source-wordcount: '1216'
-ht-degree: 100%
+source-wordcount: '1234'
+ht-degree: 98%
 ---
 
 # Enrichissement des pages de détails du produit
@@ -78,7 +78,7 @@ L’optimisation est transmise exclusivement aux agents utilisateurs et utilisat
 >
 >Le déploiement des optimisations requiert (1) de connecter Adobe Brand Visibility à Adobe Commerce et (2) de terminer le processus d’intégration à Optimize at Edge.
 
-Si votre instance Commerce n’est pas encore connectée à Adobe Brand Visibility, vous accédez à la configuration de la connexion avant que les enrichissements puissent être appliqués.
+Si votre instance Commerce n’est pas encore connectée à Adobe Brand Visibility, vous accédez à la configuration de la connexion avant que les enrichissements puissent être appliqués. [En savoir plus](../adobe-commerce-integration.md) sur la connexion d’Adobe Commerce on Cloud ou de Adobe Commerce Optimizer à Adobe Brand Visibility.
 
 Si vous n’avez pas encore effectué l’intégration, cliquer sur **Déployer des optimisations** vous redirigera vers le processus d’intégration. Pour plus d’informations sur le fonctionnement d’Optimize at Edge, les fournisseurs de réseau CDN pris en charge et le processus d’intégration, consultez la page [Optimize at Edge](https://experienceleague.adobe.com/fr/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge).
 
