@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 6564f05c06d147d2d0535c02899bc0cd673f8866
 workflow-type: tm+mt
-source-wordcount: '1253'
-ht-degree: 100%
+source-wordcount: '1298'
+ht-degree: 96%
 ---
 
 # Trafic généré par l’IA agentique {#agentic-traffic}
@@ -41,6 +41,12 @@ Cette page contient les éléments suivants :
 * [Tendances du trafic généré par l’IA agentique](#agentic-trends)
 * [Meilleures et pires performances](#top-bottom-movers)
 * [Analyse des performances des URL et des agents utilisateurs](#user-url-performance)
+
+## Importance du transfert de journaux CDN pour les marketeurs
+
+Cette vidéo vous aide à comprendre pourquoi les robots et les agents d’IA ne peuvent pas lire une page comme les humains, à voir pourquoi le transfert de journal sur le réseau CDN déverrouille la visibilité sur le trafic d’agent/IA et à comprendre comment cette visibilité permet d’optimiser sur Edge.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507113/?captions=fre_fr&learn=on){transcript=true}
 
 ## Transfert des journaux CDN {#cdn-setup}
 
