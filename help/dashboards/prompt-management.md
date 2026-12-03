@@ -1,10 +1,10 @@
 ---
 title: Gestion des prompts
 description: Dans Adobe Brand Visibility (anciennement LLM Optimizer), apprenez à utiliser la gestion des prompts pour définir, organiser et gérer les prompts utilisés pour mesurer la visibilité de votre marque sur les plateformes d’IA.
-source-git-commit: 63b6d18ba7584e9a822aabeabe6f3f21c2c7a4fe
+source-git-commit: c89be284f69762d1c0c5b394bb5a87427c74c85e
 workflow-type: tm+mt
-source-wordcount: '1249'
-ht-degree: 100%
+source-wordcount: '1288'
+ht-degree: 96%
 ---
 
 # Gestion des prompts {#prompt-management}
@@ -22,6 +22,12 @@ Utiliser la gestion des prompts pour : {#use-prompt-management-to}
 * créer et affiner votre stratégie de prompts ;
 * gérer les prompts utilisés pour mesurer la visibilité ;
 * surveiller la couverture des prompts dans les catégories, les modes et les URL suivies.
+
+## Invite de stratégie - Ignorer les conjectures
+
+Cette vidéo illustre ce qu’est la stratégie d’invite, comment s’appuyer sur la stratégie d’invite de Brand Visibility au lieu de créer un ensemble d’invites synthétique à partir de zéro, et comment utiliser la stratégie d’invite dans Adobe Brand Visibility.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507102/?learn=on){transcript=true}
 
 ## Fonctionnalités de la gestion des prompts {#capabilities}
 
