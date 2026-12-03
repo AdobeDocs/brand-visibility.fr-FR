@@ -27,7 +27,7 @@ Utiliser la gestion des prompts pour : {#use-prompt-management-to}
 
 Cette vidéo illustre ce qu’est la stratégie d’invite, comment s’appuyer sur la stratégie d’invite de Brand Visibility au lieu de créer un ensemble d’invites synthétique à partir de zéro, et comment utiliser la stratégie d’invite dans Adobe Brand Visibility.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507102/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507130/?captions=fre_fr&learn=on){transcript=true}
 
 ## Fonctionnalités de la gestion des prompts {#capabilities}
 
