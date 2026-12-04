@@ -2,6 +2,7 @@
 title: Restauration de la visibilité du contenu
 description: Découvrez comment Adobe Brand Visibility identifie les pages où le contenu critique est masqué pour les agents IA et comment récupérer cette visibilité à l’aide de l’optimisation basée sur Edge.
 feature: Opportunities
+nudge: edit
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
 product_v2:
@@ -25,10 +26,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 48f036b083651e9e05d7f931106306a7e50a42e0
 workflow-type: tm+mt
-source-wordcount: '933'
-ht-degree: 100%
+source-wordcount: '971'
+ht-degree: 95%
 ---
 
 # Restauration de la visibilité du contenu
@@ -45,7 +46,7 @@ Elle présente trois mesures clés en un coup d’œil :
 
 ![Tableau de bord Récupérer la visibilité du contenu](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-Pour une présentation vidéo de cette opportunité, vous pouvez regarder [Récupérer la Visibilité du contenu ](https://www.youtube.com/watch?v=BigPyJssFCw).
+Pour une présentation vidéo de cette opportunité, vous pouvez regarder [Récupérer la Visibilité du contenu &#x200B;](https://experienceleague.adobe.com/fr/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge).
 
 Cette opportunité peut être optimisée à l’aide d’[Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md). Les optimisations sont destinées exclusivement aux agents d’IA et n’ont pas d’impact sur les visiteurs humains (diffusion uniquement aux robots). Les optimisations sont ensuite appliquées à la couche CDN sans modification du CMS et peuvent être effectives en quelques minutes sans intervention des équipes de développement, ce qui en fait un déploiement rapide et à faible risque.
 
@@ -86,6 +87,12 @@ Une fois que vous avez examiné les suggestions et sélectionné les URL à opti
 >Le processus d’intégration à Optimize at Edge doit être terminé pour pouvoir déployer des optimisations. Si vous n’avez pas encore effectué l’intégration, cliquer sur **Déployer des optimisations** vous redirigera vers le processus d’intégration. Pour plus d’informations sur le fonctionnement d’Optimize at Edge, les fournisseurs de réseau CDN pris en charge et le processus d’intégration, consultez la page [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md).
 
 Boîte de dialogue ![Déployer sur Edge](/help/dashboards/opportunities/assets/recover-content-visibility-deploy.png)
+
+## Récupération de la visibilité du contenu : choisir les bonnes pages
+
+Dans cette vidéo, vous découvrirez pourquoi Recover Visibility a besoin d&#39;un volume (plus de 20 URL) pour fonctionner et comment le configurer correctement.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3509014/?captions=fre_fr&learn=on){transcript=true}
 
 ## Tester l’opportunité avec la démo
 
