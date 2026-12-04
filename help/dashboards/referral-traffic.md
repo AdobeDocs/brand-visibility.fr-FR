@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
+source-git-commit: 4a47e88d009cd24d87cd9940ca4278ec10cf7026
 workflow-type: tm+mt
-source-wordcount: '741'
-ht-degree: 100%
+source-wordcount: '743'
+ht-degree: 97%
 ---
 
 # Trafic de recommandation
@@ -90,7 +90,7 @@ Après avoir sélectionné le filtre souhaité, cliquez sur **Appliquer les filt
 
 Le tableau de bord met en évidence les performances globales de recommandation en affichant des mesures clés, notamment :
 
-* **Trafic de recommandation provenant des LLM** : trafic total provenant de personnes qui ont cliqué sur des liens de citation dans des réponses générées par l’IA.
+* **Trafic de recommandation à partir de LLM** - Trafic total des utilisateurs humains qui ont cliqué sur des liens de citation ou des annonces dans les réponses générées par l’IA.
 * **Taux de consentement** : pourcentage de visiteurs et visiteuses qui acceptent un prompt de consentement.
 * **Taux de rebond** : pourcentage de sessions provenant de sources de recommandation qui n’ont eu aucun événement d’engagement.
 
