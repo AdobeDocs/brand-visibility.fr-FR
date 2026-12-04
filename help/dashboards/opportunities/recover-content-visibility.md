@@ -92,7 +92,7 @@ Boîte de dialogue ![Déployer sur Edge](/help/dashboards/opportunities/assets/r
 
 Dans cette vidéo, vous découvrirez pourquoi Recover Visibility a besoin d&#39;un volume (plus de 20 URL) pour fonctionner et comment le configurer correctement.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509014/?captions=fre_fr&learn=on){transcript=true}
 
 ## Tester l’opportunité avec la démo
 
