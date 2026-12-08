@@ -21,7 +21,7 @@ Utilisez la tâche correspondant à la source de votre catalogue :
 
 - [[!DNL Adobe Commerce Cloud] ou un déploiement sur site ou  [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
-- [Plateforme commerciale tierce](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/overview)
+- [Plateforme commerciale tierce](https://experienceleague.adobe.com/fr/docs/commerce/abv-integration/overview)
 
 ## Conditions préalables courantes
 
