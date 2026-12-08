@@ -3,9 +3,9 @@ title: Intégration d’Adobe Commerce
 description: Découvrez comment connecter Adobe Commerce Cloud ou sur site, [!DNL Adobe Commerce as a Cloud Service], Adobe Commerce Optimizer ou un catalogue tiers à [!DNL Adobe Brand Visibility].
 role: Admin, User
 recommendations: noCatalog
-source-git-commit: d30d8e3a0003dfea811590b3e56868a2b3f1a6cb
+source-git-commit: 957b4455fa1fa01ac788bc92fa688426513b79b6
 workflow-type: tm+mt
-source-wordcount: '952'
+source-wordcount: '947'
 ht-degree: 2%
 ---
 
@@ -21,7 +21,7 @@ Utilisez la tâche correspondant à la source de votre catalogue :
 
 - [[!DNL Adobe Commerce Cloud] ou un déploiement sur site ou  [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
-- [Plateforme commerciale tierce](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/third-party-commerce/third-party-commerce)
+- [Plateforme commerciale tierce](https://experienceleague.adobe.com/fr/docs/commerce/abv-integration/overview)
 
 ## Conditions préalables courantes
 
