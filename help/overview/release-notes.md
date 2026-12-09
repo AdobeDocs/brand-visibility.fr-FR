@@ -26,15 +26,22 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 5395b0268b9387be29f2f5e0c047b1f448dcdcf3
+source-git-commit: a5c9d0734c65763c16d1d1db1e67323d6925e86e
 workflow-type: tm+mt
-source-wordcount: '4344'
-ht-degree: 81%
+source-wordcount: '4435'
+ht-degree: 80%
 ---
 
 # Notes de mise à jour
 
 Adobe Brand Visibility est mis à jour régulièrement avec de nouvelles fonctionnalités, des améliorations et des correctifs. Consultez les notes de mise à jour ci-dessous pour découvrir les modifications apportées à chaque version.
+
+## 2026-12-02
+
+**Nouveautés :**
+
+* **Limites D&#39;Invite**
+  * Adobe Brand Visibility applique désormais des limites d’invite en fonction de l’attribution d’invite convenue par le client, partagée sur toutes les marques et tous les marchés au sein de son organisation. Les clients peuvent afficher l&#39;utilisation rapide, la capacité restante et les répartitions d&#39;allocation par marque et marché directement dans la bibliothèque d&#39;invites. Les bannières intégrées au produit dans la bibliothèque d’invites avertissent les clients lorsqu’ils approchent ou ont atteint leur limite d’invite. Une fois la limite atteinte, les clients doivent supprimer les invites existantes ou acheter de la capacité d&#39;invite supplémentaire avant de pouvoir ajouter ou importer de nouvelles invites.
 
 ## 2026-11-30
 
