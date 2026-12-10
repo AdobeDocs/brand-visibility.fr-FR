@@ -1,21 +1,21 @@
 ---
 title: Demandez à ABV en action
 description: Découvrez comment utiliser Ask ABV dans Adobe Brand Visibility pour obtenir des réponses rapides sur votre marque et explorez les informations permettant de résoudre les problèmes d’entreprise à l’aide du langage naturel.
-source-git-commit: 2b15ef22753836d9ea4eaec40b152b32cec9bd14
+source-git-commit: 71cddac2ae913bc182ee79439b5e57ff1c44de69
 workflow-type: tm+mt
-source-wordcount: '678'
+source-wordcount: '1085'
 ht-degree: 0%
 ---
 
 # Demandez à ABV en action {#ask-abv-in-action}
 
-Ask ABV vous aide à comprendre la visibilité de votre marque en matière d’IA, à étudier les performances, à identifier les opportunités d’amélioration et à évaluer l’impact de vos efforts d’optimisation à l’aide du langage naturel.
+Ask ABV vous aide à comprendre la visibilité de votre marque sur l’IA, à étudier les performances, à identifier les opportunités d’amélioration et à évaluer l’impact de vos efforts d’optimisation à l’aide du langage naturel.
 
-Qu’il s’agisse de répondre à une question rapide ou d’explorer un problème d’entreprise complexe, Ask ABV vous permet d’interagir avec vos données Adobe Brand Visibility sans avoir à parcourir plusieurs tableaux de bord.
+Qu’il s’agisse de répondre à une question rapide, d’explorer un problème commercial complexe ou de créer des workflows réutilisables avec des compétences personnalisées, Ask ABV vous permet d’interagir avec vos données Adobe Brand Visibility sans avoir à parcourir plusieurs tableaux de bord.
 
 ## Obtenez des réponses rapides sur votre marque {#get-quick-answers}
 
-Posez des questions sur les performances de votre marque, les invites surveillées, le trafic IA, les citations et l&#39;activité d&#39;optimisation.
+Posez des questions sur les performances de votre marque, les invites surveillées, le trafic d’IA, les citations et l’activité d’optimisation.
 
 | Je veux comprendre | Essayez de demander à ABV |
 |---|---|
@@ -37,7 +37,7 @@ Allez au-delà des mesures individuelles en posant des questions de suivi, en ex
 
 ### Cas d’utilisation 1 : préparation d’une révision commerciale {#use-case-1}
 
-Essayez cette conversation pour vous préparer à un examen mensuel de votre entreprise au cours duquel vous partagerez les performances de votre marque sur l’ensemble des plateformes d’IA, ce qui a changé et sur quoi votre équipe doit se concentrer.
+Essayez cette conversation pour vous préparer à une analyse commerciale mensuelle afin de partager les performances de votre marque sur l’ensemble des plateformes d’IA, ce qui a changé et sur quoi votre équipe doit se concentrer.
 
 1. Comment se porte ma marque en Recherche optimisée par l&#39;IA au cours des 30 derniers jours ?
 
@@ -91,3 +91,51 @@ Essayez cette conversation pour comprendre si les plateformes d’IA peuvent dé
 1. Les robots d’IA rencontrent-ils des erreurs lors de l’accès aux pages importantes ?
 1. Quelles pages fréquemment consultées sont rarement citées dans les réponses générées par l’IA ?
 1. Quelles opportunités dois-je explorer pour améliorer la visibilité du contenu et des citations ?
+
+## Créer des workflows réutilisables avec des compétences personnalisées {#custom-skills}
+
+Les compétences personnalisées de Ask ABV vous permettent de transformer les analyses conversationnelles en workflows réutilisables et adaptés aux besoins de votre entreprise. Au lieu de recréer les mêmes instructions chaque fois que vous effectuez une analyse, vous pouvez enregistrer le workflow en tant que compétence et l’exécuter à la demande à l’aide des dernières données disponibles.
+
+Utilisez les compétences personnalisées pour normaliser les activités récurrentes telles que les rapports de performance, l’analyse de la concurrence, la surveillance de la perception de la marque et la planification de l’optimisation.
+
+### Création d’une compétence personnalisée {#create-custom-skill}
+
+1. Commencez une conversation dans Demandez ABV et décrivez l&#39;analyse que vous souhaitez effectuer.
+1. Affinez l’analyse par le biais de questions de suivi afin de refléter vos priorités commerciales, vos mesures préférées et le format de sortie.
+1. Demandez à ABV de créer une compétence basée sur la conversation.
+1. Passez en revue la définition de compétence proposée, y compris son nom, sa description et les exemples de recherche.
+1. Confirmez pour enregistrer la compétence.
+
+   ![Demandez à ABV de vous proposer une compétence Hebdomadaire d&#39;exposé sur le leadership GEO avec nom, description et exemples de recherches](/help/dashboards/abv-mcp/assets/ask-abv-create-custom-skill.png)
+
+### Accéder à vos compétences et les exécuter {#access-run-skills}
+
+Accédez à **Mes compétences** dans Demander à ABV d’accéder à vos compétences enregistrées.
+
+Vous pouvez :
+
+* Recherchez les compétences créées précédemment.
+* Exécuter une compétence directement depuis **Mes compétences**.
+* Appelez une compétence enregistrée par le biais d’une conversation en langage naturel dans Ask ABV.
+* Supprimer les compétences qui ne sont plus nécessaires.
+
+Chaque fois que vous exécutez une compétence, Ask ABV utilise les dernières données disponibles tout en conservant les exigences d&#39;analyse définies dans la compétence.
+
+![Panneau Mes compétences dans Ask ABV affichant une compétence enregistrée avec les options d&#39;exécution et de suppression](/help/dashboards/abv-mcp/assets/ask-abv-my-skills.png)
+
+### Cas pratique : créer un briefing hebdomadaire sur le leadership GÉO {#use-case-weekly-briefing}
+
+Essayez cette conversation pour créer un workflow réutilisable afin de signaler les performances de visibilité de l’IA de votre marque à votre équipe de direction.
+
+1. Créer un briefing hebdomadaire sur les performances GEO pour ma marque Incluez les changements hebdomadaires dans la visibilité des marques, la part de voix concurrentielle, la performance des sujets, les tendances de citations et les trois principales actions recommandées.
+1. Personnalisez cette séance d’information pour un vice-président du marketing. Concentrez-vous sur les invites sans marque, mettez en évidence les modifications importantes, incluez un résumé et des recommandations distinctes pour les actions sur site et hors site.
+1. Créez une compétence réutilisable pour cette analyse appelée Weekly GEO Leadership Briefing.
+1. Examinez et confirmez la compétence proposée.
+
+La prochaine fois que vous devrez préparer votre exposé sur le leadership, exécutez la compétence enregistrée à partir de **Mes compétences** ou demandez :
+
+Exécuter ma compétence Weekly GEO Leadership Briefing.
+
+Ask ABV génère un briefing mis à jour sans que vous ayez à recréer la conversation originale.
+
+![Demandez à ABV d&#39;exécuter la compétence Weekly GEO Leadership Briefing avec des mesures clés, un graphique de visibilité de source quotidienne et des lacunes thématiques](/help/dashboards/abv-mcp/assets/ask-abv-run-custom-skill.png)
