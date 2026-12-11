@@ -52,7 +52,7 @@ Lorsque vous déployez une opportunité RVC à partir de la page **Opportunités
 
 À mesure que l’optimisation progresse, Espace de travail des opportunités met automatiquement à jour la stratégie et suit chaque étape du cycle de vie de l’optimisation :
 
-* Nombre de référence d’éléments collectés
+* Référence collectée
 * Optimisation déployée
 * Mesure de l’impact
 * Expérience terminée

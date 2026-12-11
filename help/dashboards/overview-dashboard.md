@@ -125,7 +125,7 @@ Utilisez le tableau de bord Présentation pour :
 
 1. Connectez-vous à Adobe Brand Visibility.
 1. Accédez à **Aperçu**.
-1. Sélectionnez la marque à analyser à l’aide du sélecteur **Marque**.
+1. Select la marque que vous souhaitez analyser à l’aide du sélecteur **Marque**.
 
 ![Tableau de bord de présentation (version d&#39;essai) montrant la visibilité du contenu, les mesures de performances clés, la répartition du sentiment, la comparaison du marché, les tendances du trafic et les dernières opportunités](/help/dashboards/assets/overview-trial-dashboard.png)
 
@@ -138,8 +138,8 @@ Utilisez les filtres disponibles en haut du tableau de bord pour affiner votre a
 | Période | Sélectionnez la période de création de rapports. |
 | Site | Sélectionnez le site web que vous souhaitez analyser. |
 | Plateforme | Sélectionnez la plateforme d’IA. |
-| Catégorie | Sélectionnez la catégorie d’invite. |
-| Marché | Sélectionnez le marché que vous souhaitez analyser. |
+| Catégorie | Select la catégorie d’invite. |
+| Marché | Select le marché que vous souhaitez analyser. |
 
 ### Visibilité du contenu {#content-visibility}
 
@@ -147,7 +147,7 @@ La section Visibilité du contenu indique dans quelle mesure le contenu de votre
 
 Le score de Visibilité du contenu s’affiche sous la forme d’un pourcentage, accompagné d’une évaluation de la visibilité du contenu de votre site web.
 
-Sélectionnez **Voir ce que l’IA ne peut pas lire** pour examiner les problèmes de visibilité du contenu.
+Select **Découvrez ce que l’IA ne peut pas lire** pour examiner les problèmes de visibilité du contenu.
 
 ### Renforcer votre stratégie de prompt {#prompting-strategy}
 
@@ -155,7 +155,7 @@ Cette section fournit des conseils sur les étapes suivantes recommandées et af
 
 Selon l’étape recommandée, vous pouvez accéder à des actions pertinentes, telles que la connexion de votre réseau CDN pour activer l’analyse du trafic IA.
 
-Sélectionnez **Voir toutes les sources** pour explorer les sources de données disponibles.
+Select **Voir toutes les sources** pour explorer les sources de données disponibles.
 
 ### Mesures de performances clés {#key-metrics}
 

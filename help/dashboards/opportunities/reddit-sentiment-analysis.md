@@ -62,7 +62,7 @@ Les familles d’intention de recommandation regroupent les recommandations par 
 
 ![Onglet Recommandations](/help/dashboards/opportunities/assets/reddit-sentiment-recommendations.png)
 
-Utilisez la **famille d’intentions** pour filtrer les recommandations et le **type de brief** pour vous concentrer sur les briefs correspondants. Sélectionnez **Afficher les résumés** sur une recommandation de révision de ses résumés. Utilisez le contrôle de justification de recommandation, le cas échéant, pour voir pourquoi il est important.
+Utilisez la **famille d’intentions** pour filtrer les recommandations et le **type de brief** pour vous concentrer sur les briefs correspondants. Select **Afficher les résumés** sur une recommandation de révision de ses résumés. Utilisez le contrôle de justification de recommandation, le cas échéant, pour voir pourquoi il est important.
 
 ### Review briefs
 
@@ -77,7 +77,7 @@ Un mémoire transforme une recommandation en un produit livrable proposé, tel q
 
 ![Tableau des résumés](/help/dashboards/opportunities/assets/reddit-sentiment-briefs.png)
 
-Sélectionnez l’icône **Sources** (**Afficher les sources de ce résumé**) pour afficher les threads Reddit derrière le résumé. Le tableau comprend :
+Select de l’icône **Sources** (**Afficher les sources de ce résumé**) pour afficher les threads Reddit derrière le résumé. Le tableau comprend :
 
 - **Fil de discussion** : titre et lien vers le fil de discussion Reddit.
 - **Subreddit** — Le subreddit dans lequel le thread a été publié.
@@ -90,7 +90,7 @@ Sélectionnez l’icône **Sources** (**Afficher les sources de ce résumé**) p
 
 ### Utiliser des résumés
 
-- Sélectionnez **Ouvrir le brief** pour consulter son propriétaire, ses livrables, sa justification et sa spécification détaillée.
+- Select **Ouvrez un brief** pour consulter son propriétaire, ses livrables, sa justification et sa spécification détaillée.
 - Dans le résumé, faites défiler l’écran jusqu’à **Copier le résumé** ou **Télécharger le résumé**. Ces actions sont également disponibles dans le tableau récapitulatif.
 - Lorsque des contrôles de statut sont disponibles, sélectionnez une ou plusieurs briefs et utilisez **Modifier le statut** pour les déplacer entre **En attente**, **En cours**, **Terminé** et **Ignoré**.
 - Lorsque vous y êtes invité, fournissez des commentaires en cas de rejet. Pour renvoyer un brief ignoré à **En attente**, sélectionnez-le dans **Ignoré** et utilisez **Restaurer**.
@@ -124,7 +124,7 @@ Effectue le suivi de la perception de la marque sur les threads analysés avec u
 
 Tableau détaillé des threads Reddit analysés avec les colonnes suivantes :
 
-- **Suggestions** — Nombre de suggestions liées. Sélectionnez un nombre différent de zéro pour ouvrir **Recommendations**.
+- **Suggestions** — Nombre de suggestions liées. Select un nombre différent de zéro pour ouvrir **Recommendations**.
 - **Fil de discussion** : titre et lien vers le fil de discussion Reddit.
 - **Subreddit** — Le subreddit dans lequel le thread a été publié.
 - **Part de voix** — La part de mentions de votre marque par rapport à toutes les marques mentionnées, affichée avec le nombre de mentions de marque et le nombre total de mentions.
@@ -175,13 +175,13 @@ Un résumé est une tâche proposée associée à une recommandation. Il décrit
 
 **Comment agir sur un brief et le partager ?**
 
-Ouvrez le brief pour passer en revue sa spécification et le propriétaire suggéré, et inspecter ses sources liées lorsqu’elles sont disponibles. Sélectionnez **Télécharger le résumé** pour enregistrer la spécification en tant que fichier Markdown (.md) ou utilisez **Copier le résumé** pour copier le texte et le partager avec votre équipe. Lorsque des contrôles d’état sont disponibles, utilisez-les pour suivre la progression. C&#39;est à votre équipe qu&#39;il incombe de réaliser le travail.
+Ouvrez le brief pour passer en revue sa spécification et le propriétaire suggéré, et inspecter ses sources liées lorsqu’elles sont disponibles. Select **Téléchargez le résumé** pour enregistrer la spécification en tant que fichier Markdown (.md) ou utilisez **Copiez le résumé** pour copier le texte et le partager avec votre équipe. Lorsque des contrôles d’état sont disponibles, utilisez-les pour suivre la progression. C&#39;est à votre équipe qu&#39;il incombe de réaliser le travail.
 
 **Puis-je utiliser un brief avec Adobe CX Enterprise Coworker ?**
 
-Si vous avez accès à Coworker, vous pouvez fournir le résumé en tant que contexte dans une conversation. Sélectionnez **+** et **Joindre le fichier** pour charger le fichier Markdown téléchargé si ce format est pris en charge dans votre environnement ; sinon, collez le texte court copié. Demandez à un collègue de vous aider avec un produit livrable, par exemple : « Utilisez ce résumé pour rédiger une réponse utile à la discussion. » Examinez sa sortie et les règles de plateforme pertinentes avant d’agir.
+Si vous avez accès à Coworker, vous pouvez fournir le résumé en tant que contexte dans une conversation. Select **+** et **Joignez un fichier** pour charger le fichier Markdown téléchargé si ce format est pris en charge dans votre environnement ; sinon, collez le texte bref copié. Demandez à un collègue de vous aider avec un produit livrable, par exemple : « Utilisez ce résumé pour rédiger une réponse utile à la discussion. » Examinez sa sortie et les règles de plateforme pertinentes avant d’agir.
 
-Les fonctionnalités et formats de fichiers disponibles dépendent de l’accès et de la configuration de votre entreprise. Il s’agit d’une remise manuelle : le téléchargement d’un brief n’effectue pas en lui-même le travail ou ne met pas à jour son statut dans Brand Visibility. Voir [Prise en main de la conversation avec un collègue](https://experienceleague.adobe.com/fr/docs/coworker/content/chat/ui-guide).
+Les fonctionnalités et formats de fichiers disponibles dépendent de l’accès et de la configuration de votre entreprise. Il s’agit d’une remise manuelle : le téléchargement d’un brief n’effectue pas en lui-même le travail ou ne met pas à jour son statut dans Brand Visibility. Voir [Prise en main de la conversation avec un collègue](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide).
 
 **Pourquoi Reddit est-il important pour recherche optimisée par l’IA ?**
 

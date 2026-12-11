@@ -1,5 +1,5 @@
 ---
-title: Affirmations sur la marque
+title: Allégations relatives à la marque
 description: Découvrez comment les allégations de marque dans Adobe Brand Visibility révèlent ce que les systèmes d’IA disent de votre marque et comment elles vérifient les allégations par rapport aux preuves, afin que vous puissiez identifier les perceptions, hiérarchiser les allégations et agir.
 source-git-commit: 986d237443f7c1abc785db0c71624825d7277a18
 workflow-type: tm+mt
@@ -7,7 +7,7 @@ source-wordcount: '3092'
 ht-degree: 11%
 ---
 
-# Affirmations sur la marque {#brand-claims}
+# Allégations relatives à la marque {#brand-claims}
 
 Les allégations de marque vous aident à comprendre comment les systèmes d’IA décrivent votre marque, vos produits et vos services dans les réponses générées par l’IA.
 
@@ -114,7 +114,7 @@ Vous pouvez :
 * **Examinez les recommandations** relatives aux revendications prioritaires afin de comprendre leur importance et les mesures que vous pouvez prendre.
 * **Affichez les réclamations** associées aux opportunités hors site afin d’étudier comment des sources externes peuvent influencer la représentation de votre marque.
 
-### Principales affirmations {#top-claims}
+### Allégations principales {#top-claims}
 
 **Principales revendications** met en évidence les revendications prioritaires concernant votre marque. Chaque réclamation peut inclure des informations contextuelles telles que sa catégorie, le sentiment et le verdict de vérification des faits, le cas échéant.
 

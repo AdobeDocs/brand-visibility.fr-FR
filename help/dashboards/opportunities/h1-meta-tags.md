@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 88dec749b0c30e7f86b28209f865e5a327788033
 workflow-type: tm+mt
 source-wordcount: '1613'
-ht-degree: 0%
+ht-degree: 1%
 ---
 
 # Balises H1 et Meta
@@ -104,10 +104,10 @@ Le déploiement n’est disponible que pour les suggestions éligibles sur les s
 | Adobe Experience Manager as a Cloud Service | En-tête H1, titre de page et méta-description |
 | Edge Delivery Services avec une source Google Docs prise en charge | Titre de la page et méta-description dans le bloc de métadonnées de la page. Le déploiement H1 n&#39;est pas pris en charge par ce workflow basé sur des documents. |
 
-1. Sélectionnez les suggestions à appliquer.
-2. Sélectionnez **Déployer des optimisations**.
+1. Select les suggestions que vous souhaitez appliquer.
+2. Select **Déployer des optimisations**.
 3. Passez en revue les mises à jour sélectionnées dans la boîte de dialogue de révision du déploiement .
-4. Sélectionnez **Déployer à la source** pour envoyer les mises à jour.
+4. Select **Déployer à la source** pour envoyer les mises à jour.
 
 >[!NOTE]
 >
