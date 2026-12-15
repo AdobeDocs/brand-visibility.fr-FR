@@ -1,9 +1,8 @@
 ---
-source-git-commit: c3a7d248d37a6ce4b2c7e4c5ae99dac8f557884e
+source-git-commit: c04b1deaea34b079c6e8ef058111d3b30116d2f4
 workflow-type: tm+mt
-source-wordcount: '300'
+source-wordcount: '293'
 ht-degree: 1%
-
 ---
 # Contribution
 
@@ -13,13 +12,13 @@ Voici un ensemble de directives à suivre lorsque vous contribuez à ce projet.
 
 ## Code De Conduite
 
-Ce projet respecte le code de conduite dAdobe[&#128279;](code-of-conduct.md). En participant,
+Ce projet respecte le [code de conduite](code-of-conduct.md) d’Adobe. En participant,
 vous devez respecter ce code. Veuillez signaler tout comportement inacceptable à
-[&#128279;](mailto:Grp-opensourceoffice@adobe.com).
+[Grp-opensourceoffice@adobe.com](mailto:Grp-opensourceoffice@adobe.com).
 
 ## Documentation du guide du contributeur
 
-Voir le [Guide du contributeur](https://experienceleague.adobe.com/docs/contributor/contributor-guide/introduction.html?lang=fr).
+Voir le [Guide du contributeur](/guidelines.md).
 
 ## Vous Avez Une Question ?
 
@@ -31,14 +30,14 @@ consensus autour de la direction du projet et des solutions aux problèmes dans 
 
 Toutes les contributions tierces à ce projet doivent être accompagnées d’un contributeur signé
 contrat de licence. Adobe a ainsi la permission de redistribuer vos contributions
-dans le cadre du projet. [Signez notre CLC](http://opensource.adobe.com/cla.html). Vous
+dans le cadre du projet. [Signez notre contrat de licence du contributeur](http://opensource.adobe.com/cla.html). Vous
 n’avoir à envoyer un contrat de licence du contributeur Adobe qu’une seule fois, donc si vous en avez déjà envoyé un,
 tout est fin prêt !
 
 ## Révisions du code
 
 Toutes les soumissions doivent prendre la forme de demandes d’extraction et doivent être examinées
-par les responsables de projet. Lire la documentation sur les demandes d’extraction de [GitHub)](https://help.github.com/articles/about-pull-requests/)
+par les responsables de projet. Lire la documentation sur la demande d’extraction de [GitHub](https://help.github.com/articles/about-pull-requests/)
 pour plus d’informations sur l’envoi de requêtes d’extraction.
 
 <!--
@@ -57,4 +56,4 @@ n’hésitez pas à contacter les responsables existants pour en discuter.
 
 ## Problèmes de sécurité
 
-Les problèmes de sécurité ne doivent pas être signalés dans ce dispositif de suivi de problèmes. Soumettez plutôt [&#x200B; problème à nos experts en sécurité](https://helpx.adobe.com/fr/security/alertus.html)
+Les problèmes de sécurité ne doivent pas être signalés dans ce dispositif de suivi de problèmes. Au lieu de cela, [soumettez un problème à nos experts en sécurité](https://helpx.adobe.com/fr/security/alertus.html)
