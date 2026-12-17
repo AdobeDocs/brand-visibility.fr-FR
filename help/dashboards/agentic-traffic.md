@@ -46,7 +46,7 @@ Cette page contient les éléments suivants :
 
 Cette vidéo vous aide à comprendre pourquoi les robots et les agents d’IA ne peuvent pas lire une page comme les humains, à voir pourquoi le transfert de journal sur le réseau CDN déverrouille la visibilité sur le trafic d’agent/IA et à comprendre comment cette visibilité permet d’optimiser sur Edge.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507113/?captions=fre_fr&learn=on){transcript=true}
 
 ## Pourquoi le transfert de journaux CDN est important pour les professionnels de l’informatique
 
