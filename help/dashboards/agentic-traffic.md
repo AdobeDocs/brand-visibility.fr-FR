@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6564f05c06d147d2d0535c02899bc0cd673f8866
+source-git-commit: 751fa85eedd6c8c27caeb31a084e503e0bb39368
 workflow-type: tm+mt
-source-wordcount: '1298'
-ht-degree: 96%
+source-wordcount: '1347'
+ht-degree: 93%
 ---
 
 # Trafic généré par l’IA agentique {#agentic-traffic}
@@ -46,7 +46,13 @@ Cette page contient les éléments suivants :
 
 Cette vidéo vous aide à comprendre pourquoi les robots et les agents d’IA ne peuvent pas lire une page comme les humains, à voir pourquoi le transfert de journal sur le réseau CDN déverrouille la visibilité sur le trafic d’agent/IA et à comprendre comment cette visibilité permet d’optimiser sur Edge.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507113/?captions=fre_fr&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
+
+## Pourquoi le transfert de journaux CDN est important pour les professionnels de l’informatique
+
+Cette vidéo vous aide à comprendre quelles données Adobe Brand Visibility collecte de vos journaux CDN (et ce qu’il ne collecte pas) et vous guide tout au long de la configuration du transfert des journaux CDN afin que vous puissiez activer les informations de trafic IA tout en gardant le contrôle de vos données.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510623/?learn=on){transcript=true}
 
 ## Transfert des journaux CDN {#cdn-setup}
 
