@@ -43,18 +43,25 @@ topic_v2:
     internal-label: Administration
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 9945af6b609ca568011b6a959f583cd1ed3a6bf4
 workflow-type: tm+mt
-source-wordcount: '1488'
-ht-degree: 100%
+source-wordcount: '1642'
+ht-degree: 86%
 ---
 # Bonnes pratiques relatives à la configuration des catégories, rubriques, prompts et autres marques à suivre
 
 Cette section décrit les bonnes pratiques pour décider de la manière dont vous souhaitez configurer les catégories, rubriques, prompts et autres marques à suivre. En outre, elle contient des informations sur la bibliothèque de prompts sectoriels, qu’Adobe a développée grâce à des recherches approfondies menées avec des spécialistes de chaque secteur.
 
-Cette configuration constitue une première étape clé. Ce que vous décidez maintenant détermine la manière dont les informations sont adaptées au contexte de votre entreprise. Toute modification apportée aux catégories à l’avenir réinitialise les données historiques.
+Cette configuration constitue une première étape clé. Ce que vous décidez maintenant détermine la manière dont les informations sont adaptées au contexte de votre entreprise. L’impact des modifications apportées aux catégories sur vos données historiques dépend de la version de Adobe Brand Visibility que vous utilisez :
 
-Dans le tableau de bord [[!UICONTROL Gestion des marques]](/help/dashboards/customer-configuration.md), vous définissez la manière dont votre marque sera surveillée et analysée au sein de la plateforme LLM Optimizer.
+* **Évaluation :** La modification des catégories d&#39;invite peut entraîner une perte de données historiques.
+* **Payé (avec Semrush) :** les mises à jour des catégories et des balises conservent l’ID d’invite et les données historiques, à condition que vous ne supprimiez pas et n’ajoutiez pas à nouveau d’invites.
+
+>[!NOTE]
+>
+>Les balises personnalisées sont désormais généralement disponibles pour les clients payants (optimisés par Semrush). Les balises personnalisées sont l’approche recommandée pour organiser et regrouper des invites, en remplaçant les catégories et sous-catégories héritées. Pour plus d’informations, consultez [Gestion des balises personnalisées](/help/dashboards/brands-management.md#manage-custom-tags).
+
+Le tableau de bord de [[!UICONTROL Brands Management]](/help/dashboards/brands-management.md) vous permet de définir la manière dont votre marque est surveillée et analysée sur la plateforme Adobe Brand Visibility.
 
 Vous pouvez personnaliser des catégories (telles que des unités commerciales ou des lignes de produits), effectuer le suivi d’autres marques et ajouter des alias de mention de marque pour capturer toutes les variations de votre marque dans les prompts. Cette configuration garantit que la plateforme adapte les informations à votre contexte commercial, ce qui permet une visibilité, un trafic et une analyse des opportunités précis.
 
@@ -118,7 +125,14 @@ Lorsque vous décidez comment configurer les catégories, vous devez tenir compt
 
 >[!IMPORTANT]
 >
-> Assurez-vous que les catégories sont correctement configurées dès le départ, car les modifications apportées aux catégories réinitialisent les données historiques. Cela signifie que si vous modifiez ces éléments, vous perdez les données historiques antérieures à la modification.
+> Assurez-vous que les catégories sont correctement configurées dès le départ. L’impact des modifications apportées aux catégories sur vos données historiques dépend de la version de Adobe Brand Visibility que vous utilisez :
+>
+> * **Évaluation :** La modification des catégories d&#39;invite peut entraîner une perte de données historiques.
+> * **Payé (avec Semrush) :** les mises à jour des catégories et des balises conservent l’ID d’invite et les données historiques, à condition que vous ne supprimiez pas et n’ajoutiez pas à nouveau d’invites.
+
+>[!NOTE]
+>
+>Pour les clients payants (avec la technologie Semrush), les balises personnalisées sont généralement disponibles et constituent l’approche recommandée pour organiser et regrouper les invites, en remplaçant les catégories et sous-catégories héritées. Pour plus d’informations, consultez [Gestion des balises personnalisées](/help/dashboards/brands-management.md#manage-custom-tags).
 
 Voici un aperçu des types d’approches que vous pouvez adopter et du moment où vous devez choisir une approche particulière :
 
@@ -225,7 +239,8 @@ Avec Autres marques à suivre, vous pouvez voir à quelle fréquence d’autres 
 
 ## En savoir plus
 
-* [Gestion des marques](/help/dashboards/customer-configuration.md) permet de configurer les catégories et les autres marques à suivre.
-* [Bibliothèque de prompts](/help/dashboards/customer-configuration.md) est l’endroit où vous configurez les sujets et les prompts qui vous intéressent.
+* [Gestion des marques](/help/dashboards/brands-management.md) permet de configurer les catégories et les autres marques à suivre.
+* [Gérer les balises personnalisées](/help/dashboards/brands-management.md#manage-custom-tags) décrit comment les clients payants créent et attribuent des balises personnalisées pour organiser et regrouper les invites.
+* [Gestion des invites](/help/dashboards/prompt-management.md) est l&#39;endroit où vous configurez vos rubriques et invites.
 * Les [bonnes pratiques relatives à Adobe Brand Visibility](/help/tutorials/best-practices.md) décrivent les bonnes pratiques concernant l’optimisation des LLM.
 
